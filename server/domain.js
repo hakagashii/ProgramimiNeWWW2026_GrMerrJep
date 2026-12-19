@@ -1,0 +1,13 @@
+import {scryptSync,randomBytes,timingSafeEqual} from 'node:crypto';
+export const categories=['Makina & Motoçikleta','Prona & Qira','Elektronikë','Veshje & Aksesorë','Mobilje & Shtëpi','Punë & Karrierë','Sport & Hobi','Libra & Arsim','Kafshë Shtëpiake','Fëmijë & Foshnja','Bujqësi & Natyra','Shërbime'];
+export const conditions=['I ri','Si i ri','Shumë mirë','Mirë','I kënaqshëm','Për pjesë'];
+export const cities=['Prishtinë','Prizren','Pejë','Ferizaj','Gjilan','Lipjan','Tiranë'];
+export const str=(x,max=200)=>typeof x==='string'?x.trim().slice(0,max):'';
+export const emailOK=x=>typeof x==='string'&&/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(x)&&x.length<=254;
+export const hashPassword=p=>{const salt=randomBytes(16).toString('hex');return salt+':'+scryptSync(p,salt,64).toString('hex')};
+export const verifyPassword=(p,h)=>{try{const [s,v]=h.split(':');return timingSafeEqual(Buffer.from(v,'hex'),scryptSync(p,s,64))}catch{return false}};
+export const escapeRegex=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+export function listingInput(b){const title=str(b.title),description=str(b.description,5000),category=str(b.category),location=str(b.location),condition=str(b.condition),price=Number(b.price);if(title.length<3||description.length<10||!categories.includes(category)||!cities.includes(location)||!conditions.includes(condition)||str(b.price)===''&&typeof b.price!=='number'||!Number.isFinite(price)||price<0)throw Error('Plotësoni saktë fushat e detyrueshme.');return {title,description,category,location,condition,price,subcategory:str(b.subcategory),brand:str(b.brand),model:str(b.model),tags:str(b.tags),negotiable:b.negotiable===true||b.negotiable==='true'};}
+export function searchQuery(q){const filter={status:'active'};if(str(q.q)){const r={$regex:escapeRegex(str(q.q,100)),$options:'i'};filter.$or=[{title:r},{description:r},{tags:r}]}for(const k of ['category','subcategory','location','condition'])if(str(q[k]))filter[k]=str(q[k]);for(const [k,op] of [['minPrice','$gte'],['maxPrice','$lte']]){if(str(q[k])&&Number.isFinite(Number(q[k]))&&Number(q[k])>=0)(filter.price??={})[op]=Number(q[k]);}if(q.premium==='true')filter.isPremium=true;return filter;}
+export function safeUser(u){return u&&{_id:u._id,firstName:u.firstName,lastName:u.lastName,location:u.location,createdAt:u.createdAt};}
+export function imageType(b){if(b.length>=8&&b.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10])))return 'png';if(b.length>=3&&b[0]===255&&b[1]===216&&b[2]===255)return 'jpg';if(b.length>=12&&b.toString('ascii',0,4)==='RIFF'&&b.toString('ascii',8,12)==='WEBP')return 'webp';return null;}
