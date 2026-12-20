@@ -1,7 +1,8 @@
 /* =========================================================
    MerrJep – faqja e një njoftimi (njoftimi.html)
    Adresa ka formën njoftimi.html?id=31. JavaScript-i lexon id-në,
-   gjen njoftimin te objekti LISTINGS dhe plotëson faqen.
+   gjen njoftimin te objekti LISTINGS (ose te njoftimet e postuara nga
+   përdoruesit, js/llogaria.js) dhe plotëson faqen.
    ========================================================= */
 
 // Të dhënat e 12 njoftimeve (të njëjtat si kartelat te katalogu.html)
@@ -308,7 +309,8 @@ function setText(id, text) {
 
 function showListing() {
   const params = new URLSearchParams(window.location.search);
-  const listing = LISTINGS[params.get('id')];
+  const id = params.get('id');
+  const listing = LISTINGS[id] || userListingToDetails(findUserListing(id));
 
   // Id e panjohur: fshehim detajet dhe shfaqim mesazhin "Njoftimi nuk u gjet"
   if (!listing) {
@@ -337,9 +339,11 @@ function showListing() {
 
   // Përmbledhja
   setText('listing-title', listing.title);
-  setText('listing-rating', listing.rating.toFixed(1) + ' (' + listing.ratingCount + ' vlerësime)');
-  setText('listing-location', listing.city + ', ' + listing.area);
-  setText('listing-time', 'Postuar para ' + listing.time);
+  setText('listing-rating', listing.ratingCount > 0
+    ? listing.rating.toFixed(1) + ' (' + listing.ratingCount + ' vlerësime)'
+    : 'Ende pa vlerësime');
+  setText('listing-location', listing.area ? listing.city + ', ' + listing.area : listing.city);
+  setText('listing-time', listing.time === 'tani' ? 'Postuar tani' : 'Postuar para ' + listing.time);
   setText('listing-views', listing.views.toLocaleString('en-US') + ' shikime');
 
   // Çmimi, çmimi i vjetër dhe zbritja në përqindje
@@ -384,8 +388,65 @@ function showListing() {
   setText('seller-avatar', listing.seller.charAt(0));
   setText('seller-name', listing.seller);
   setText('seller-type', listing.sellerType);
-  setText('seller-location', listing.city + ', ' + listing.area);
-  document.getElementById('seller-link').href = 'profili.html?id=' + listing.sellerId;
+  setText('seller-location', listing.area ? listing.city + ', ' + listing.area : listing.city);
+  const sellerLink = document.getElementById('seller-link');
+  if (listing.sellerId) {
+    sellerLink.href = 'profili.html?id=' + listing.sellerId;
+  } else {
+    sellerLink.hidden = true; // përdoruesit e rinj nuk kanë profil publik
+  }
+
+  // Mesazhi pas publikimit (posto.html dërgon këtu me &publikuar=1)
+  if (params.get('publikuar') === '1') {
+    const published = document.getElementById('listing-published');
+    published.textContent = 'Njoftimi juaj u publikua me sukses! Tani shfaqet te njoftimet dhe në ballinë.';
+    published.hidden = false;
+  }
+
+  // Pronari i njoftimit mund ta fshijë atë
+  const user = getCurrentUser();
+  if (listing.ownerEmail && user && user.email === listing.ownerEmail) {
+    const deleteButton = document.getElementById('delete-listing');
+    deleteButton.hidden = false;
+    deleteButton.addEventListener('click', function () {
+      if (!window.confirm('Doni ta fshini këtë njoftim? Ky veprim nuk kthehet mbrapa.')) return;
+      saveUserListings(getUserListings().filter(function (item) {
+        return item.id !== id;
+      }));
+      window.location.href = 'hyrja.html';
+    });
+  }
+}
+
+// Kthen një njoftim të postuar në formën e objekteve te LISTINGS
+function userListingToDetails(listing) {
+  if (!listing) return null;
+  return {
+    title: listing.title,
+    category: listing.category,
+    categoryName: listing.categoryName,
+    image: listing.images[0],
+    alt: listing.title,
+    badge: listing.badge,
+    badgeColor: listing.badgeColor,
+    price: listing.price,
+    oldPrice: null,
+    perMonth: false,
+    negotiable: listing.negotiable,
+    city: listing.city,
+    area: listing.area,
+    time: timeAgo(listing.createdAt),
+    views: 0,
+    rating: 0,
+    ratingCount: 0,
+    details: listing.details,
+    description: listing.description.split('\n').filter(function (text) {
+      return text.trim() !== '';
+    }),
+    seller: listing.seller,
+    sellerType: 'Shitës privat',
+    ownerEmail: listing.ownerEmail,
+  };
 }
 
 showListing();

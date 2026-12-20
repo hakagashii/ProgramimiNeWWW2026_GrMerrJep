@@ -1,10 +1,31 @@
 /* =========================================================
    MerrJep – posto.html (Posto njoftim në katër hapa)
-   Faqe shtesë, e marrë nga versioni React. Njoftimi nuk publikohet
-   realisht: në fund shfaqet vetëm një mesazh demonstrues.
+   Faqe shtesë, e marrë nga versioni React. Njoftimi i publikuar ruhet
+   në localStorage (js/llogaria.js) dhe shfaqet te katalogu dhe ballina.
    ========================================================= */
 
 const MAX_PHOTOS = 6;
+const PHOTO_SIZE = 800; // gjerësia/lartësia maksimale e fotos së ruajtur
+
+// Zvogëlon një foto me <canvas> dhe e kthen si tekst (data URL), që të mund të ruhet
+function resizePhoto(file) {
+  return new Promise(function (resolve, reject) {
+    const image = new Image();
+    image.onload = function () {
+      const scale = Math.min(1, PHOTO_SIZE / Math.max(image.width, image.height));
+      const canvas = document.createElement('canvas');
+      canvas.width = Math.round(image.width * scale);
+      canvas.height = Math.round(image.height * scale);
+      canvas.getContext('2d').drawImage(image, 0, 0, canvas.width, canvas.height);
+      URL.revokeObjectURL(image.src);
+      resolve(canvas.toDataURL('image/jpeg', 0.75));
+    };
+    image.onerror = function () {
+      reject(new Error('Fotoja nuk mund të lexohej.'));
+    };
+    image.src = URL.createObjectURL(file);
+  });
+}
 
 // Nënkategoritë e çdo kategorie (nga versioni React)
 const SUBCATEGORIES = {
@@ -28,11 +49,19 @@ function setupPostForm() {
   const form = document.getElementById('post-form');
   if (!form) return;
 
+  // Postimi kërkon llogari: pa hyrje shfaqet vetëm ftesa për t'u kyçur
+  const user = getCurrentUser();
+  if (!user) {
+    form.hidden = true;
+    document.getElementById('stepper').closest('section').hidden = true;
+    document.getElementById('post-login').hidden = false;
+    return;
+  }
+
   const panels = document.querySelectorAll('.post-step__panel');
   const steps = document.querySelectorAll('.stepper__step');
   const backButton = document.getElementById('post-back');
   const nextButton = document.getElementById('post-next');
-  const success = document.getElementById('post-success');
 
   const categoryButtons = document.querySelectorAll('.category-picker__item');
   const conditionButtons = document.querySelectorAll('[data-condition]');
@@ -55,7 +84,7 @@ function setupPostForm() {
   let categoryName = '';
   let condition = '';
   let conditionName = '';
-  let photos = []; // adresat e përkohshme të fotove të zgjedhura
+  let photos = []; // fotot e zgjedhura (të zvogëluara, si data URL)
 
   // ---------- Ndihmëse ----------
   function setError(id, message) {
@@ -122,7 +151,7 @@ function setupPostForm() {
   categoryButtons.forEach(function (button) {
     button.addEventListener('click', function () {
       category = button.dataset.category;
-      categoryName = button.textContent.trim();
+      categoryName = button.lastChild.textContent.trim(); // pa shkronjën e ikonës
       categoryButtons.forEach(function (other) {
         const selected = other === button;
         other.classList.toggle('category-picker__item--selected', selected);
@@ -192,13 +221,22 @@ function setupPostForm() {
       return file.type.startsWith('image/');
     });
     const freeSlots = MAX_PHOTOS - photos.length;
-
-    files.slice(0, freeSlots).forEach(function (file) {
-      photos.push(URL.createObjectURL(file)); // adresë e përkohshme, vetëm në këtë shfletues
-    });
-    setError('photos', files.length > freeSlots ? 'Mund të shtoni deri në ' + MAX_PHOTOS + ' foto.' : '');
     photoInput.value = '';
-    renderPhotos();
+    if (files.length === 0) return;
+
+    photoAdd.disabled = true;
+    Promise.all(files.slice(0, freeSlots).map(resizePhoto))
+      .then(function (newPhotos) {
+        photos = photos.concat(newPhotos);
+        setError('photos', files.length > freeSlots ? 'Mund të shtoni deri në ' + MAX_PHOTOS + ' foto.' : '');
+      })
+      .catch(function (error) {
+        setError('photos', error.message);
+      })
+      .finally(function () {
+        photoAdd.disabled = false;
+        renderPhotos();
+      });
   });
 
   titleInput.addEventListener('input', function () {
@@ -305,14 +343,66 @@ function setupPostForm() {
       return;
     }
 
-    // Hapi i fundit: vetëm mesazh demonstrues
-    success.textContent = 'Njoftimi "' + titleInput.value.trim() + '" është gati! Kjo është vetëm demonstrim: ' +
-      'njoftimi nuk u publikua dhe të dhënat nuk u dërguan askund.';
-    success.hidden = false;
-    nextButton.disabled = true;
-    backButton.hidden = true;
-    success.scrollIntoView({ block: 'center' });
+    // Hapi i fundit: njoftimi ruhet dhe hapet faqja e tij
+    const listing = createListing();
+    const listings = getUserListings();
+    listings.push(listing);
+    try {
+      saveUserListings(listings);
+    } catch (error) {
+      // localStorage ka vend të kufizuar (rreth 5 MB)
+      setError('post-terms', 'Nuk ka vend për ta ruajtur njoftimin. Hiqni disa foto ose fshini një njoftim të vjetër.');
+      return;
+    }
+    window.location.href = 'njoftimi.html?id=' + listing.id + '&publikuar=1';
   });
+
+  // Krijon objektin e njoftimit me të njëjtat fusha si njoftimet te js/njoftimi.js
+  function createListing() {
+    const details = [
+      ['Kategoria', categoryName],
+      ['Nënkategoria', subcategorySelect.value],
+      ['Marka', brandInput.value.trim()],
+      ['Gjendja', conditionName],
+      ['Çmimi', negotiableInput.checked ? 'I negociueshëm' : 'Fiks'],
+      ['Qyteti', citySelect.value],
+    ].filter(function (detail) {
+      return detail[1] !== ''; // rreshtat bosh (p.sh. pa markë) hiqen
+    });
+
+    let badge = '';
+    let badgeColor = '';
+    if (condition === 'i-ri') {
+      badge = 'I Ri';
+      badgeColor = 'green';
+    } else if (condition === 'si-i-ri') {
+      badge = 'Si i Ri';
+      badgeColor = 'amber';
+    }
+
+    return {
+      id: 'u' + Date.now(), // id unike nga koha aktuale
+      title: titleInput.value.trim(),
+      category: category,
+      categoryName: categoryName,
+      images: photos,
+      badge: badge,
+      badgeColor: badgeColor,
+      price: Number(priceInput.value),
+      negotiable: negotiableInput.checked,
+      city: citySelect.value,
+      area: areaInput.value.trim(),
+      phone: phoneInput.value.trim(),
+      details: details,
+      description: descriptionInput.value.trim(),
+      seller: user.name,
+      ownerEmail: user.email,
+      createdAt: new Date().toISOString(),
+    };
+  }
+
+  // Telefoni plotësohet nga llogaria e përdoruesit
+  phoneInput.value = user.phone;
 
   showStep(1);
 }

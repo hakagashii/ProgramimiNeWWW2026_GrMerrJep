@@ -1,8 +1,29 @@
 /* =========================================================
    MerrJep – pune.html (vendet e punës)
    Faqe shtesë, e marrë nga versioni React: kërkimi, filtrat,
-   renditja, ruajtja e punëve dhe aplikimi demonstrues.
+   renditja, ruajtja e punëve dhe aplikimi. Punët e ruajtura dhe
+   aplikimet mbahen në localStorage (funksionet te js/llogaria.js).
    ========================================================= */
+
+const SAVED_JOBS_KEY = 'merrjep-saved-jobs';
+const APPLICATIONS_KEY = 'merrjep-applications';
+
+// A ka aplikuar përdoruesi aktual (ose ky shfletues, pa llogari) për këtë punë?
+function hasApplied(jobId) {
+  const user = getCurrentUser();
+  const email = user ? user.email : '';
+  return readStorage(APPLICATIONS_KEY, []).some(function (application) {
+    return application.jobId === jobId && application.userEmail === email;
+  });
+}
+
+function markApplied(card) {
+  const applyButton = card.querySelector('.job-card__apply');
+  applyButton.textContent = '✓ Aplikuar';
+  applyButton.disabled = true;
+  applyButton.classList.remove('btn--primary');
+  applyButton.classList.add('btn--secondary');
+}
 
 function setupJobs() {
   const list = document.getElementById('jobs-list');
@@ -150,13 +171,30 @@ function setupJobs() {
   });
 
   // ---------- Ruajtja e punëve (zemra) ----------
+  let savedJobs = readStorage(SAVED_JOBS_KEY, []);
+
+  function showSaved(saveButton, saved) {
+    saveButton.setAttribute('aria-pressed', saved);
+    saveButton.classList.toggle('job-card__save--active', saved);
+    saveButton.setAttribute('aria-label', saved ? 'Hiq nga punët e ruajtura' : 'Ruaj punën');
+  }
+
   cards.forEach(function (card) {
+    const jobId = card.dataset.id;
     const saveButton = card.querySelector('.job-card__save');
+    showSaved(saveButton, savedJobs.includes(jobId));
+    if (hasApplied(jobId)) markApplied(card);
+
     saveButton.addEventListener('click', function () {
-      const saved = saveButton.getAttribute('aria-pressed') !== 'true';
-      saveButton.setAttribute('aria-pressed', saved);
-      saveButton.classList.toggle('job-card__save--active', saved);
-      saveButton.setAttribute('aria-label', saved ? 'Hiq nga punët e ruajtura' : 'Ruaj punën');
+      if (savedJobs.includes(jobId)) {
+        savedJobs = savedJobs.filter(function (id) {
+          return id !== jobId;
+        });
+      } else {
+        savedJobs.push(jobId);
+      }
+      writeStorage(SAVED_JOBS_KEY, savedJobs);
+      showSaved(saveButton, savedJobs.includes(jobId));
     });
   });
 
@@ -194,6 +232,12 @@ function setupApplyModal(cards) {
     [nameInput, emailInput, letterInput].forEach(function (input) {
       setError(input, '');
     });
+    // Përdoruesi i kyçur nuk e shkruan sërish emrin dhe email-in
+    const user = getCurrentUser();
+    if (user) {
+      nameInput.value = user.name;
+      emailInput.value = user.email;
+    }
     modal.hidden = false;
     nameInput.focus();
   }
@@ -246,16 +290,27 @@ function setupApplyModal(cards) {
       return;
     }
 
-    success.textContent = 'Aplikimi u përgatit me sukses. Kjo është vetëm demonstrim: asgjë nuk u dërgua te kompania.';
+    // Aplikimi ruhet dhe shfaqet te "Llogaria ime" → "Aplikimet e mia"
+    const user = getCurrentUser();
+    const company = currentCard.querySelector('.job-card__company').textContent;
+    const applications = readStorage(APPLICATIONS_KEY, []);
+    applications.push({
+      jobId: currentCard.dataset.id,
+      jobTitle: currentCard.querySelector('.job-card__title').textContent,
+      company: company,
+      name: nameInput.value.trim(),
+      email: emailInput.value.trim(),
+      letter: letterInput.value.trim(),
+      userEmail: user ? user.email : '',
+      date: new Date().toISOString(),
+    });
+    writeStorage(APPLICATIONS_KEY, applications);
+
+    success.textContent = 'Aplikimi juaj u dërgua te ' + company + '. Do t’ju kontaktojnë në ' + emailInput.value.trim() + '.';
     success.hidden = false;
     form.hidden = true;
 
-    // Butoni "Apliko" i kartelës bëhet "Aplikuar"
-    const applyButton = currentCard.querySelector('.job-card__apply');
-    applyButton.textContent = '✓ Aplikuar';
-    applyButton.disabled = true;
-    applyButton.classList.remove('btn--primary');
-    applyButton.classList.add('btn--secondary');
+    markApplied(currentCard); // butoni "Apliko" bëhet "Aplikuar"
     openedBy = currentCard.querySelector('.job-card__save');
   });
 }

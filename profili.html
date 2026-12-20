@@ -10,6 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/llogaria.js" defer></script>
   <script src="js/script.js" defer></script>
   <script src="js/profili.js" defer></script>
 </head>
@@ -40,7 +41,7 @@
           <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg>
           <span class="header__badge" id="fav-badge" hidden>0</span>
         </a>
-        <a href="hyrja.html" class="header__icon-link" aria-label="Hyr ose regjistrohu">
+        <a href="hyrja.html" class="header__icon-link header__user" aria-label="Hyr ose regjistrohu">
           <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
         </a>
         <a href="posto.html" class="btn btn--primary btn--pill header__post" aria-label="Posto Njoftim">
@@ -54,7 +55,7 @@
   <main class="seller-page container">
     <section class="empty-state" id="seller-not-found" hidden>
       <span class="empty-state__icon"><svg class="icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>
-      <h1>Shitësi nuk u gjet</h1>
+      <h2>Shitësi nuk u gjet</h2>
       <p>Linku mund të jetë i pasaktë. Hapni një njoftim dhe klikoni “Shiko profilin e shitësit”.</p>
       <a href="katalogu.html" class="btn btn--primary">Shiko njoftimet</a>
     </section>
@@ -307,6 +308,10 @@
           </aside>
 
           <div class="reviews__main">
+            <div class="review-form review-form--login" id="review-login" hidden>
+              <p>Keni blerë nga ky shitës?</p>
+              <a href="hyrja.html" class="btn btn--outline btn--sm" id="review-login-link">Hyni për të lënë një vlerësim</a>
+            </div>
             <form class="review-form" id="review-form" action="#" method="post" novalidate>
               <h3>Lini një vlerësim</h3>
               <div class="alert alert--success" id="review-success" role="status" hidden></div>

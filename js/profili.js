@@ -223,13 +223,22 @@ function setupSellerProfile() {
     return;
   }
 
+  // Vlerësimet e shkruara nga përdoruesit ruhen në localStorage, sipas shitësit
+  const REVIEWS_KEY = 'merrjep-reviews';
+  const savedReviews = readStorage(REVIEWS_KEY, {});
+  const myReviews = savedReviews[sellerId] || [];
+
   // Vlerësimet: numrat sipas yjeve (5, 4, 3, 2, 1) dhe mesatarja
-  const reviews = seller.reviews.slice();
+  const reviews = myReviews.slice().reverse().concat(seller.reviews);
+  const breakdown = Object.assign({}, seller.ratingBreakdown);
+  myReviews.forEach(function (review) {
+    breakdown[review.rating]++;
+  });
   let total = 0;
   let sum = 0;
   for (let stars = 1; stars <= 5; stars++) {
-    total += seller.ratingBreakdown[stars];
-    sum += stars * seller.ratingBreakdown[stars];
+    total += breakdown[stars];
+    sum += stars * breakdown[stars];
   }
 
   function average() {
@@ -259,7 +268,9 @@ function setupSellerProfile() {
 
   // ---------- Butoni "Ndiq" ----------
   const followButton = document.getElementById('follow-button');
-  let following = false;
+  // Shitësit që ndiqen ruhen në localStorage
+  let followed = readStorage('merrjep-following', []);
+  let following = followed.includes(sellerId);
 
   function renderFollow() {
     followButton.querySelector('span').textContent = following ? 'Duke ndjekur' : 'Ndiq';
@@ -271,6 +282,10 @@ function setupSellerProfile() {
 
   followButton.addEventListener('click', function () {
     following = !following;
+    followed = following ? followed.concat(sellerId) : followed.filter(function (id) {
+      return id !== sellerId;
+    });
+    writeStorage('merrjep-following', followed);
     renderFollow();
   });
 
@@ -299,7 +314,7 @@ function setupSellerProfile() {
     const bars = document.getElementById('reviews-bars');
     bars.innerHTML = '';
     for (let stars = 5; stars >= 1; stars--) {
-      const count = seller.ratingBreakdown[stars];
+      const count = breakdown[stars];
       const item = document.createElement('li');
       const label = document.createElement('span');
       label.textContent = stars + ' ★';
@@ -357,12 +372,19 @@ function setupSellerProfile() {
     }
   }
 
-  // Formulari "Lini një vlerësim" – vlerësimi shtohet vetëm në këtë faqe (pa ruajtje)
+  // Formulari "Lini një vlerësim" – vetëm për përdoruesit e kyçur
   const reviewForm = document.getElementById('review-form');
   const ratingSelect = document.getElementById('review-rating');
   const reviewText = document.getElementById('review-text');
   const reviewError = document.getElementById('review-error');
   const reviewSuccess = document.getElementById('review-success');
+  const user = getCurrentUser();
+
+  if (!user) {
+    reviewForm.hidden = true;
+    document.getElementById('review-login').hidden = false;
+    document.getElementById('review-login-link').href = loginLink('profili.html?id=' + sellerId);
+  }
 
   reviewForm.addEventListener('submit', function (event) {
     event.preventDefault();
@@ -381,14 +403,18 @@ function setupSellerProfile() {
       return;
     }
 
-    const rating = Number(ratingSelect.value);
-    reviews.unshift({ author: 'Ju', date: new Date().toISOString(), rating: rating, text: reviewText.value.trim() });
-    seller.ratingBreakdown[rating]++;
+    const review = { author: user.name, date: new Date().toISOString(), rating: Number(ratingSelect.value), text: reviewText.value.trim() };
+    myReviews.push(review);
+    savedReviews[sellerId] = myReviews;
+    writeStorage(REVIEWS_KEY, savedReviews);
+
+    reviews.unshift(review);
+    breakdown[review.rating]++;
     total++;
-    sum += rating;
+    sum += review.rating;
     renderReviews();
 
-    reviewSuccess.textContent = 'Faleminderit! Vlerësimi u shtua në këtë faqe (demonstrim – nuk ruhet pas rifreskimit).';
+    reviewSuccess.textContent = 'Faleminderit! Vlerësimi juaj u publikua.';
     reviewSuccess.hidden = false;
     reviewForm.reset();
   });

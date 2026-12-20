@@ -50,7 +50,8 @@ ProgramimiNeWWW2026_GrMerrJep/
 │   ├── profili.js   Të dhënat e shitësve, skedat dhe vlerësimet
 │   ├── pune.js      Filtrat, renditja dhe dritarja e aplikimit për punë
 │   ├── posto.js     Hapat e postimit, fotot dhe parapamja
-│   └── hyrja.js     Skedat Hyr/Regjistrohu dhe kontrolli i formularëve
+│   ├── hyrja.js     Skedat Hyr/Regjistrohu, kontrolli i formularëve dhe "Llogaria ime"
+│   └── llogaria.js  Ruajtja në localStorage: llogaritë, njoftimet e postuara (ngarkohet në çdo faqe)
 ├── images/          Fotot e njoftimeve (shih "Burimet dhe licencat") dhe favicon-i
 └── README.md
 ```
@@ -98,17 +99,26 @@ shfaqet mesazhi "Njoftimi nuk u gjet". Butoni "Shiko profilin e shitësit" hap `
 ### Faqet e tjera shtesë (nga versioni React)
 
 Këto faqe e mbajnë pamjen dhe funksionet e versionit tonë React. **Janë shtesë** – tri funksionalitetet e vlerësuara janë A, B dhe C më lart.
-Asnjë prej tyre nuk dërgon ose ruan të dhëna: çdo formular ndalet me `preventDefault()` dhe shfaq një mesazh demonstrues.
+Çdo formular ndalet me `preventDefault()` dhe asgjë nuk dërgohet në server. Të dhënat (llogaritë, njoftimet e postuara,
+aplikimet, punët e ruajtura, vlerësimet dhe shitësit që ndiqen) ruhen në `localStorage` të shfletuesit, kështu që mbeten
+edhe pas rifreskimit. Funksionet e përbashkëta për këtë janë te `js/llogaria.js`, që ngarkohet në çdo faqe.
 
-- **hyrja.html – `js/hyrja.js`:** skedat "Hyr" / "Regjistrohu", butoni "Shfaq" te fjalëkalimi, rregullat e fjalëkalimit që
-  shënohen gjatë shkrimit dhe kontrolli i fushave (emri ≥ 3 karaktere, email-i, telefoni, fjalëkalimet e njëjta, kushtet).
-  Llogaria demo: `demo@merrjep.com` / `Demo1234` (nuk ka llogari reale).
+- **hyrja.html – `js/hyrja.js` + `js/llogaria.js`:** skedat "Hyr" / "Regjistrohu", butoni "Shfaq" te fjalëkalimi, rregullat
+  e fjalëkalimit që shënohen gjatë shkrimit dhe kontrolli i fushave (emri ≥ 3 karaktere, email-i, telefoni, fjalëkalimet e
+  njëjta, kushtet, email-i që ekziston). Llogaritë ruhen në `localStorage` të shfletuesit, kështu që pas regjistrimit mund të
+  hyni me to edhe pasi të rifreskoni faqen. Kur jeni të kyçur, header-i tregon inicialet tuaja dhe `hyrja.html` shfaq
+  "Llogaria ime" me butonin "Dil". Llogaria e gatshme për provë: `demo@merrjep.com` / `Demo1234`.
+  *Shënim:* kjo është ruajtje vetëm në shfletues, pa server – në një aplikacion të vërtetë fjalëkalimet ruhen të enkriptuara në server.
 - **posto.html – `js/posto.js`:** postimi në katër hapa (kategoria → fotot dhe detajet → gjendja dhe çmimi → parapamja).
-  Çdo hap kontrollohet para se të kalohet te tjetri; fotot shfaqen me `URL.createObjectURL` dhe nuk ngarkohen askund.
+  Kërkon llogari (pa hyrje dërgon te `hyrja.html?kthehu=posto.html`). Çdo hap kontrollohet para se të kalohet te tjetri;
+  fotot zvogëlohen me `<canvas>` që të zënë pak vend. Njoftimi i publikuar ruhet, hapet faqja e tij dhe shfaqet i pari te
+  katalogu (me kërkim, filtër dhe ♡) dhe te "Shtuara së fundi" në ballinë. Pronari mund ta fshijë nga faqja e njoftimit.
 - **pune.html – `js/pune.js`:** 16 vende pune me kërkim sipas titullit/kompanisë dhe qytetit, filtrat sipas llojit, industrisë
   dhe eksperiencës, renditja sipas pagës ose datës, ruajtja me ♡ dhe dritarja "Apliko" me kontroll të formularit.
+  Aplikimet dhe punët e ruajtura mbeten pas rifreskimit; aplikimet shfaqen te "Llogaria ime".
 - **profili.html – `js/profili.js`:** profili i shitësit me statistikat, butonin "Ndiq", njoftimet e tij dhe skedën e
-  rishikimeve (mesatarja, shiritat sipas yjeve dhe formulari "Lini një vlerësim").
+  rishikimeve (mesatarja, shiritat sipas yjeve dhe formulari "Lini një vlerësim", vetëm për përdoruesit e kyçur).
+  Vlerësimet e reja dhe "Ndiq" ruhen.
 
 ## Përshtatja (responsive) dhe aksesueshmëria
 
