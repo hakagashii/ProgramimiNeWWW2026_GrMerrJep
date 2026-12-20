@@ -7,7 +7,8 @@ Projekti përfundimtar për lëndën **Programimi në WWW 2026**.
 **Tema:** platformë e njoftimeve (blej/shit) për një biznes të vogël imagjinar, *MerrJep*.
 
 **Qëllimi:** vizitori mund të shfletojë kategoritë dhe njoftimet më të fundit, të kërkojë njoftime sipas titullit,
-t'i filtrojë sipas kategorisë, të ruajë njoftimet që i pëlqejnë dhe të na kontaktojë (p.sh. për të postuar një njoftim).
+t'i filtrojë sipas kategorisë, të ruajë njoftimet që i pëlqejnë dhe të na kontaktojë. Si në versionin tonë React, faqja ka edhe
+hyrjen/regjistrimin, postimin e një njoftimi në katër hapa, faqen e punëve dhe profilin e shitësit (të gjitha si demonstrim).
 Njoftimet, çmimet, shitësit dhe statistikat janë demonstruese.
 
 ## Autorët
@@ -37,11 +38,19 @@ ProgramimiNeWWW2026_GrMerrJep/
 ├── katalogu.html    Përmbajtja kryesore: 12 njoftime, kërkimi, filtrat dhe të ruajturat
 ├── kontakti.html    Kontakti: informacionet dhe formulari interaktiv
 ├── njoftimi.html    Faqja e një njoftimi (hapet me klikim mbi kartelë, p.sh. njoftimi.html?id=31)
+├── profili.html     Profili i shitësit (p.sh. profili.html?id=auto-dardania)
+├── pune.html        Vendet e punës: kërkimi, filtrat dhe aplikimi
+├── posto.html       Postimi i një njoftimi në katër hapa
+├── hyrja.html       Hyr / Regjistrohu
 ├── css/
 │   └── style.css    Të gjitha stilet (Flexbox + Grid, media queries për telefon/tablet/desktop)
 ├── js/
 │   ├── script.js    Tri funksionalitetet JavaScript (A, B, C)
-│   └── njoftimi.js  Të dhënat e njoftimeve dhe shfaqja e faqes së një njoftimi
+│   ├── njoftimi.js  Të dhënat e njoftimeve dhe shfaqja e faqes së një njoftimi
+│   ├── profili.js   Të dhënat e shitësve, skedat dhe vlerësimet
+│   ├── pune.js      Filtrat, renditja dhe dritarja e aplikimit për punë
+│   ├── posto.js     Hapat e postimit, fotot dhe parapamja
+│   └── hyrja.js     Skedat Hyr/Regjistrohu dhe kontrolli i formularëve
 ├── images/          Fotot e njoftimeve (shih "Burimet dhe licencat") dhe favicon-i
 └── README.md
 ```
@@ -84,7 +93,22 @@ Të gjitha janë te `js/script.js`; çdo funksion niset vetëm në faqen ku gjen
 
 Klikimi mbi një kartelë hap `njoftimi.html?id=...`. Skripti lexon `id`-në me `URLSearchParams`, gjen njoftimin te objekti
 `LISTINGS` dhe plotëson foton, çmimin (me zbritjen në %), detajet, përshkrimin dhe shitësin. Për një `id` të panjohur
-shfaqet mesazhi "Njoftimi nuk u gjet". Kjo faqe është shtesë dhe nuk është pjesë e tri funksionaliteteve të kërkuara.
+shfaqet mesazhi "Njoftimi nuk u gjet". Butoni "Shiko profilin e shitësit" hap `profili.html?id=...`.
+
+### Faqet e tjera shtesë (nga versioni React)
+
+Këto faqe e mbajnë pamjen dhe funksionet e versionit tonë React. **Janë shtesë** – tri funksionalitetet e vlerësuara janë A, B dhe C më lart.
+Asnjë prej tyre nuk dërgon ose ruan të dhëna: çdo formular ndalet me `preventDefault()` dhe shfaq një mesazh demonstrues.
+
+- **hyrja.html – `js/hyrja.js`:** skedat "Hyr" / "Regjistrohu", butoni "Shfaq" te fjalëkalimi, rregullat e fjalëkalimit që
+  shënohen gjatë shkrimit dhe kontrolli i fushave (emri ≥ 3 karaktere, email-i, telefoni, fjalëkalimet e njëjta, kushtet).
+  Llogaria demo: `demo@merrjep.com` / `Demo1234` (nuk ka llogari reale).
+- **posto.html – `js/posto.js`:** postimi në katër hapa (kategoria → fotot dhe detajet → gjendja dhe çmimi → parapamja).
+  Çdo hap kontrollohet para se të kalohet te tjetri; fotot shfaqen me `URL.createObjectURL` dhe nuk ngarkohen askund.
+- **pune.html – `js/pune.js`:** 16 vende pune me kërkim sipas titullit/kompanisë dhe qytetit, filtrat sipas llojit, industrisë
+  dhe eksperiencës, renditja sipas pagës ose datës, ruajtja me ♡ dhe dritarja "Apliko" me kontroll të formularit.
+- **profili.html – `js/profili.js`:** profili i shitësit me statistikat, butonin "Ndiq", njoftimet e tij dhe skedën e
+  rishikimeve (mesatarja, shiritat sipas yjeve dhe formulari "Lini një vlerësim").
 
 ## Përshtatja (responsive) dhe aksesueshmëria
 
@@ -102,6 +126,7 @@ shfaqet mesazhi "Njoftimi nuk u gjet". Kjo faqe është shtesë dhe nuk është 
 | kontakti.html + funksionaliteti B (formulari) | [emri] | [SHA] |
 | Funksionaliteti C (të preferuarat) | [emri] | [SHA] |
 | css/style.css (pamja dhe responsive) | Punë e përbashkët | [SHA] |
+| Faqet shtesë (njoftimi, profili, punë, posto, hyrja) | [emri] | [SHA] |
 | README, testimi në 360/1000 px | Punë e përbashkët | [SHA] |
 
 ## Burimet dhe licencat
@@ -130,7 +155,9 @@ përndryshe nuk janë ndryshuar. Përdoren vetëm për të ilustruar njoftimet d
 ### Materiale dhe kod i përshtatur
 
 - **Dizajni, ngjyrat dhe tekstet** vijnë nga versioni ynë i mëparshëm i projektit (React), i cili u ndërtua sipas një dizajni në Figma.
-  Për këtë dorëzim u rishkrua në HTML, CSS dhe JavaScript të thjeshtë.
+  Për këtë dorëzim u rishkrua në HTML, CSS dhe JavaScript të thjeshtë. Stilet e faqeve shtesë (seksioni 10 te `style.css`)
+  dhe të dhënat e punëve e të shitësve (`public/api/jobs.json`, `sellers.json`) janë marrë nga versioni React
+  (dega `versioni-react` në këtë repository).
 - **Ikonat SVG** (vija të thjeshta, "outline") janë vizatuar në stilin e ikonave [Lucide](https://lucide.dev) (licenca ISC).
 - **Fonti Inter** – [Google Fonts](https://fonts.google.com/specimen/Inter), licenca SIL Open Font License 1.1.
 - Dokumentacioni i përdorur: [MDN Web Docs](https://developer.mozilla.org) (`URLSearchParams`, `String.normalize`, `:focus-visible`).
@@ -139,6 +166,6 @@ përndryshe nuk janë ndryshuar. Përdoren vetëm për të ilustruar njoftimet d
 
 - **Mjeti:** Claude Code (Anthropic).
 - **Ku është përdorur:** për kthimin e versionit tonë React në HTML/CSS/JavaScript të thjeshtë sipas kërkesave të projektit
-  (tri faqet, `css/style.css`, `js/script.js`) dhe për draftin e këtij README-je.
+  (faqet HTML, `css/style.css`, `js/script.js` dhe skedarët e faqeve shtesë) dhe për draftin e këtij README-je.
 - **Çfarë kemi verifikuar ose ndryshuar:** [plotësoni vetë: p.sh. i kemi testuar të tri funksionalitetet, kemi kontrolluar faqet në
   360 px dhe 1000 px, kemi lexuar dhe kuptuar çdo funksion JavaScript, kemi ndryshuar ... ].

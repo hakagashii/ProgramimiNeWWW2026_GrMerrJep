@@ -7,6 +7,7 @@
 // Të dhënat e 12 njoftimeve (të njëjtat si kartelat te katalogu.html)
 const LISTINGS = {
   '31': {
+    sellerId: 'teknomarket-prishtina',
     title: "Samsung Galaxy S24 Ultra 256GB, Titanium Gray",
     category: "elektronike",
     categoryName: "Elektronikë",
@@ -30,6 +31,7 @@ const LISTINGS = {
     sellerType: "Biznes"
   },
   '78': {
+    sellerId: 'auto-dardania',
     title: "Mercedes-Benz C 220 d 2015, Avantgarde, automatik",
     category: "makina",
     categoryName: "Makina",
@@ -53,6 +55,7 @@ const LISTINGS = {
     sellerType: "Biznes"
   },
   '55': {
+    sellerId: 'istore-shkoder',
     title: "MacBook Pro 14\" M3, 16GB RAM, 512GB SSD",
     category: "elektronike",
     categoryName: "Elektronikë",
@@ -76,6 +79,7 @@ const LISTINGS = {
     sellerType: "Biznes"
   },
   '69': {
+    sellerId: 'fatlinda-rexhepi',
     title: "Nintendo Switch OLED + 2 lojëra",
     category: "elektronike",
     categoryName: "Elektronikë",
@@ -99,6 +103,7 @@ const LISTINGS = {
     sellerType: "Shitës privat"
   },
   '77': {
+    sellerId: 'auto-dardania',
     title: "Volkswagen Golf 7 1.6 TDI 2016, Highline",
     category: "makina",
     categoryName: "Makina",
@@ -122,6 +127,7 @@ const LISTINGS = {
     sellerType: "Biznes"
   },
   '89': {
+    sellerId: 'prona-plus',
     title: "Apartament 2+1, 105 m², Tiranë, Komuna e Parisit",
     category: "prona",
     categoryName: "Prona",
@@ -145,6 +151,7 @@ const LISTINGS = {
     sellerType: "Biznes"
   },
   '94': {
+    sellerId: 'prona-plus',
     title: "Garsonierë me qira 38 m², Prishtinë Qendër (çmimi mujor)",
     category: "prona",
     categoryName: "Prona",
@@ -168,6 +175,7 @@ const LISTINGS = {
     sellerType: "Biznes"
   },
   '106': {
+    sellerId: 'mobileria-prizren',
     title: "Karrige zyre ergonomike me mbështetëse koke",
     category: "mobilje",
     categoryName: "Mobilje",
@@ -191,6 +199,7 @@ const LISTINGS = {
     sellerType: "Biznes"
   },
   '112': {
+    sellerId: 'mobileria-prizren',
     title: "Llambë dyshemeje me dritë të ngrohtë, stil skandinav",
     category: "mobilje",
     categoryName: "Mobilje",
@@ -214,6 +223,7 @@ const LISTINGS = {
     sellerType: "Biznes"
   },
   '99': {
+    sellerId: 'sport-zone-shkup',
     title: "Nike Air Max 90, të bardha, numri 43",
     category: "veshje",
     categoryName: "Veshje",
@@ -237,6 +247,7 @@ const LISTINGS = {
     sellerType: "Biznes"
   },
   '114': {
+    sellerId: 'sport-zone-shkup',
     title: "Biçikletë mali Giant Talon 3, rrota 29\"",
     category: "sport",
     categoryName: "Sport & Hobi",
@@ -260,6 +271,7 @@ const LISTINGS = {
     sellerType: "Biznes"
   },
   '128': {
+    sellerId: 'fatlinda-rexhepi',
     title: "Mace britanike me qime të shkurtra, 4 muajshe",
     category: "kafshe",
     categoryName: "Kafshë",
@@ -373,6 +385,7 @@ function showListing() {
   setText('seller-name', listing.seller);
   setText('seller-type', listing.sellerType);
   setText('seller-location', listing.city + ', ' + listing.area);
+  document.getElementById('seller-link').href = 'profili.html?id=' + listing.sellerId;
 }
 
 showListing();

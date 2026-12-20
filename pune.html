@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vende pune nga kompanitë në Shqipëri e Kosovë: kërko, filtro dhe apliko (demonstrim).">
+  <title>Punë – MerrJep</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+  <script src="js/pune.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="logo" aria-label="MerrJep – Kryefaqja">MerrJep<span class="logo__dot"></span></a>
+
+      <form class="search-bar header__search" action="katalogu.html" method="get" role="search">
+        <label for="header-search" class="visually-hidden">Kërko njoftime</label>
+        <input id="header-search" class="search-bar__input" type="search" name="q" placeholder="Kërko produkte, marka, kategori...">
+        <button type="submit" class="search-bar__button" aria-label="Kërko">
+          <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+      </form>
+
+      <nav class="header__menu" aria-label="Menyja kryesore">
+        <ul>
+        <li><a href="index.html">Kryefaqja</a></li>
+        <li><a href="katalogu.html">Njoftimet</a></li>
+        <li><a href="pune.html" aria-current="page">Punë</a></li>
+        <li><a href="kontakti.html">Kontakti</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="katalogu.html#te-ruajturat" class="header__icon-link" aria-label="Njoftimet e ruajtura">
+          <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg>
+          <span class="header__badge" id="fav-badge" hidden>0</span>
+        </a>
+        <a href="hyrja.html" class="header__icon-link" aria-label="Hyr ose regjistrohu">
+          <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+        </a>
+        <a href="posto.html" class="btn btn--primary btn--pill header__post" aria-label="Posto Njoftim">
+          <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          <span>Posto Njoftim</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="jobs-hero">
+      <div class="container jobs-hero__inner">
+        <h1>Gjej Punën e Ëndrrave Tuaja</h1>
+        <p class="jobs-hero__subtitle">Mundësi pune aktive nga kompanitë më të mira në Shqipëri e Kosovë</p>
+
+        <form class="jobs-search" id="jobs-search" action="#" role="search">
+          <label class="jobs-search__query">
+            <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <span class="visually-hidden">Titulli i punës ose kompania</span>
+            <input id="job-query" name="q" type="search" placeholder="Kërko titullin e punës, kompaninë...">
+          </label>
+          <label class="jobs-search__city">
+            <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+            <span class="visually-hidden">Qyteti</span>
+            <select id="job-city" name="qyteti"><option value="">Kudo</option><option value="Tiranë">Tiranë</option><option value="Durrës">Durrës</option><option value="Vlorë">Vlorë</option><option value="Shkodër">Shkodër</option><option value="Elbasan">Elbasan</option><option value="Korçë">Korçë</option><option value="Fier">Fier</option><option value="Berat">Berat</option><option value="Sarandë">Sarandë</option><option value="Prishtinë">Prishtinë</option><option value="Prizren">Prizren</option><option value="Pejë">Pejë</option><option value="Gjakovë">Gjakovë</option><option value="Ferizaj">Ferizaj</option><option value="Gjilan">Gjilan</option><option value="Mitrovicë">Mitrovicë</option><option value="Shkup">Shkup</option><option value="Tetovë">Tetovë</option></select>
+          </label>
+          <button type="submit" class="jobs-search__button">Kërko Punë</button>
+        </form>
+
+        <ul class="jobs-hero__stats">
+          <li>✦ 16 Vende Punë</li>
+          <li>✦ 14 Kompani</li>
+          <li>✦ 4 Punë Sot</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="job-filter-bar">
+      <div class="container job-filter-bar__inner">
+        <div class="job-filter-bar__chips">
+          <span class="job-filter-bar__label">Filtro:</span>
+          <button type="button" class="job-chip job-chip--active" id="job-reset">Të gjitha</button>
+          <button type="button" class="job-chip" data-type="full-time">Full-time</button>
+          <button type="button" class="job-chip" data-type="part-time">Part-time</button>
+          <button type="button" class="job-chip" data-type="remote">Remote</button>
+          <button type="button" class="job-chip" data-type="hybrid">Hybrid</button>
+          <button type="button" class="job-chip" data-type="internship">Internship</button>
+          <span class="job-filter-bar__divider"></span>
+          <button type="button" class="job-chip" data-industry="it">IT &amp; Tech</button>
+          <button type="button" class="job-chip" data-industry="marketing">Marketing</button>
+          <button type="button" class="job-chip" data-industry="finance">Finance</button>
+          <button type="button" class="job-chip" data-industry="design">Design</button>
+          <button type="button" class="job-chip" data-industry="sales">Sales</button>
+        </div>
+        <label class="job-sort">
+          <span>Rendito:</span>
+          <span class="job-sort__select">
+            <select id="job-sort" name="renditja">
+              <option value="te-rejat">Më të rejat</option>
+              <option value="paga-larte">Paga më e lartë</option>
+              <option value="paga-ulet">Paga më e ulët</option>
+            </select>
+          </span>
+        </label>
+      </div>
+    </div>
+
+    <div class="jobs-page container" id="jobs-results">
+      <aside class="jobs-page__sidebar" aria-label="Filtrat e punës">
+        <section class="card job-filters__card">
+          <h2 id="experience-title">Eksperienca</h2>
+          <div role="radiogroup" aria-labelledby="experience-title">
+              <button type="button" role="radio" aria-checked="false" class="radio-option" data-experience="pa-eksperience"><span class="radio-option__circle"></span>Pa eksperiencë</button>
+              <button type="button" role="radio" aria-checked="false" class="radio-option" data-experience="1-2"><span class="radio-option__circle"></span>1–2 vite</button>
+              <button type="button" role="radio" aria-checked="false" class="radio-option" data-experience="3-5"><span class="radio-option__circle"></span>3–5 vite</button>
+              <button type="button" role="radio" aria-checked="false" class="radio-option" data-experience="5+"><span class="radio-option__circle"></span>5+ vite</button>
+          </div>
+        </section>
+        <section class="card job-filters__card">
+          <h2>Industria</h2>
+            <label class="checkbox"><input type="checkbox" name="industria" value="it"><span class="checkbox__box"><svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="checkbox__label">IT &amp; Teknologji</span></label>
+            <label class="checkbox"><input type="checkbox" name="industria" value="marketing"><span class="checkbox__box"><svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="checkbox__label">Marketing &amp; Media</span></label>
+            <label class="checkbox"><input type="checkbox" name="industria" value="finance"><span class="checkbox__box"><svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="checkbox__label">Finance &amp; Kontabilitet</span></label>
+            <label class="checkbox"><input type="checkbox" name="industria" value="design"><span class="checkbox__box"><svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="checkbox__label">Dizajn &amp; Kreativitet</span></label>
+            <label class="checkbox"><input type="checkbox" name="industria" value="sales"><span class="checkbox__box"><svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="checkbox__label">Shitje &amp; Tregti</span></label>
+            <label class="checkbox"><input type="checkbox" name="industria" value="education"><span class="checkbox__box"><svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="checkbox__label">Arsim &amp; Trajnim</span></label>
+        </section>
+      </aside>
+
+      <section class="jobs-page__results" aria-labelledby="jobs-count">
+        <h2 class="jobs-page__count" id="jobs-count">16 Vende Punë</h2>
+        <div class="jobs-list" id="jobs-list">
+          <article class="job-card job-card--featured" data-id="j1" data-type="full-time" data-industry="it" data-experience="5+" data-city="Tiranë" data-salary="1700" data-minutes="90">
+          <span class="job-card__featured">★ E veçuar</span>
+            <div class="job-card__logo" aria-hidden="true">TS</div>
+            <div class="job-card__main">
+              <h3 class="job-card__title">Senior Software Engineer</h3>
+              <p class="job-card__company">TechAlb Solutions</p>
+              <div class="job-card__tags">
+                <span class="tag tag--blue">Full-time</span>
+              </div>
+              <p class="job-card__description">Kërkojmë inxhinier të lartë softueri me 5+ vite eksperiencë në zhvillimin full-stack.</p>
+              <ul class="job-card__skills"><li>React</li><li>Node.js</li><li>PostgreSQL</li></ul>
+            </div>
+            <div class="job-card__side">
+              <p class="job-card__salary">1,250–1,700 €/muaj</p>
+              <p class="job-card__city"><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Tiranë</p>
+              <p class="job-card__date">Sot</p>
+              <div class="job-card__actions">
+                <button type="button" class="job-card__save" aria-pressed="false" aria-label="Ruaj punën"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg></button>
+                <button type="button" class="btn btn--primary job-card__apply">Apliko <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+              </div>
+            </div>
+          </article>
+          <article class="job-card" data-id="j2" data-type="full-time" data-industry="marketing" data-experience="3-5" data-city="Prishtinë" data-salary="1000" data-minutes="1500">
+            <div class="job-card__logo" aria-hidden="true">DK</div>
+            <div class="job-card__main">
+              <h3 class="job-card__title">Marketing Manager</h3>
+              <p class="job-card__company">Digital Kosova</p>
+              <div class="job-card__tags">
+                <span class="tag tag--blue">Full-time</span>
+              <span class="tag tag--red">Urgjent</span>
+              </div>
+              <p class="job-card__description">Roli përfshin menaxhimin e fushatave digjitale, analizën e të dhënave.</p>
+              <ul class="job-card__skills"><li>SEO</li><li>Google Ads</li><li>Social Media</li></ul>
+            </div>
+            <div class="job-card__side">
+              <p class="job-card__salary">650–1,000 €/muaj</p>
+              <p class="job-card__city"><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Prishtinë</p>
+              <p class="job-card__date">1 ditë më parë</p>
+              <div class="job-card__actions">
+                <button type="button" class="job-card__save" aria-pressed="false" aria-label="Ruaj punën"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg></button>
+                <button type="button" class="btn btn--primary job-card__apply">Apliko <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+              </div>
+            </div>
+          </article>
+          <article class="job-card" data-id="j3" data-type="remote" data-industry="design" data-experience="1-2" data-city="Prizren" data-salary="1200" data-minutes="2900">
+            <div class="job-card__logo" aria-hidden="true">CS</div>
+            <div class="job-card__main">
+              <h3 class="job-card__title">UX/UI Designer</h3>
+              <p class="job-card__company">Creative Studio Sh.p.k</p>
+              <div class="job-card__tags">
+                <span class="tag tag--green">Remote</span>
+              </div>
+              <p class="job-card__description">Krijimi i ndërfaqeve intuitive për aplikacionet mobile dhe web. Punë e plotë remote.</p>
+              <ul class="job-card__skills"><li>Figma</li><li>Prototyping</li><li>User Research</li></ul>
+            </div>
+            <div class="job-card__side">
+              <p class="job-card__salary">850–1,200 €/muaj</p>
+              <p class="job-card__city"><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Prizren</p>
+              <p class="job-card__date">2 ditë më parë</p>
+              <div class="job-card__actions">
+                <button type="button" class="job-card__save" aria-pressed="false" aria-label="Ruaj punën"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg></button>
+                <button type="button" class="btn btn--primary job-card__apply">Apliko <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+              </div>
+            </div>
+          </article>
+          <article class="job-card" data-id="j4" data-type="hybrid" data-industry="finance" data-experience="3-5" data-city="Gjakovë" data-salary="1100" data-minutes="4400">
+            <div class="job-card__logo" aria-hidden="true">BK</div>
+            <div class="job-card__main">
+              <h3 class="job-card__title">Financial Analyst</h3>
+              <p class="job-card__company">Banka Kombëtare</p>
+              <div class="job-card__tags">
+                <span class="tag tag--amber">Hybrid</span>
+              </div>
+              <p class="job-card__description">Analizë e pasqyrave financiare, raportim rregullator dhe mbështetje vendimmarrëse.</p>
+              <ul class="job-card__skills"><li>Excel</li><li>Power BI</li><li>IFRS</li></ul>
+            </div>
+            <div class="job-card__side">
+              <p class="job-card__salary">750–1,100 €/muaj</p>
+              <p class="job-card__city"><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Gjakovë</p>
+              <p class="job-card__date">3 ditë më parë</p>
+              <div class="job-card__actions">
+                <button type="button" class="job-card__save" aria-pressed="false" aria-label="Ruaj punën"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg></button>
+                <button type="button" class="btn btn--primary job-card__apply">Apliko <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+              </div>
+            </div>
+          </article>
+          <article class="job-card" data-id="j5" data-type="full-time" data-industry="it" data-experience="3-5" data-city="Pejë" data-salary="1500" data-minutes="5800">
+            <div class="job-card__logo" aria-hidden="true">S</div>
+            <div class="job-card__main">
+              <h3 class="job-card__title">Backend Developer (Python)</h3>
+              <p class="job-card__company">StartupAL</p>
+              <div class="job-card__tags">
+                <span class="tag tag--blue">Full-time</span>
+              <span class="tag tag--red">Urgjent</span>
+              </div>
+              <p class="job-card__description">Zhvillimi i API-ve të performancës së lartë dhe mikroshërbimeve për platformën SaaS.</p>
+              <ul class="job-card__skills"><li>Python</li><li>Django</li><li>AWS</li><li>Docker</li></ul>
+            </div>
+            <div class="job-card__side">
+              <p class="job-card__salary">1,100–1,500 €/muaj</p>
+              <p class="job-card__city"><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Pejë</p>
+              <p class="job-card__date">4 ditë më parë</p>
+              <div class="job-card__actions">
+                <button type="button" class="job-card__save" aria-pressed="false" aria-label="Ruaj punën"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg></button>
+                <button type="button" class="btn btn--primary job-card__apply">Apliko <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+              </div>
+            </div>
+          </article>
+          <article class="job-card" data-id="j6" data-type="part-time" data-industry="sales" data-experience="pa-eksperience" data-city="Durrës" data-salary="500" data-minutes="10100">
+            <div class="job-card__logo" aria-hidden="true">AG</div>
+            <div class="job-card__main">
+              <h3 class="job-card__title">Sales Representative</h3>
+              <p class="job-card__company">AutoKos Group</p>
+              <div class="job-card__tags">
+                <span class="tag tag--purple">Part-time</span>
+              </div>
+              <p class="job-card__description">Prezantimi dhe shitja e automjeteve të reja dhe të përdorura. Komision tërheqës.</p>
+              <ul class="job-card__skills"><li>Negocim</li><li>CRM</li><li>B2B</li></ul>
+            </div>
+            <div class="job-card__side">
+              <p class="job-card__salary">500 € + komision</p>
+              <p class="job-card__city"><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Durrës</p>
+              <p class="job-card__date">7 ditë më parë</p>
+              <div class="job-card__actions">
+                <button type="button" class="job-card__save" aria-pressed="false" aria-label="Ruaj punën"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg></button>
+                <button type="button" class="btn btn--primary job-card__apply">Apliko <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+              </div>
+            </div>
+          </article>
+          <article class="job-card job-card--featured" data-id="j7" data-type="hybrid" data-industry="it" data-experience="1-2" data-city="Prishtinë" data-salary="1200" data-minutes="240">
+          <span class="job-card__featured">★ E veçuar</span>
+            <div class="job-card__logo" aria-hidden="true">KL</div>
+            <div class="job-card__main">
+              <h3 class="job-card__title">Frontend Developer (React)</h3>
+              <p class="job-card__company">Kodi Labs</p>
+              <div class="job-card__tags">
+                <span class="tag tag--amber">Hybrid</span>
+              </div>
+              <p class="job-card__description">Ndërtimi i ndërfaqeve moderne me React për klientë ndërkombëtarë. Ekip i ri dhe mentorim i vazhdueshëm.</p>
+              <ul class="job-card__skills"><li>React</li><li>JavaScript</li><li>CSS</li></ul>
+            </div>
+            <div class="job-card__side">
+              <p class="job-card__salary">800–1,200 €/muaj</p>
+              <p class="job-card__city"><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Prishtinë</p>
+              <p class="job-card__date">Sot</p>
+              <div class="job-card__actions">
+                <button type="button" class="job-card__save" aria-pressed="false" aria-label="Ruaj punën"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg></button>
+                <button type="button" class="btn btn--primary job-card__apply">Apliko <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+              </div>
+            </div>
+          </article>
+          <article class="job-card" data-id="j8" data-type="internship" data-industry="it" data-experience="pa-eksperience" data-city="Tiranë" data-salary="450" data-minutes="600">
+            <div class="job-card__logo" aria-hidden="true">TS</div>
+            <div class="job-card__main">
+              <h3 class="job-card__title">Junior QA Tester</h3>
+              <p class="job-card__company">TechAlb Solutions</p>
+              <div class="job-card__tags">
+                <span class="tag tag--blue">Internship</span>
+              </div>
+              <p class="job-card__description">Praktikë 6-mujore në testimin e aplikacioneve web dhe mobile, me mundësi punësimi.</p>
+              <ul class="job-card__skills"><li>Testim manual</li><li>Jira</li><li>Bazat e SQL</li></ul>
+            </div>
+            <div class="job-card__side">
+              <p class="job-card__salary">300–450 €/muaj</p>
+              <p class="job-card__city"><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Tiranë</p>
+              <p class="job-card__date">Sot</p>
+              <div class="job-card__actions">
+                <button type="button" class="job-card__save" aria-pressed="false" aria-label="Ruaj punën"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg></button>
+                <button type="button" class="btn btn--primary job-card__apply">Apliko <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+              </div>
+            </div>
+          </article>
+          <article class="job-card" data-id="j9" data-type="part-time" data-industry="marketing" data-experience="1-2" data-city="Tiranë" data-salary="600" data-minutes="3000">
+            <div class="job-card__logo" aria-hidden="true">MP</div>
+            <div class="job-card__main">
+              <h3 class="job-card__title">Social Media Specialist</h3>
+              <p class="job-card__company">Media Plus</p>
+              <div class="job-card__tags">
+                <span class="tag tag--purple">Part-time</span>
+              </div>
+              <p class="job-card__description">Krijimi i përmbajtjes dhe menaxhimi i rrjeteve sociale për disa marka lokale.</p>
+              <ul class="job-card__skills"><li>Instagram</li><li>Canva</li><li>Copywriting</li></ul>
+            </div>
+            <div class="job-card__side">
+              <p class="job-card__salary">400–600 €/muaj</p>
+              <p class="job-card__city"><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Tiranë</p>
+              <p class="job-card__date">2 ditë më parë</p>
+              <div class="job-card__actions">
+                <button type="button" class="job-card__save" aria-pressed="false" aria-label="Ruaj punën"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg></button>
+                <button type="button" class="btn btn--primary job-card__apply">Apliko <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+              </div>
+            </div>
+          </article>
+          <article class="job-card" data-id="j10" data-type="full-time" data-industry="design" data-experience="1-2" data-city="Tiranë" data-salary="850" data-minutes="4500">
+            <div class="job-card__logo" aria-hidden="true">PA</div>
+            <div class="job-card__main">
+              <h3 class="job-card__title">Graphic Designer</h3>
+              <p class="job-card__company">Pixel Art Studio</p>
+              <div class="job-card__tags">
+                <span class="tag tag--blue">Full-time</span>
+              </div>
+              <p class="job-card__description">Dizajn i materialeve promovuese, logove dhe identitetit vizual për klientët e studios.</p>
+              <ul class="job-card__skills"><li>Illustrator</li><li>Photoshop</li><li>Branding</li></ul>
+            </div>
+            <div class="job-card__side">
+              <p class="job-card__salary">600–850 €/muaj</p>
+              <p class="job-card__city"><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Tiranë</p>
+              <p class="job-card__date">3 ditë më parë</p>
+              <div class="job-card__actions">
+                <button type="button" class="job-card__save" aria-pressed="false" aria-label="Ruaj punën"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg></button>
+                <button type="button" class="btn btn--primary job-card__apply">Apliko <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+              </div>
+            </div>
+          </article>
+          <article class="job-card" data-id="j11" data-type="full-time" data-industry="finance" data-experience="3-5" data-city="Prishtinë" data-salary="950" data-minutes="7300">
+            <div class="job-card__logo" aria-hidden="true">FP</div>
+            <div class="job-card__main">
+              <h3 class="job-card__title">Kontabilist/e</h3>
+              <p class="job-card__company">Financa Pro</p>
+              <div class="job-card__tags">
+                <span class="tag tag--blue">Full-time</span>
+              </div>
+              <p class="job-card__description">Mbajtja e librave kontabël, deklarimet tatimore dhe raportet mujore për klientët.</p>
+              <ul class="job-card__skills"><li>Kontabilitet</li><li>Excel</li><li>Tatimet</li></ul>
+            </div>
+            <div class="job-card__side">
+              <p class="job-card__salary">700–950 €/muaj</p>
+              <p class="job-card__city"><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Prishtinë</p>
+              <p class="job-card__date">5 ditë më parë</p>
+              <div class="job-card__actions">
+                <button type="button" class="job-card__save" aria-pressed="false" aria-label="Ruaj punën"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg></button>
+                <button type="button" class="btn btn--primary job-card__apply">Apliko <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+              </div>
+            </div>
+          </article>
+          <article class="job-card" data-id="j12" data-type="part-time" data-industry="education" data-experience="1-2" data-city="Ferizaj" data-salary="650" data-minutes="10200">
+            <div class="job-card__logo" aria-hidden="true">SH</div>
+            <div class="job-card__main">
+              <h3 class="job-card__title">Mësues/e i Anglishtes</h3>
+              <p class="job-card__company">Shkolla Horizont</p>
+              <div class="job-card__tags">
+                <span class="tag tag--purple">Part-time</span>
+              </div>
+              <p class="job-card__description">Mësimdhënie e gjuhës angleze për nxënës 10–15 vjeç, pasdite.</p>
+              <ul class="job-card__skills"><li>Anglisht C1</li><li>Mësimdhënie</li><li>Komunikim</li></ul>
+            </div>
+            <div class="job-card__side">
+              <p class="job-card__salary">450–650 €/muaj</p>
+              <p class="job-card__city"><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Ferizaj</p>
+              <p class="job-card__date">7 ditë më parë</p>
+              <div class="job-card__actions">
+                <button type="button" class="job-card__save" aria-pressed="false" aria-label="Ruaj punën"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg></button>
+                <button type="button" class="btn btn--primary job-card__apply">Apliko <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+              </div>
+            </div>
+          </article>
+          <article class="job-card" data-id="j13" data-type="remote" data-industry="it" data-experience="5+" data-city="Prishtinë" data-salary="2100" data-minutes="8700">
+            <div class="job-card__logo" aria-hidden="true">CK</div>
+            <div class="job-card__main">
+              <h3 class="job-card__title">DevOps Engineer</h3>
+              <p class="job-card__company">Cloudify Kosova</p>
+              <div class="job-card__tags">
+                <span class="tag tag--green">Remote</span>
+              <span class="tag tag--red">Urgjent</span>
+              </div>
+              <p class="job-card__description">Menaxhimi i infrastrukturës cloud, automatizimi i deploy-ve dhe monitorimi i sistemeve.</p>
+              <ul class="job-card__skills"><li>Kubernetes</li><li>Terraform</li><li>CI/CD</li></ul>
+            </div>
+            <div class="job-card__side">
+              <p class="job-card__salary">1,500–2,100 €/muaj</p>
+              <p class="job-card__city"><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Prishtinë</p>
+              <p class="job-card__date">6 ditë më parë</p>
+              <div class="job-card__actions">
+                <button type="button" class="job-card__save" aria-pressed="false" aria-label="Ruaj punën"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg></button>
+                <button type="button" class="btn btn--primary job-card__apply">Apliko <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+              </div>
+            </div>
+          </article>
+          <article class="job-card" data-id="j14" data-type="part-time" data-industry="education" data-experience="3-5" data-city="Shkodër" data-salary="800" data-minutes="1600">
+            <div class="job-card__logo" aria-hidden="true">AD</div>
+            <div class="job-card__main">
+              <h3 class="job-card__title">Trajner/e IT</h3>
+              <p class="job-card__company">Akademia Digjitale</p>
+              <div class="job-card__tags">
+                <span class="tag tag--purple">Part-time</span>
+              </div>
+              <p class="job-card__description">Mbajtja e kurseve të programimit për të rinj, në mbrëmje dhe fundjavë.</p>
+              <ul class="job-card__skills"><li>JavaScript</li><li>HTML & CSS</li><li>Prezantim</li></ul>
+            </div>
+            <div class="job-card__side">
+              <p class="job-card__salary">500–800 €/muaj</p>
+              <p class="job-card__city"><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Shkodër</p>
+              <p class="job-card__date">1 ditë më parë</p>
+              <div class="job-card__actions">
+                <button type="button" class="job-card__save" aria-pressed="false" aria-label="Ruaj punën"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg></button>
+                <button type="button" class="btn btn--primary job-card__apply">Apliko <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+              </div>
+            </div>
+          </article>
+          <article class="job-card" data-id="j15" data-type="internship" data-industry="finance" data-experience="pa-eksperience" data-city="Tiranë" data-salary="500" data-minutes="300">
+            <div class="job-card__logo" aria-hidden="true">BK</div>
+            <div class="job-card__main">
+              <h3 class="job-card__title">Data Analyst Intern</h3>
+              <p class="job-card__company">Banka Kombëtare</p>
+              <div class="job-card__tags">
+                <span class="tag tag--blue">Internship</span>
+              </div>
+              <p class="job-card__description">Praktikë në departamentin e analizave: përpunim të dhënash dhe raporte vizuale.</p>
+              <ul class="job-card__skills"><li>Excel</li><li>SQL</li><li>Power BI</li></ul>
+            </div>
+            <div class="job-card__side">
+              <p class="job-card__salary">350–500 €/muaj</p>
+              <p class="job-card__city"><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Tiranë</p>
+              <p class="job-card__date">Sot</p>
+              <div class="job-card__actions">
+                <button type="button" class="job-card__save" aria-pressed="false" aria-label="Ruaj punën"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg></button>
+                <button type="button" class="btn btn--primary job-card__apply">Apliko <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+              </div>
+            </div>
+          </article>
+          <article class="job-card" data-id="j16" data-type="full-time" data-industry="sales" data-experience="1-2" data-city="Durrës" data-salary="700" data-minutes="4300">
+            <div class="job-card__logo" aria-hidden="true">SE</div>
+            <div class="job-card__main">
+              <h3 class="job-card__title">Agjent/e Shitjesh</h3>
+              <p class="job-card__company">Shtëpia e Mobileve</p>
+              <div class="job-card__tags">
+                <span class="tag tag--blue">Full-time</span>
+              </div>
+              <p class="job-card__description">Këshillimi i klientëve në sallon dhe shitja e mobiljeve. Bonus mujor sipas shitjeve.</p>
+              <ul class="job-card__skills"><li>Shitje</li><li>Komunikim</li><li>Excel</li></ul>
+            </div>
+            <div class="job-card__side">
+              <p class="job-card__salary">450 € + bonus</p>
+              <p class="job-card__city"><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Durrës</p>
+              <p class="job-card__date">2 ditë më parë</p>
+              <div class="job-card__actions">
+                <button type="button" class="job-card__save" aria-pressed="false" aria-label="Ruaj punën"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg></button>
+                <button type="button" class="btn btn--primary job-card__apply">Apliko <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="empty-state" id="jobs-empty" hidden>
+          <span class="empty-state__icon"><svg class="icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></span>
+          <h3>Asnjë punë nuk u gjet</h3>
+          <p>Provoni të ndryshoni filtrat ose kërkimin.</p>
+          <button type="button" class="btn btn--primary" id="jobs-clear">Pastro të gjithë filtrat</button>
+        </div>
+      </section>
+    </div>
+
+    <!-- Dritarja e aplikimit (shfaqet me JavaScript) -->
+    <div class="modal" id="apply-modal" hidden>
+      <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="apply-title">
+        <button type="button" class="modal__close" id="apply-close" aria-label="Mbyll"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+        <h2 class="modal__title" id="apply-title">Apliko: <span id="apply-job">–</span></h2>
+        <p class="apply-company" id="apply-company">–</p>
+        <div class="alert alert--success" id="apply-success" role="status" hidden></div>
+        <form id="apply-form" action="#" method="post" novalidate>
+          <div class="form-field">
+            <label class="form-label" for="apply-name">Emri dhe mbiemri <span class="required">*</span></label>
+            <input class="form-input" id="apply-name" name="emri" type="text" autocomplete="name" required>
+            <p class="form-error" id="apply-name-error" hidden></p>
+          </div>
+          <div class="form-field">
+            <label class="form-label" for="apply-email">Email <span class="required">*</span></label>
+            <input class="form-input" id="apply-email" name="email" type="email" autocomplete="email" required>
+            <p class="form-error" id="apply-email-error" hidden></p>
+          </div>
+          <div class="form-field">
+            <label class="form-label" for="apply-letter">Pse jeni kandidati i duhur? <span class="required">*</span></label>
+            <textarea class="form-input" id="apply-letter" name="letra" rows="4" required></textarea>
+            <p class="form-hint">Të paktën 20 karaktere.</p>
+            <p class="form-error" id="apply-letter-error" hidden></p>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block">Dërgo aplikimin</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <section class="footer__brand" aria-label="Rreth MerrJep">
+        <a href="index.html" class="logo logo--light">MerrJep</a>
+        <p>Platforma e reklamave të klasifikuara. Shit &amp; blej shpejt, lehtë dhe falas.</p>
+        <div class="footer__apps">
+          <a class="footer__app" href="https://www.apple.com/app-store/" target="_blank" rel="noopener">
+            <svg class="icon" width="26" height="26" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.9-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.2.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6 0 0-2.5-1-2.5-3.8ZM14.2 5.8c.6-.8 1.1-1.8 1-2.8-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.7-1 2.7 1 .1 2-.5 2.7-1.3Z"/></svg>
+            <span><small>Shkarko nga</small>App Store</span>
+          </a>
+          <a class="footer__app" href="https://play.google.com/store" target="_blank" rel="noopener">
+            <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16l13-8Z"/></svg>
+            <span><small>Shkarko nga</small>Google Play</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="footer__column">
+        <h2 class="footer__title">Faqet</h2>
+        <ul>
+          <li><a href="index.html">Kryefaqja</a></li>
+          <li><a href="katalogu.html">Njoftimet</a></li>
+          <li><a href="pune.html">Punë</a></li>
+          <li><a href="kontakti.html">Kontakti</a></li>
+          <li><a href="hyrja.html">Hyr / Regjistrohu</a></li>
+          <li><a href="posto.html">Posto njoftim</a></li>
+        </ul>
+      </section>
+
+      <section class="footer__column">
+        <h2 class="footer__title">Kategoritë</h2>
+        <ul>
+          <li><a href="katalogu.html?kategoria=makina">Makina</a></li>
+          <li><a href="katalogu.html?kategoria=prona">Prona</a></li>
+          <li><a href="katalogu.html?kategoria=elektronike">Elektronikë</a></li>
+          <li><a href="katalogu.html?kategoria=veshje">Veshje</a></li>
+        </ul>
+      </section>
+
+      <section class="footer__column">
+        <h2 class="footer__title">Na kontaktoni</h2>
+        <ul>
+          <li><a href="mailto:info@merrjep.example">info@merrjep.example</a></li>
+          <li><a href="tel:+38338000000">+383 38 000 000</a></li>
+          <li>Prishtinë, Kosovë</li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© 2026 MerrJep. Projekt studentor për lëndën “Programimi në WWW” – njoftimet, çmimet dhe statistikat janë demonstruese.</p>
+    </div>
+  </footer>
+</body>
+</html>
