@@ -1,0 +1,23 @@
+.star-rating {
+  display: inline-flex;
+  gap: 3px;
+}
+
+.star-rating .icon {
+  color: var(--gray-300);
+}
+
+.star-rating .star-rating__star--on,
+.star-rating .star-rating__star--on .icon {
+  color: var(--amber-500);
+}
+
+.star-rating--input button {
+  display: flex;
+  padding: 2px;
+  transition: transform 0.1s;
+}
+
+.star-rating--input button:hover {
+  transform: scale(1.15);
+}

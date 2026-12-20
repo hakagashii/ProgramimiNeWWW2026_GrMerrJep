@@ -1,0 +1,50 @@
+.category-nav {
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+}
+
+.category-nav__list {
+  display: flex;
+  gap: 2px;
+  overflow-x: auto;
+  scrollbar-width: none; /* fsheh shiritin e scroll-it */
+}
+
+.category-nav__list::-webkit-scrollbar {
+  display: none;
+}
+
+.category-nav__item {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-shrink: 0;
+  height: 46px;
+  padding: 0 10px;
+  font-size: 14.5px;
+  color: var(--gray-700);
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s;
+}
+
+.category-nav__item .icon {
+  color: var(--gray-500);
+}
+
+.category-nav__item:hover,
+.category-nav__item:hover .icon {
+  color: var(--primary);
+}
+
+.category-nav__item--active,
+.category-nav__item--active .icon {
+  color: var(--primary);
+  font-weight: 600;
+  border-bottom-color: var(--primary);
+}
+
+@media (min-width: 1280px) {
+  .category-nav__list {
+    justify-content: space-between;
+  }
+}

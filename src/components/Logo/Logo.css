@@ -1,0 +1,24 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  color: var(--primary);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.logo__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--primary);
+  margin-top: -6px;
+}
+
+.logo--light {
+  color: #fff;
+  font-size: 30px;
+}

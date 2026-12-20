@@ -1,0 +1,148 @@
+.seller-page {
+  flex: 1;
+  width: 100%;
+  padding-top: 28px;
+  padding-bottom: 64px;
+}
+
+.seller-page .tabs {
+  margin-top: 24px;
+}
+
+/* ---------- Rishikimet ---------- */
+.reviews {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.reviews__summary {
+  padding: 24px;
+  text-align: center;
+}
+
+.reviews__average {
+  font-size: 44px;
+  font-weight: 900;
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.reviews__total {
+  margin-top: 4px;
+  font-size: 14px;
+  color: var(--gray-500);
+}
+
+.reviews__bars {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.reviews__bars li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--gray-600);
+}
+
+.reviews__bar {
+  flex: 1;
+  height: 8px;
+  border-radius: 4px;
+  background: var(--gray-100);
+  overflow: hidden;
+}
+
+.reviews__bar span {
+  display: block;
+  height: 100%;
+  border-radius: 4px;
+  background: var(--amber-500);
+}
+
+.reviews__count {
+  width: 30px;
+  text-align: right;
+  color: var(--gray-400);
+}
+
+.reviews__main {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.review-form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 20px 22px;
+  border: 1px dashed var(--gray-300);
+  border-radius: var(--radius-lg);
+  background: #fff;
+}
+
+.review-form h3 {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.review-form .alert {
+  margin: 0;
+  width: 100%;
+}
+
+.review-form--login {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  color: var(--gray-600);
+}
+
+.reviews__list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.review {
+  padding: 18px 20px;
+}
+
+.review__header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.review__header > div {
+  flex: 1;
+}
+
+.review__author {
+  font-weight: 700;
+}
+
+.review__date {
+  font-size: 13px;
+  color: var(--gray-400);
+}
+
+.review__text {
+  margin-top: 10px;
+  color: var(--gray-700);
+  font-size: 14.5px;
+}
+
+@media (max-width: 860px) {
+  .reviews {
+    grid-template-columns: 1fr;
+  }
+}

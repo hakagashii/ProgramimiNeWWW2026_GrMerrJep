@@ -1,0 +1,306 @@
+.search-bar {
+  position: relative; /* lista e sugjerimeve pozicionohet poshtë fushës */
+  display: flex;
+  align-items: center;
+  width: 100%;
+  background: var(--gray-100);
+  border: 1.5px solid transparent;
+  border-radius: var(--radius-full);
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.search-bar:focus-within {
+  border-color: var(--red-500);
+  background: #fff;
+}
+
+.search-bar__input {
+  flex: 1;
+  min-width: 0;
+  height: 42px;
+  padding: 0 8px 0 22px;
+  border: none;
+  background: transparent;
+  font-size: 15px;
+  color: var(--gray-900);
+}
+
+.search-bar__input:focus {
+  outline: none;
+}
+
+.search-bar__input::placeholder {
+  color: var(--gray-400);
+}
+
+/* heq "x"-in e shfletuesit te input type="search" */
+.search-bar__input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.search-bar__city {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 14px;
+  border-left: 1.5px solid var(--gray-200);
+  color: var(--primary);
+  cursor: pointer;
+}
+
+.search-bar__city select {
+  appearance: none;
+  border: none;
+  background: transparent;
+  font-size: 15px;
+  color: var(--gray-700);
+  cursor: pointer;
+  padding: 2px 0;
+  max-width: 120px;
+}
+
+.search-bar__city select:focus {
+  outline: none;
+}
+
+.search-bar__button {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin: -1.5px -1.5px -1.5px 0;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  box-shadow: var(--shadow-red);
+  transition: background-color 0.15s;
+}
+
+.search-bar__button:hover {
+  background: var(--red-700);
+}
+
+/* Butoni × që pastron tekstin */
+.search-bar__clear {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: var(--gray-200);
+  color: var(--gray-600);
+}
+
+.search-bar__clear:hover {
+  background: var(--gray-300);
+  color: var(--gray-900);
+}
+
+/* ---------- Sugjerimet gjatë shkrimit ---------- */
+.search-suggestions {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  z-index: 120;
+  padding: 6px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow-lg);
+  text-align: left;
+}
+
+.search-suggestions__empty {
+  padding: 14px 12px;
+  font-size: 14px;
+  color: var(--gray-500);
+}
+
+.search-suggestions__empty strong {
+  color: var(--gray-900);
+}
+
+.search-suggestions__groups {
+  padding-bottom: 6px;
+  margin-bottom: 6px;
+  border-bottom: 1px solid var(--border);
+}
+
+.search-suggestions__groups a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  color: var(--gray-700);
+}
+
+.search-suggestions__groups a > span:first-of-type {
+  flex: 1;
+  min-width: 0;
+}
+
+.search-suggestions__groups .icon {
+  color: var(--gray-400);
+}
+
+.search-suggestions__groups small {
+  color: var(--gray-400);
+  font-size: 13px;
+}
+
+.search-suggestions__count {
+  font-size: 13px;
+  color: var(--gray-400);
+}
+
+.search-suggestions__products a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 7px 10px;
+  border-radius: 8px;
+}
+
+.search-suggestions a:hover,
+.search-suggestions .search-suggestions__product--active {
+  background: var(--gray-100);
+}
+
+.search-suggestions__products img {
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  border-radius: 8px;
+  object-fit: cover;
+  background: var(--gray-100);
+}
+
+.search-suggestions__info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.search-suggestions__title {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--gray-900);
+}
+
+.search-suggestions__meta {
+  font-size: 12.5px;
+  color: var(--gray-500);
+}
+
+.search-suggestions__price {
+  flex-shrink: 0;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.search-suggestions__all {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 4px;
+  padding: 10px;
+  border-top: 1px solid var(--border);
+  border-radius: 0 0 8px 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+/* ---------- Varianti "compact" (faqja e njoftimit) ---------- */
+.search-bar--compact .search-bar__input {
+  height: 40px;
+}
+
+.search-bar--compact .search-bar__button {
+  width: 42px;
+  height: 42px;
+}
+
+/* ---------- Varianti "hero" (faqja kryesore) ---------- */
+.search-bar--hero {
+  background: #fff;
+  height: 58px;
+  padding: 0 7px 0 22px;
+  border-radius: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.search-bar--hero:focus-within {
+  border-color: transparent;
+}
+
+.search-bar__lead-icon {
+  color: var(--gray-400);
+}
+
+.search-bar--hero .search-bar__input {
+  height: 56px;
+  font-size: 16px;
+  padding-left: 14px;
+}
+
+.search-bar--hero .search-bar__city select {
+  font-size: 16px;
+}
+
+.search-bar--hero .search-bar__button {
+  width: auto;
+  height: 44px;
+  margin: 0;
+  padding: 0 26px;
+  border-radius: 22px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .search-bar__input {
+    padding-left: 16px;
+    font-size: 14px;
+  }
+
+  .search-bar__city {
+    padding: 0 8px;
+  }
+
+  .search-bar__city select {
+    max-width: 78px;
+    font-size: 14px;
+  }
+
+  .search-bar--hero {
+    height: 52px;
+    padding-left: 14px;
+  }
+
+  .search-bar--hero .search-bar__input {
+    height: 50px;
+    font-size: 14px;
+    padding-left: 8px;
+  }
+
+  .search-bar--hero .search-bar__button {
+    padding: 0 16px;
+    height: 40px;
+    font-size: 15px;
+  }
+}

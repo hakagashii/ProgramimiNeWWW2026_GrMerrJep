@@ -1,0 +1,224 @@
+.filter-sidebar {
+  align-self: flex-start;
+  flex-shrink: 0;
+  width: 260px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.filter-sidebar__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.filter-sidebar__header h2 {
+  font-size: 15.5px;
+  font-weight: 700;
+}
+
+.filter-sidebar__reset {
+  margin-left: auto;
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.filter-sidebar__reset:hover {
+  text-decoration: underline;
+}
+
+.filter-sidebar__close {
+  display: none;
+  margin-left: 16px;
+  color: var(--gray-500);
+}
+
+.filter-section {
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.filter-section__title {
+  margin-bottom: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gray-500);
+}
+
+.filter-section .checkbox {
+  font-size: 14.5px;
+}
+
+.filter-section .checkbox__count {
+  font-size: 13px;
+}
+
+.filter-section__more {
+  margin-top: 4px;
+  color: var(--primary);
+  font-size: 13.5px;
+  font-weight: 500;
+}
+
+.filter-section__more:hover {
+  text-decoration: underline;
+}
+
+.filter-section__pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.price-inputs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 14px 0 6px;
+}
+
+.price-inputs .form-input {
+  width: 86px;
+  height: 36px;
+  padding: 0 10px;
+  font-size: 14px;
+  border-width: 1px;
+}
+
+.price-inputs__dash {
+  color: var(--gray-300);
+}
+
+/* ---------- Opsionet me zgjedhje të vetme (Disponueshmëria, Vlerësimi) ---------- */
+.filter-radio {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 5px 0;
+  font-size: 14.5px;
+  color: var(--gray-700);
+  cursor: pointer;
+}
+
+/* input-i i vërtetë fshihet, por mbetet i qasshëm për tastierën */
+.filter-radio input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+.filter-radio__circle {
+  flex-shrink: 0;
+  width: 19px;
+  height: 19px;
+  border: 1.5px solid var(--gray-300);
+  border-radius: 50%;
+  background: #fff;
+  transition: border-color 0.15s, border-width 0.15s;
+}
+
+.filter-radio:hover .filter-radio__circle {
+  border-color: var(--red-500);
+}
+
+.filter-radio input:focus-visible + .filter-radio__circle {
+  outline: 2px solid var(--red-500);
+  outline-offset: 2px;
+}
+
+.filter-radio--checked .filter-radio__circle {
+  border: 6px solid var(--primary);
+}
+
+.filter-radio__label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex: 1;
+}
+
+.filter-radio--checked .filter-radio__label {
+  color: var(--gray-900);
+  font-weight: 600;
+}
+
+.filter-radio__star {
+  color: var(--amber-500);
+}
+
+.filter-radio__count {
+  font-size: 13px;
+  color: var(--gray-400);
+}
+
+/* Butoni "Shfaq N rezultate" duhet vetëm kur paneli hapet si "drawer" (celular/tablet) */
+.filter-sidebar__footer {
+  display: none;
+  padding: 18px 20px 20px;
+}
+
+.filter-sidebar__footer .btn {
+  height: 42px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.filter-sidebar__overlay {
+  display: none;
+}
+
+/* ---------- Tablet & celular: paneli bëhet "drawer" që hapet me butonin "Filtrat" ---------- */
+@media (max-width: 1024px) {
+  .filter-sidebar {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    align-self: auto; /* përndryshe "flex-start" nga desktopi e bën panelin më të gjatë se ekrani */
+    z-index: 110;
+    display: flex;
+    flex-direction: column;
+    width: min(340px, 88vw);
+    border: none;
+    border-radius: 0;
+    transform: translateX(-100%);
+    transition: transform 0.25s ease;
+  }
+
+  .filter-sidebar--open {
+    transform: translateX(0);
+    box-shadow: var(--shadow-lg);
+  }
+
+  /* min-height: 0 lejon pjesën e mesme të lëvizë (scroll), që butoni "Shfaq rezultatet" të mbetet poshtë në ekran */
+  .filter-sidebar__body {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+  }
+
+  .filter-sidebar__close {
+    display: flex;
+  }
+
+  .filter-sidebar__footer {
+    display: block;
+    border-top: 1px solid var(--border);
+  }
+
+  .filter-sidebar__overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    background: rgba(15, 23, 42, 0.45);
+  }
+}

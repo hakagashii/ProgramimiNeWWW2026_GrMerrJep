@@ -1,0 +1,672 @@
+[
+  {
+    "id": "artan-krasniqi",
+    "name": "Artan Krasniqi",
+    "type": "privat",
+    "verified": true,
+    "city": "Tiranë",
+    "area": "Blloku",
+    "memberSince": "2019-01-12",
+    "phone": "+355 69 234 5678",
+    "avatar": "/images/sellers/artan-krasniqi.jpg",
+    "bio": "Shes pajisje elektronike dhe makina të kontrolluara. Çdo produkt vjen me dokumentacion të plotë.",
+    "sales": 248,
+    "positivePercent": 99,
+    "responseTime": "<1h",
+    "followers": 312,
+    "ratingBreakdown": {
+      "5": 118,
+      "4": 7,
+      "3": 1,
+      "2": 1,
+      "1": 0
+    },
+    "reviews": [
+      {
+        "id": "r1",
+        "author": "Ardit Shehu",
+        "date": "2026-05-14",
+        "rating": 5,
+        "text": "Shitës shumë i sinqertë dhe i besueshëm. Makina ishte saktësisht siç e kishte përshkruar. Transaksioni u bë shpejt dhe pa probleme. Rekomandoj!"
+      },
+      {
+        "id": "r2",
+        "author": "Vjosa Berisha",
+        "date": "2026-04-22",
+        "rating": 5,
+        "text": "Produkti i shkëlqyeshëm, paketimi i kujdesshëm. Komunikim i shpejtë dhe i sjellshëm. Do të blej sërish!"
+      },
+      {
+        "id": "r3",
+        "author": "Lirdon Gashi",
+        "date": "2026-03-08",
+        "rating": 4,
+        "text": "Shumë mirë! Laptopi ishte në gjendje të shkëlqyeshme. Çmimi pak i lartë por ia vlen. Shitësi është profesionist dhe i sjellshëm."
+      }
+    ]
+  },
+  {
+    "id": "techstore-tirana",
+    "name": "TechStore Tirana",
+    "type": "biznes",
+    "verified": true,
+    "city": "Tiranë",
+    "area": "Rruga e Durrësit",
+    "memberSince": "2020-03-02",
+    "phone": "+355 68 400 1122",
+    "bio": "Dyqan elektronike me garanci për çdo produkt. Pranojmë edhe pagesë me këste.",
+    "sales": 1240,
+    "positivePercent": 98,
+    "responseTime": "<30 min",
+    "followers": 2150,
+    "ratingBreakdown": {
+      "5": 290,
+      "4": 38,
+      "3": 8,
+      "2": 4,
+      "1": 2
+    },
+    "reviews": [
+      {
+        "id": "r4",
+        "author": "Erion Hoxha",
+        "date": "2026-11-02",
+        "rating": 5,
+        "text": "Bleva një MacBook, erdhi i paketuar dhe me faturë. Shërbim shumë profesional."
+      },
+      {
+        "id": "r5",
+        "author": "Sara Leka",
+        "date": "2026-09-18",
+        "rating": 4,
+        "text": "Telefoni ishte siç u përshkrua. Dorëzimi vonoi një ditë, por komunikimi ishte i mirë."
+      }
+    ]
+  },
+  {
+    "id": "elira-hoxha",
+    "name": "Elira Hoxha",
+    "type": "privat",
+    "verified": false,
+    "city": "Durrës",
+    "area": "Plazh",
+    "memberSince": "2022-06-20",
+    "phone": "+355 67 555 1290",
+    "bio": "Shes gjërat që nuk i përdor më. Gjithçka e ruajtur me kujdes.",
+    "sales": 23,
+    "positivePercent": 95,
+    "responseTime": "<2h",
+    "followers": 41,
+    "ratingBreakdown": {
+      "5": 14,
+      "4": 3,
+      "3": 1,
+      "2": 0,
+      "1": 0
+    },
+    "reviews": [
+      {
+        "id": "r6",
+        "author": "Klajdi Musta",
+        "date": "2026-08-30",
+        "rating": 5,
+        "text": "Telefon në gjendje perfekte, shitëse shumë korrekte."
+      }
+    ]
+  },
+  {
+    "id": "dren-morina",
+    "name": "Dren Morina",
+    "type": "privat",
+    "verified": true,
+    "city": "Prishtinë",
+    "area": "Dardania",
+    "memberSince": "2021-04-05",
+    "phone": "+383 44 123 456",
+    "bio": "Entuziast i teknologjisë. Shes vetëm produkte origjinale.",
+    "sales": 56,
+    "positivePercent": 97,
+    "responseTime": "<1h",
+    "followers": 120,
+    "ratingBreakdown": {
+      "5": 33,
+      "4": 6,
+      "3": 2,
+      "2": 0,
+      "1": 0
+    },
+    "reviews": [
+      {
+        "id": "r7",
+        "author": "Besart Krasniqi",
+        "date": "2026-10-11",
+        "rating": 5,
+        "text": "iPhone-i ishte i ri, i paketuar. U takuam në qendër të Prishtinës, gjithçka në rregull."
+      }
+    ]
+  },
+  {
+    "id": "mobileria-prizren",
+    "name": "Mobileria Prizren",
+    "type": "biznes",
+    "verified": true,
+    "city": "Prizren",
+    "area": "Qendër",
+    "memberSince": "2020-09-14",
+    "phone": "+383 49 220 330",
+    "bio": "Mobilje të reja dhe të përdorura me çmime të arsyeshme. Bëjmë edhe transport.",
+    "sales": 180,
+    "positivePercent": 96,
+    "responseTime": "<3h",
+    "followers": 410,
+    "ratingBreakdown": {
+      "5": 48,
+      "4": 10,
+      "3": 4,
+      "2": 1,
+      "1": 1
+    },
+    "reviews": [
+      {
+        "id": "r8",
+        "author": "Arbnora Thaçi",
+        "date": "2026-07-03",
+        "rating": 4,
+        "text": "Divani ishte i rehatshëm dhe transporti falas. Rekomandoj."
+      }
+    ]
+  },
+  {
+    "id": "arta-berisha",
+    "name": "Arta Berisha",
+    "type": "privat",
+    "verified": false,
+    "city": "Gjilan",
+    "area": "Qendër",
+    "memberSince": "2023-02-01",
+    "phone": "+383 45 678 901",
+    "bio": "Shes pajisje sportive dhe elektronike që i kam përdorur pak.",
+    "sales": 15,
+    "positivePercent": 100,
+    "responseTime": "<1h",
+    "followers": 27,
+    "ratingBreakdown": {
+      "5": 11,
+      "4": 1,
+      "3": 0,
+      "2": 0,
+      "1": 0
+    },
+    "reviews": [
+      {
+        "id": "r9",
+        "author": "Driton Ademi",
+        "date": "2026-09-01",
+        "rating": 5,
+        "text": "Biçikleta ishte siç në foto. Shitëse e sjellshme."
+      }
+    ]
+  },
+  {
+    "id": "istore-shkoder",
+    "name": "iStore Shkodër",
+    "type": "biznes",
+    "verified": true,
+    "city": "Shkodër",
+    "area": "Qendër",
+    "memberSince": "2019-11-22",
+    "phone": "+355 69 880 4411",
+    "bio": "Specialistë për produktet Apple. Riparime dhe shitje me garanci.",
+    "sales": 310,
+    "positivePercent": 97,
+    "responseTime": "<1h",
+    "followers": 640,
+    "ratingBreakdown": {
+      "5": 70,
+      "4": 13,
+      "3": 3,
+      "2": 1,
+      "1": 1
+    },
+    "reviews": [
+      {
+        "id": "r10",
+        "author": "Marsela Gjoka",
+        "date": "2026-06-27",
+        "rating": 5,
+        "text": "Shumë të shpejtë dhe të sinqertë. Bateria e telefonit ishte 98% siç thanë."
+      }
+    ]
+  },
+  {
+    "id": "blerim-krasniqi",
+    "name": "Blerim Krasniqi",
+    "type": "privat",
+    "verified": false,
+    "city": "Elbasan",
+    "area": "Qendër",
+    "memberSince": "2024-01-09",
+    "phone": "+355 68 120 7788",
+    "bio": "",
+    "sales": 6,
+    "positivePercent": 92,
+    "responseTime": "<4h",
+    "followers": 9,
+    "ratingBreakdown": {
+      "5": 4,
+      "4": 1,
+      "3": 1,
+      "2": 0,
+      "1": 0
+    },
+    "reviews": []
+  },
+  {
+    "id": "klea-dervishi",
+    "name": "Klea Dervishi",
+    "type": "privat",
+    "verified": true,
+    "city": "Vlorë",
+    "area": "Lungomare",
+    "memberSince": "2021-07-17",
+    "phone": "+355 69 301 2244",
+    "bio": "Gjithmonë i përgjigjem mesazheve brenda ditës.",
+    "sales": 34,
+    "positivePercent": 100,
+    "responseTime": "<1h",
+    "followers": 58,
+    "ratingBreakdown": {
+      "5": 20,
+      "4": 2,
+      "3": 0,
+      "2": 0,
+      "1": 0
+    },
+    "reviews": []
+  },
+  {
+    "id": "ermal-shehu",
+    "name": "Ermal Shehu",
+    "type": "biznes",
+    "verified": false,
+    "city": "Korçë",
+    "area": "Qendër",
+    "memberSince": "2022-10-03",
+    "phone": "+355 67 912 3434",
+    "bio": "Dyqan i vogël telefonash në qendër të Korçës.",
+    "sales": 72,
+    "positivePercent": 94,
+    "responseTime": "<2h",
+    "followers": 88,
+    "ratingBreakdown": {
+      "5": 24,
+      "4": 6,
+      "3": 2,
+      "2": 1,
+      "1": 0
+    },
+    "reviews": []
+  },
+  {
+    "id": "valon-berisha",
+    "name": "Valon Berisha",
+    "type": "privat",
+    "verified": false,
+    "city": "Pejë",
+    "area": "Qendër",
+    "memberSince": "2023-05-19",
+    "phone": "+383 44 987 654",
+    "bio": "",
+    "sales": 11,
+    "positivePercent": 100,
+    "responseTime": "<2h",
+    "followers": 14,
+    "ratingBreakdown": {
+      "5": 7,
+      "4": 1,
+      "3": 0,
+      "2": 0,
+      "1": 0
+    },
+    "reviews": []
+  },
+  {
+    "id": "prona-plus",
+    "name": "Prona Plus",
+    "type": "biznes",
+    "verified": true,
+    "city": "Tiranë",
+    "area": "Blloku",
+    "memberSince": "2018-04-10",
+    "phone": "+355 69 700 8080",
+    "bio": "Agjenci imobiliare me mbi 10 vite përvojë në Tiranë dhe Durrës.",
+    "sales": 415,
+    "positivePercent": 98,
+    "responseTime": "<1h",
+    "followers": 1890,
+    "ratingBreakdown": {
+      "5": 150,
+      "4": 18,
+      "3": 3,
+      "2": 1,
+      "1": 0
+    },
+    "reviews": []
+  },
+  {
+    "id": "ana-lika",
+    "name": "Ana Lika",
+    "type": "privat",
+    "verified": true,
+    "city": "Tiranë",
+    "area": "Astir",
+    "memberSince": "2020-12-01",
+    "phone": "+355 68 555 0909",
+    "bio": "Po zbraz shtëpinë – mobilje dhe veshje në gjendje shumë të mirë.",
+    "sales": 64,
+    "positivePercent": 98,
+    "responseTime": "<1h",
+    "followers": 73,
+    "ratingBreakdown": {
+      "5": 39,
+      "4": 4,
+      "3": 1,
+      "2": 0,
+      "1": 0
+    },
+    "reviews": [
+      {
+        "id": "r11",
+        "author": "Gentiana Rama",
+        "date": "2026-11-20",
+        "rating": 5,
+        "text": "Çanta ishte origjinale me faturë, siç u tha. Shumë e kënaqur!"
+      }
+    ]
+  },
+  {
+    "id": "teknomarket-prishtina",
+    "name": "TeknoMarket Prishtina",
+    "type": "biznes",
+    "verified": true,
+    "city": "Prishtinë",
+    "area": "Rruga B",
+    "memberSince": "2019-05-14",
+    "phone": "+383 49 555 210",
+    "bio": "Dyqan elektronike me telefona, tableta, televizorë dhe pajisje shtëpiake. Faturë dhe garanci për çdo produkt.",
+    "sales": 980,
+    "positivePercent": 97,
+    "responseTime": "<30 min",
+    "followers": 1630,
+    "ratingBreakdown": {
+      "5": 212,
+      "4": 31,
+      "3": 6,
+      "2": 2,
+      "1": 3
+    },
+    "reviews": [
+      {
+        "id": "r40",
+        "author": "Lirim Bytyqi",
+        "date": "2026-11-02",
+        "rating": 5,
+        "text": "Telefoni erdhi të nesërmen, i mbyllur në kuti. Shërbim shumë i shpejtë."
+      },
+      {
+        "id": "r41",
+        "author": "Mimoza Gashi",
+        "date": "2026-10-18",
+        "rating": 4,
+        "text": "Çmim i mirë për televizorin, vetëm montimi u vonua një ditë."
+      }
+    ]
+  },
+  {
+    "id": "auto-dardania",
+    "name": "Auto Dardania",
+    "type": "biznes",
+    "verified": true,
+    "city": "Ferizaj",
+    "area": "Rruga e Prishtinës",
+    "memberSince": "2017-08-21",
+    "phone": "+383 44 600 700",
+    "bio": "Vetura të përdorura të kontrolluara në servis, me dokumente të rregullta. Pranojmë edhe ndërrime.",
+    "sales": 145,
+    "positivePercent": 96,
+    "responseTime": "<2h",
+    "followers": 870,
+    "ratingBreakdown": {
+      "5": 58,
+      "4": 9,
+      "3": 3,
+      "2": 1,
+      "1": 1
+    },
+    "reviews": [
+      {
+        "id": "r42",
+        "author": "Driton Shala",
+        "date": "2026-09-27",
+        "rating": 5,
+        "text": "Golfi ishte saktësisht si në përshkrim, kilometrazh real."
+      }
+    ]
+  },
+  {
+    "id": "fatlinda-rexhepi",
+    "name": "Fatlinda Rexhepi",
+    "type": "privat",
+    "verified": false,
+    "city": "Mitrovicë",
+    "area": "Qendër",
+    "memberSince": "2023-09-11",
+    "phone": "+383 45 210 987",
+    "bio": "Shes gjëra të shtëpisë që nuk na duhen më.",
+    "sales": 9,
+    "positivePercent": 100,
+    "responseTime": "<3h",
+    "followers": 12,
+    "ratingBreakdown": {
+      "5": 6,
+      "4": 1,
+      "3": 0,
+      "2": 0,
+      "1": 0
+    },
+    "reviews": []
+  },
+  {
+    "id": "agro-dukagjini",
+    "name": "Agro Dukagjini",
+    "type": "biznes",
+    "verified": true,
+    "city": "Pejë",
+    "area": "Rruga e Deçanit",
+    "memberSince": "2018-03-30",
+    "phone": "+383 49 330 440",
+    "bio": "Makineri bujqësore, fidanë, fara dhe ushqim për kafshë. Dërgesa në gjithë Dukagjinin.",
+    "sales": 260,
+    "positivePercent": 95,
+    "responseTime": "<4h",
+    "followers": 515,
+    "ratingBreakdown": {
+      "5": 74,
+      "4": 14,
+      "3": 4,
+      "2": 2,
+      "1": 1
+    },
+    "reviews": [
+      {
+        "id": "r43",
+        "author": "Bekim Krasniqi",
+        "date": "2026-10-05",
+        "rating": 5,
+        "text": "Fidanët zunë të gjithë, cilësi shumë e mirë."
+      }
+    ]
+  },
+  {
+    "id": "libraria-shkronja",
+    "name": "Libraria Shkronja",
+    "type": "biznes",
+    "verified": true,
+    "city": "Tiranë",
+    "area": "Rruga e Kavajës",
+    "memberSince": "2021-02-17",
+    "phone": "+355 69 410 5522",
+    "bio": "Libra shqip dhe në gjuhë të huaja, tekste shkollore dhe lodra edukative.",
+    "sales": 530,
+    "positivePercent": 99,
+    "responseTime": "<1h",
+    "followers": 760,
+    "ratingBreakdown": {
+      "5": 140,
+      "4": 12,
+      "3": 1,
+      "2": 0,
+      "1": 0
+    },
+    "reviews": [
+      {
+        "id": "r44",
+        "author": "Sara Muça",
+        "date": "2026-11-20",
+        "rating": 5,
+        "text": "Librat erdhën të mbështjella mirë, si të rinj."
+      }
+    ]
+  },
+  {
+    "id": "besnik-hoti",
+    "name": "Besnik Hoti",
+    "type": "privat",
+    "verified": true,
+    "city": "Gjakovë",
+    "area": "Çarshia e Madhe",
+    "memberSince": "2020-10-02",
+    "phone": "+383 44 777 321",
+    "bio": "Pasionant i teknologjisë dhe fotografisë.",
+    "sales": 41,
+    "positivePercent": 98,
+    "responseTime": "<1h",
+    "followers": 66,
+    "ratingBreakdown": {
+      "5": 27,
+      "4": 3,
+      "3": 1,
+      "2": 0,
+      "1": 0
+    },
+    "reviews": []
+  },
+  {
+    "id": "sport-zone-shkup",
+    "name": "Sport Zone Shkup",
+    "type": "biznes",
+    "verified": true,
+    "city": "Shkup",
+    "area": "Qendër",
+    "memberSince": "2019-06-08",
+    "phone": "+389 70 222 333",
+    "bio": "Veshje dhe pajisje sportive origjinale, biçikleta dhe kamera aksioni.",
+    "sales": 388,
+    "positivePercent": 97,
+    "responseTime": "<1h",
+    "followers": 940,
+    "ratingBreakdown": {
+      "5": 101,
+      "4": 17,
+      "3": 3,
+      "2": 1,
+      "1": 1
+    },
+    "reviews": [
+      {
+        "id": "r45",
+        "author": "Arben Ziba",
+        "date": "2026-08-14",
+        "rating": 5,
+        "text": "Atletet origjinale, me kuti dhe faturë."
+      }
+    ]
+  },
+  {
+    "id": "drita-leka",
+    "name": "Drita Leka",
+    "type": "privat",
+    "verified": true,
+    "city": "Tetovë",
+    "area": "Qendër",
+    "memberSince": "2021-11-23",
+    "phone": "+389 71 456 789",
+    "bio": "Shes gjëra në gjendje shumë të mirë, gjithçka e ruajtur.",
+    "sales": 28,
+    "positivePercent": 100,
+    "responseTime": "<1h",
+    "followers": 35,
+    "ratingBreakdown": {
+      "5": 19,
+      "4": 2,
+      "3": 0,
+      "2": 0,
+      "1": 0
+    },
+    "reviews": []
+  },
+  {
+    "id": "gent-marku",
+    "name": "Gent Marku",
+    "type": "privat",
+    "verified": false,
+    "city": "Fier",
+    "area": "Qendër",
+    "memberSince": "2022-03-15",
+    "phone": "+355 68 333 7788",
+    "bio": "Shes teknologji dhe gjëra personale.",
+    "sales": 17,
+    "positivePercent": 94,
+    "responseTime": "<2h",
+    "followers": 21,
+    "ratingBreakdown": {
+      "5": 10,
+      "4": 3,
+      "3": 1,
+      "2": 0,
+      "1": 0
+    },
+    "reviews": []
+  },
+  {
+    "id": "servis-express",
+    "name": "Servis Express",
+    "type": "biznes",
+    "verified": true,
+    "city": "Prishtinë",
+    "area": "Ulpianë",
+    "memberSince": "2020-01-20",
+    "phone": "+383 49 808 909",
+    "bio": "Riparime telefonash, transport mobiljesh dhe pastrim profesional.",
+    "sales": 1120,
+    "positivePercent": 96,
+    "responseTime": "<30 min",
+    "followers": 1210,
+    "ratingBreakdown": {
+      "5": 260,
+      "4": 38,
+      "3": 9,
+      "2": 3,
+      "1": 4
+    },
+    "reviews": [
+      {
+        "id": "r46",
+        "author": "Jeta Hasani",
+        "date": "2026-12-01",
+        "rating": 5,
+        "text": "Ma ndërruan ekranin brenda një ore. Shumë korrektë."
+      }
+    ]
+  }
+]

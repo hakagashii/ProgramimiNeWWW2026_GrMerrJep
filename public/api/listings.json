@@ -1,0 +1,6905 @@
+[
+  {
+    "id": "1",
+    "title": "iPhone 14 128GB, Midnight, Gjendje Si i Ri",
+    "price": 650,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Apple",
+    "model": "iPhone 14",
+    "condition": "si-i-ri",
+    "city": "Tiranë",
+    "area": "Komuna e Parisit",
+    "minutesAgo": 410,
+    "views": 532,
+    "sellerId": "techstore-tirana",
+    "images": [
+      "/images/listings/iphone14-midnight.jpg"
+    ],
+    "description": "iPhone 14 128GB, ngjyra Midnight. Bateria 92%, pa asnjë gërvishtje.\n\nVjen me kuti dhe kabllo origjinale.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Apple"
+      },
+      {
+        "label": "Modeli",
+        "value": "iPhone 14"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "128 GB"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Midnight"
+      },
+      {
+        "label": "Bateria",
+        "value": "92%"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ],
+    "rating": 4.6,
+    "ratingCount": 12,
+    "inStock": true
+  },
+  {
+    "id": "2",
+    "title": "iPhone 14 Pro 256GB, Garanci",
+    "price": 890,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Apple",
+    "model": "iPhone 14 Pro",
+    "condition": "shume-mire",
+    "city": "Durrës",
+    "area": "Plazh",
+    "minutesAgo": 480,
+    "views": 311,
+    "sellerId": "elira-hoxha",
+    "images": [
+      "/images/listings/iphone14pro-white-box.jpg"
+    ],
+    "description": "iPhone 14 Pro 256GB me garanci edhe 5 muaj. Bateria 90%.\n\nKuti, kabllo dhe faturë.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Apple"
+      },
+      {
+        "label": "Modeli",
+        "value": "iPhone 14 Pro"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "256 GB"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Silver"
+      },
+      {
+        "label": "Bateria",
+        "value": "90%"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ],
+    "rating": 4.4,
+    "ratingCount": 9,
+    "inStock": true
+  },
+  {
+    "id": "3",
+    "title": "iPhone 14 Plus 128GB, Blue, Kuti Origjinale",
+    "price": 720,
+    "negotiable": false,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Apple",
+    "model": "iPhone 14 Plus",
+    "condition": "i-ri",
+    "city": "Tiranë",
+    "area": "Myslym Shyri",
+    "minutesAgo": 540,
+    "views": 298,
+    "sellerId": "techstore-tirana",
+    "images": [
+      "/images/listings/iphone14plus-blue.jpg"
+    ],
+    "description": "iPhone 14 Plus 128GB, ngjyra Blue. I ri, në kutinë origjinale të pahapur.\n\nGaranci 1 vjeçare nga dyqani.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Apple"
+      },
+      {
+        "label": "Modeli",
+        "value": "iPhone 14 Plus"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "128 GB"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Blue"
+      },
+      {
+        "label": "Gjendja",
+        "value": "I Ri"
+      },
+      {
+        "label": "Garancia",
+        "value": "1 Vit"
+      }
+    ],
+    "rating": 4.8,
+    "ratingCount": 15,
+    "inStock": true
+  },
+  {
+    "id": "4",
+    "title": "iPhone 14 Pro Max 512GB, Space Black",
+    "price": 1050,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Apple",
+    "model": "iPhone 14 Pro Max",
+    "condition": "shume-mire",
+    "city": "Shkodër",
+    "area": "Qendër",
+    "minutesAgo": 600,
+    "views": 640,
+    "sellerId": "istore-shkoder",
+    "images": [
+      "/images/listings/iphone14promax-black.jpg"
+    ],
+    "description": "iPhone 14 Pro Max 512GB, Space Black. Bateria 95%.\n\nI kontrolluar nga servisi ynë, me garanci 6 mujore.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Apple"
+      },
+      {
+        "label": "Modeli",
+        "value": "iPhone 14 Pro Max"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "512 GB"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Space Black"
+      },
+      {
+        "label": "Bateria",
+        "value": "95%"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ],
+    "rating": 4.5,
+    "ratingCount": 7,
+    "inStock": true
+  },
+  {
+    "id": "5",
+    "title": "iPhone 14 64GB, me dëmtime të vogla",
+    "price": 480,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Apple",
+    "model": "iPhone 14",
+    "condition": "mire",
+    "city": "Elbasan",
+    "area": "Qendër",
+    "minutesAgo": 660,
+    "views": 205,
+    "sellerId": "blerim-krasniqi",
+    "images": [
+      "/images/listings/iphone14-gold.jpg"
+    ],
+    "description": "iPhone 14 me disa gërvishtje të vogla në anë. Funksionon pa asnjë problem.\n\nBateria 86%.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Apple"
+      },
+      {
+        "label": "Modeli",
+        "value": "iPhone 14"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "64 GB"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Gold"
+      },
+      {
+        "label": "Bateria",
+        "value": "86%"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Mirë"
+      }
+    ],
+    "rating": 3.6,
+    "ratingCount": 4,
+    "inStock": true
+  },
+  {
+    "id": "6",
+    "title": "iPhone 14 128GB, Product RED, me faturë",
+    "price": 700,
+    "negotiable": false,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Apple",
+    "model": "iPhone 14",
+    "condition": "i-ri",
+    "city": "Tiranë",
+    "area": "Laprakë",
+    "minutesAgo": 720,
+    "views": 377,
+    "sellerId": "artan-krasniqi",
+    "images": [
+      "/images/listings/iphone14-red.jpg"
+    ],
+    "description": "iPhone 14 128GB (PRODUCT)RED, i ri me faturë.\n\nShitet sepse e mora si dhuratë dhe kam tjetër telefon.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Apple"
+      },
+      {
+        "label": "Modeli",
+        "value": "iPhone 14"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "128 GB"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Product RED"
+      },
+      {
+        "label": "Gjendja",
+        "value": "I Ri"
+      },
+      {
+        "label": "Fatura",
+        "value": "Po"
+      }
+    ],
+    "rating": 4.9,
+    "ratingCount": 21,
+    "inStock": true
+  },
+  {
+    "id": "7",
+    "title": "iPhone 14 Pro 128GB, Silver, çarger origjinal",
+    "price": 810,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Apple",
+    "model": "iPhone 14 Pro",
+    "condition": "shume-mire",
+    "city": "Vlorë",
+    "area": "Lungomare",
+    "minutesAgo": 780,
+    "views": 264,
+    "sellerId": "klea-dervishi",
+    "images": [
+      "/images/listings/iphone14pro-silver-box.jpg"
+    ],
+    "description": "iPhone 14 Pro 128GB, Silver. Vjen me karikues origjinal 20W dhe kuti.\n\nBateria 91%.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Apple"
+      },
+      {
+        "label": "Modeli",
+        "value": "iPhone 14 Pro"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "128 GB"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Silver"
+      },
+      {
+        "label": "Bateria",
+        "value": "91%"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ],
+    "rating": 4.3,
+    "ratingCount": 6,
+    "inStock": true
+  },
+  {
+    "id": "8",
+    "title": "iPhone 14 256GB, Starlight, gjendje mirë",
+    "price": 610,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Apple",
+    "model": "iPhone 14",
+    "condition": "mire",
+    "city": "Tiranë",
+    "area": "Don Bosko",
+    "minutesAgo": 840,
+    "views": 189,
+    "sellerId": "artan-krasniqi",
+    "images": [
+      "/images/listings/iphone14-starlight-box.jpg"
+    ],
+    "description": "iPhone 14 256GB Starlight. Ka shenja të lehta përdorimi në kornizë.\n\nBateria 88%, të gjitha funksionet në rregull.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Apple"
+      },
+      {
+        "label": "Modeli",
+        "value": "iPhone 14"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "256 GB"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Starlight"
+      },
+      {
+        "label": "Bateria",
+        "value": "88%"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Mirë"
+      }
+    ],
+    "rating": 4.0,
+    "ratingCount": 5,
+    "inStock": true
+  },
+  {
+    "id": "9",
+    "title": "iPhone 14 Pro Max 256GB, Gold, Garanci",
+    "price": 980,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Apple",
+    "model": "iPhone 14 Pro Max",
+    "condition": "si-i-ri",
+    "city": "Korçë",
+    "area": "Qendër",
+    "minutesAgo": 1440,
+    "views": 412,
+    "sellerId": "ermal-shehu",
+    "images": [
+      "/images/listings/iphone14promax-gold.jpg"
+    ],
+    "description": "iPhone 14 Pro Max 256GB Gold, si i ri. Garanci 8 muaj.\n\nBateria 97%.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Apple"
+      },
+      {
+        "label": "Modeli",
+        "value": "iPhone 14 Pro Max"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "256 GB"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Gold"
+      },
+      {
+        "label": "Bateria",
+        "value": "97%"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ],
+    "rating": 4.7,
+    "ratingCount": 11,
+    "inStock": true
+  },
+  {
+    "id": "10",
+    "title": "iPhone 14 128GB, Yellow, nuk ka defekte",
+    "price": 660,
+    "negotiable": false,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Apple",
+    "model": "iPhone 14",
+    "condition": "shume-mire",
+    "city": "Tiranë",
+    "area": "21 Dhjetori",
+    "minutesAgo": 1500,
+    "views": 230,
+    "sellerId": "techstore-tirana",
+    "images": [
+      "/images/listings/iphone14-yellow-box.jpg"
+    ],
+    "description": "iPhone 14 128GB Yellow pa asnjë defekt. Bateria 93%.\n\nVjen me kutinë origjinale.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Apple"
+      },
+      {
+        "label": "Modeli",
+        "value": "iPhone 14"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "128 GB"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Yellow"
+      },
+      {
+        "label": "Bateria",
+        "value": "93%"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ],
+    "rating": 4.2,
+    "ratingCount": 3,
+    "inStock": true
+  },
+  {
+    "id": "11",
+    "title": "iPhone 14 Plus 256GB, Purple, si i blerë",
+    "price": 780,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Apple",
+    "model": "iPhone 14 Plus",
+    "condition": "si-i-ri",
+    "city": "Durrës",
+    "area": "Shkozet",
+    "minutesAgo": 1560,
+    "views": 351,
+    "sellerId": "elira-hoxha",
+    "images": [
+      "/images/listings/iphone14plus-purple.jpg"
+    ],
+    "description": "iPhone 14 Plus 256GB Purple, si i blerë. Përdorur gjithmonë me mbrojtëse.\n\nBateria 99%.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Apple"
+      },
+      {
+        "label": "Modeli",
+        "value": "iPhone 14 Plus"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "256 GB"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Purple"
+      },
+      {
+        "label": "Bateria",
+        "value": "99%"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ],
+    "rating": 4.6,
+    "ratingCount": 8,
+    "inStock": true
+  },
+  {
+    "id": "12",
+    "title": "iPhone 14 Pro 256GB, Black",
+    "price": 860,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Apple",
+    "model": "iPhone 14 Pro",
+    "condition": "shume-mire",
+    "city": "Tiranë",
+    "area": "Kombinat",
+    "minutesAgo": 2880,
+    "views": 402,
+    "sellerId": "artan-krasniqi",
+    "images": [
+      "/images/listings/iphone14pro-black.jpg"
+    ],
+    "description": "iPhone 14 Pro 256GB Space Black. Bateria 89%.\n\nMund ta provoni para se ta blini.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Apple"
+      },
+      {
+        "label": "Modeli",
+        "value": "iPhone 14 Pro"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "256 GB"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Space Black"
+      },
+      {
+        "label": "Bateria",
+        "value": "89%"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ],
+    "rating": 4.4,
+    "ratingCount": 10,
+    "inStock": true
+  },
+  {
+    "id": "13",
+    "title": "iPhone 14 Pro Max 256GB, Deep Purple, Garanci Apple",
+    "price": 1050,
+    "oldPrice": 1150,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Apple",
+    "model": "iPhone 14 Pro Max",
+    "condition": "si-i-ri",
+    "city": "Tiranë",
+    "area": "Blloku",
+    "minutesAgo": 420,
+    "views": 1842,
+    "sellerId": "artan-krasniqi",
+    "images": [
+      "/images/listings/iphone14promax-purple-1.jpg",
+      "/images/listings/iphone14promax-purple-2.jpg",
+      "/images/listings/iphone14promax-purple-3.jpg",
+      "/images/listings/iphone14-midnight.jpg",
+      "/images/listings/iphone14plus-purple.jpg",
+      "/images/listings/iphone14plus-purple-side.jpg"
+    ],
+    "description": "iPhone 14 Pro Max 256GB në gjendje si i blerë. Bateria 100%, ekrani pa gërvishtje, nuk ka dëmtime fizike. Paketë e plotë: kuti origjinale, karikuese Apple USB-C, kabllo dhe dokumentacion.\n\nAktivizuar personalisht nga Apple Store Italia. I disponueshëm për inspektim nga specialist. Çmimi negociueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Apple"
+      },
+      {
+        "label": "Modeli",
+        "value": "iPhone 14 Pro Max"
+      },
+      {
+        "label": "Viti",
+        "value": "2022"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "256 GB"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Deep Purple"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      },
+      {
+        "label": "Bateria",
+        "value": "100%"
+      },
+      {
+        "label": "Ekrani",
+        "value": "6.7\" XDR"
+      },
+      {
+        "label": "Kamera",
+        "value": "48 MP"
+      },
+      {
+        "label": "Origjina",
+        "value": "Import"
+      },
+      {
+        "label": "Garancia",
+        "value": "Apple 1 Vit"
+      },
+      {
+        "label": "TVSH",
+        "value": "I zbritshëm"
+      }
+    ],
+    "rating": 4.9,
+    "ratingCount": 128,
+    "inStock": true
+  },
+  {
+    "id": "14",
+    "title": "iPhone 14 256GB, Starlight",
+    "price": 950,
+    "negotiable": false,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Apple",
+    "model": "iPhone 14",
+    "condition": "i-ri",
+    "city": "Tiranë",
+    "area": "Ish-Blloku",
+    "minutesAgo": 900,
+    "views": 156,
+    "sellerId": "techstore-tirana",
+    "images": [
+      "/images/listings/iphone14-starlight-front.jpg"
+    ],
+    "description": "iPhone 14 256GB Starlight, i ri me garanci 1 vjeçare.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Apple"
+      },
+      {
+        "label": "Modeli",
+        "value": "iPhone 14"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "256 GB"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Starlight"
+      },
+      {
+        "label": "Gjendja",
+        "value": "I Ri"
+      }
+    ],
+    "rating": 4.8,
+    "ratingCount": 19,
+    "inStock": true
+  },
+  {
+    "id": "15",
+    "title": "iPhone 13 Pro Max 256GB",
+    "price": 780,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Apple",
+    "model": "iPhone 13 Pro Max",
+    "condition": "shume-mire",
+    "city": "Durrës",
+    "area": "Qendër",
+    "minutesAgo": 1000,
+    "views": 221,
+    "sellerId": "elira-hoxha",
+    "images": [
+      "/images/listings/iphone14promax-purple-2.jpg"
+    ],
+    "description": "iPhone 13 Pro Max 256GB, bateria 87%. Pa gërvishtje në ekran.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Apple"
+      },
+      {
+        "label": "Modeli",
+        "value": "iPhone 13 Pro Max"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "256 GB"
+      },
+      {
+        "label": "Bateria",
+        "value": "87%"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ],
+    "rating": 4.1,
+    "ratingCount": 6,
+    "inStock": false
+  },
+  {
+    "id": "16",
+    "title": "iPhone 15 Pro Max 256GB",
+    "price": 1200,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Apple",
+    "model": "iPhone 15 Pro Max",
+    "condition": "si-i-ri",
+    "city": "Tiranë",
+    "area": "Blloku",
+    "minutesAgo": 1100,
+    "views": 610,
+    "sellerId": "techstore-tirana",
+    "images": [
+      "/images/listings/iphone14promax-purple-3.jpg"
+    ],
+    "description": "iPhone 15 Pro Max 256GB, si i ri. Bateria 100%, garanci deri në vitin 2027.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Apple"
+      },
+      {
+        "label": "Modeli",
+        "value": "iPhone 15 Pro Max"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "256 GB"
+      },
+      {
+        "label": "Bateria",
+        "value": "100%"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ],
+    "rating": 4.9,
+    "ratingCount": 31,
+    "inStock": true
+  },
+  {
+    "id": "17",
+    "title": "iPhone 14 Plus 256GB, Purple",
+    "price": 820,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Apple",
+    "model": "iPhone 14 Plus",
+    "condition": "si-i-ri",
+    "city": "Tiranë",
+    "area": "Selitë",
+    "minutesAgo": 1440,
+    "views": 198,
+    "sellerId": "artan-krasniqi",
+    "images": [
+      "/images/listings/iphone14plus-purple-side.jpg"
+    ],
+    "description": "iPhone 14 Plus 256GB Purple, bateria 96%. I përdorur me kujdes.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Apple"
+      },
+      {
+        "label": "Modeli",
+        "value": "iPhone 14 Plus"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "256 GB"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Purple"
+      },
+      {
+        "label": "Bateria",
+        "value": "96%"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ],
+    "rating": 4.5,
+    "ratingCount": 7,
+    "inStock": false
+  },
+  {
+    "id": "18",
+    "title": "BMW 520d xDrive — Facelift 2021, Panorama, Full Options",
+    "price": 38500,
+    "oldPrice": 42000,
+    "negotiable": true,
+    "category": "makina",
+    "subcategory": "Vetura",
+    "brand": "BMW",
+    "model": "BMW 520d xDrive 2021",
+    "condition": "si-i-ri",
+    "city": "Tiranë",
+    "area": "Rruga e Kavajës",
+    "minutesAgo": 60,
+    "views": 1842,
+    "sellerId": "artan-krasniqi",
+    "premium": true,
+    "images": [
+      "/images/listings/bmw-520d-1.jpg",
+      "/images/listings/bmw-520d-2.jpg",
+      "/images/listings/bmw-520d-3.jpg",
+      "/images/listings/bmw-520d-4.jpg",
+      "/images/listings/bmw-520d-5.jpg",
+      "/images/listings/bmw-520d-6.jpg"
+    ],
+    "description": "BMW 520d xDrive Facelift 2021 në gjendje si i blerë. 28,400 km origjinal, full options: panoramë, sedilje lëkure, ngrohje/ftohje, parking sensors, kamera 360°, adaptive cruise control.\n\nDokumentacioni i plotë, import personal nga Gjermania. I disponueshëm për inspektim nga mekanik. Çmimi negociueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "BMW"
+      },
+      {
+        "label": "Modeli",
+        "value": "Seria 5"
+      },
+      {
+        "label": "Viti",
+        "value": "2021"
+      },
+      {
+        "label": "Kilometrazhi",
+        "value": "28,400 km"
+      },
+      {
+        "label": "Karburanti",
+        "value": "Diesel"
+      },
+      {
+        "label": "Transmisioni",
+        "value": "Automatik"
+      },
+      {
+        "label": "Fuqia",
+        "value": "190 KF"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Gri Metalik"
+      },
+      {
+        "label": "Dyert",
+        "value": "4"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      },
+      {
+        "label": "Origjina",
+        "value": "Import"
+      },
+      {
+        "label": "TVSH",
+        "value": "I zbritshëm"
+      }
+    ],
+    "rating": 4.8,
+    "ratingCount": 14,
+    "inStock": true
+  },
+  {
+    "id": "19",
+    "title": "Apartament 2+1, Blloku, Kati 6, 82 m², Pamje nga Kodra",
+    "price": 145000,
+    "negotiable": false,
+    "category": "prona",
+    "subcategory": "Apartamente",
+    "brand": "",
+    "model": "Apartament 2+1",
+    "condition": "shume-mire",
+    "city": "Tiranë",
+    "area": "Blloku",
+    "minutesAgo": 180,
+    "views": 2310,
+    "sellerId": "prona-plus",
+    "premium": true,
+    "images": [
+      "/images/listings/apartament-blloku.jpg"
+    ],
+    "description": "Apartament 2+1 i mobiluar plotësisht në zemër të Bllokut, kati i 6-të me ashensor. Dritë natyrale gjatë gjithë ditës dhe pamje e hapur nga Kodra e Liqenit.\n\nApartamenti ka hipotekë dhe është gati për banim. Mundësi parkimi në garazhin e pallatit.",
+    "details": [
+      {
+        "label": "Sipërfaqja",
+        "value": "82 m²"
+      },
+      {
+        "label": "Dhoma",
+        "value": "2+1"
+      },
+      {
+        "label": "Kati",
+        "value": "6"
+      },
+      {
+        "label": "Banjo",
+        "value": "1"
+      },
+      {
+        "label": "Ashensor",
+        "value": "Po"
+      },
+      {
+        "label": "Parkim",
+        "value": "Po"
+      },
+      {
+        "label": "Mobiluar",
+        "value": "Po"
+      },
+      {
+        "label": "Hipoteka",
+        "value": "Po"
+      }
+    ],
+    "rating": 4.7,
+    "ratingCount": 9,
+    "inStock": true
+  },
+  {
+    "id": "20",
+    "title": "iPhone 15 Pro Max 256GB, Natural Titanium, Garanci",
+    "price": 1400,
+    "negotiable": false,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Apple",
+    "model": "iPhone 15 Pro Max",
+    "condition": "i-ri",
+    "city": "Prishtinë",
+    "area": "Qendër",
+    "minutesAgo": 240,
+    "views": 980,
+    "sellerId": "dren-morina",
+    "premium": true,
+    "images": [
+      "/images/listings/iphone15promax.jpg"
+    ],
+    "description": "iPhone 15 Pro Max 256GB, i ri dhe i paketuar. Ngjyra Natural Titanium.\n\nGaranci 1 vit. Mund të takohemi në qendër të Prishtinës.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Apple"
+      },
+      {
+        "label": "Modeli",
+        "value": "iPhone 15 Pro Max"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "256 GB"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Natural Titanium"
+      },
+      {
+        "label": "Gjendja",
+        "value": "I Ri"
+      },
+      {
+        "label": "Garancia",
+        "value": "1 Vit"
+      }
+    ],
+    "rating": 5.0,
+    "ratingCount": 12,
+    "inStock": true
+  },
+  {
+    "id": "21",
+    "title": "Divan kënd 3+2, gri, gjendje shumë mirë",
+    "price": 380,
+    "negotiable": true,
+    "category": "mobilje",
+    "subcategory": "Divane & Kolltukë",
+    "brand": "",
+    "model": "Divan kënd 3+2",
+    "condition": "shume-mire",
+    "city": "Tiranë",
+    "area": "Astir",
+    "minutesAgo": 12,
+    "views": 87,
+    "sellerId": "ana-lika",
+    "images": [
+      "/images/listings/divan-kend.jpg"
+    ],
+    "description": "Divan kënd 3+2 me ngjyrë gri, i përdorur për 2 vite. Pa njolla dhe pa dëmtime.\n\nShitet sepse po ndërrojmë shtëpi. Duhet marrë nga vendi.",
+    "details": [
+      {
+        "label": "Materiali",
+        "value": "Tekstil"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Gri"
+      },
+      {
+        "label": "Vende",
+        "value": "5"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ],
+    "rating": 4.3,
+    "ratingCount": 5,
+    "inStock": true
+  },
+  {
+    "id": "22",
+    "title": "Xhaketë lëkure e zezë, The North Face, M",
+    "price": 85,
+    "negotiable": false,
+    "category": "veshje",
+    "subcategory": "Veshje meshkuj",
+    "brand": "The North Face",
+    "model": "Xhaketë lëkure",
+    "condition": "shume-mire",
+    "city": "Pejë",
+    "area": "Qendër",
+    "minutesAgo": 28,
+    "views": 64,
+    "sellerId": "valon-berisha",
+    "images": [
+      "/images/listings/xhakete-lekure.jpg"
+    ],
+    "description": "Xhaketë lëkure e zezë, masa M. E veshur vetëm disa herë.\n\nDërgoj me postë në të gjithë Kosovën.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "The North Face"
+      },
+      {
+        "label": "Masa",
+        "value": "M"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "E zezë"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ],
+    "rating": 4.6,
+    "ratingCount": 9,
+    "inStock": true
+  },
+  {
+    "id": "23",
+    "title": "PlayStation 5 Slim + 2 Kontrolla, Kuti, Garancinë",
+    "price": 520,
+    "negotiable": false,
+    "category": "elektronike",
+    "subcategory": "Konsola & Lojëra",
+    "brand": "Sony",
+    "model": "PlayStation 5 Slim",
+    "condition": "i-ri",
+    "city": "Tiranë",
+    "area": "Komuna e Parisit",
+    "minutesAgo": 45,
+    "views": 301,
+    "sellerId": "techstore-tirana",
+    "images": [
+      "/images/listings/playstation5.jpg"
+    ],
+    "description": "PlayStation 5 Slim i ri me 2 kontrolla DualSense. Në kuti, me garanci 2 vjeçare.\n\nMundësi pagese me këste.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Sony"
+      },
+      {
+        "label": "Modeli",
+        "value": "PS5 Slim"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "1 TB"
+      },
+      {
+        "label": "Kontrolla",
+        "value": "2"
+      },
+      {
+        "label": "Gjendja",
+        "value": "I Ri"
+      },
+      {
+        "label": "Garancia",
+        "value": "2 Vite"
+      }
+    ],
+    "rating": 4.8,
+    "ratingCount": 27,
+    "inStock": true
+  },
+  {
+    "id": "24",
+    "title": "Biçikletë malore Trek Marlin 7, 2022, 29\"",
+    "price": 650,
+    "negotiable": true,
+    "category": "sport",
+    "subcategory": "Biçikleta",
+    "brand": "Trek",
+    "model": "Trek Marlin 7",
+    "condition": "shume-mire",
+    "city": "Ferizaj",
+    "area": "Qendër",
+    "minutesAgo": 60,
+    "views": 143,
+    "sellerId": "arta-berisha",
+    "images": [
+      "/images/listings/bicikleta-trek.jpg"
+    ],
+    "description": "Trek Marlin 7 e vitit 2022, rrota 29\", madhësia L. Servisuar para 2 muajsh.\n\nPerfekte për mal dhe qytet.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Trek"
+      },
+      {
+        "label": "Modeli",
+        "value": "Marlin 7"
+      },
+      {
+        "label": "Viti",
+        "value": "2022"
+      },
+      {
+        "label": "Rrotat",
+        "value": "29\""
+      },
+      {
+        "label": "Madhësia",
+        "value": "L"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ],
+    "rating": 4.5,
+    "ratingCount": 6,
+    "inStock": true
+  },
+  {
+    "id": "25",
+    "title": "Çantë Gucci Marmont, origjinale, me faturë",
+    "price": 450,
+    "negotiable": true,
+    "category": "veshje",
+    "subcategory": "Çanta & Aksesore",
+    "brand": "Gucci",
+    "model": "Gucci GG Marmont",
+    "condition": "si-i-ri",
+    "city": "Tiranë",
+    "area": "Blloku",
+    "minutesAgo": 120,
+    "views": 412,
+    "sellerId": "ana-lika",
+    "images": [
+      "/images/listings/cante-gucci.jpg"
+    ],
+    "description": "Çantë Gucci GG Marmont origjinale, e blerë në Milano. Vjen me faturë, kuti dhe qese mbrojtëse.\n\nE përdorur vetëm 2 herë.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Gucci"
+      },
+      {
+        "label": "Modeli",
+        "value": "GG Marmont"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "E zezë"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ],
+    "rating": 4.7,
+    "ratingCount": 8,
+    "inStock": true
+  },
+  {
+    "id": "26",
+    "title": "MacBook Air M2 15\", Space Grey, 256GB",
+    "price": 1100,
+    "negotiable": false,
+    "category": "elektronike",
+    "subcategory": "Laptop & PC",
+    "brand": "Apple",
+    "model": "MacBook Air M2 15\"",
+    "condition": "i-ri",
+    "city": "Tiranë",
+    "area": "Myslym Shyri",
+    "minutesAgo": 180,
+    "views": 389,
+    "sellerId": "techstore-tirana",
+    "images": [
+      "/images/listings/macbook-air.jpg"
+    ],
+    "description": "MacBook Air M2 15 inç, 8GB RAM, 256GB SSD. I ri, i paketuar, me garanci 1 vjeçare.\n\nTastiera me shkronja shqip falas.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Apple"
+      },
+      {
+        "label": "Procesori",
+        "value": "Apple M2"
+      },
+      {
+        "label": "RAM",
+        "value": "8 GB"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "256 GB"
+      },
+      {
+        "label": "Ekrani",
+        "value": "15.3\""
+      },
+      {
+        "label": "Gjendja",
+        "value": "I Ri"
+      }
+    ],
+    "rating": 4.9,
+    "ratingCount": 22,
+    "inStock": true
+  },
+  {
+    "id": "27",
+    "title": "Sofa 2-vendëse, bezhë, gjendje mirë",
+    "price": 95,
+    "negotiable": true,
+    "category": "mobilje",
+    "subcategory": "Divane & Kolltukë",
+    "brand": "",
+    "model": "Sofa 2-vendëse",
+    "condition": "mire",
+    "city": "Prizren",
+    "area": "Qendër",
+    "minutesAgo": 185,
+    "views": 76,
+    "sellerId": "mobileria-prizren",
+    "images": [
+      "/images/listings/sofa-bezhe.jpg"
+    ],
+    "description": "Sofa 2-vendëse me ngjyrë bezhë. Ka disa shenja të vogla përdorimi.\n\nTransport falas brenda Prizrenit.",
+    "details": [
+      {
+        "label": "Materiali",
+        "value": "Tekstil"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Bezhë"
+      },
+      {
+        "label": "Vende",
+        "value": "2"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Mirë"
+      }
+    ],
+    "rating": 3.8,
+    "ratingCount": 3,
+    "inStock": true
+  },
+  {
+    "id": "28",
+    "title": "Veshje fëmijësh 2-6 vjeç, shumëllojshmëri",
+    "price": 40,
+    "negotiable": true,
+    "category": "femije",
+    "subcategory": "Veshje fëmijësh",
+    "brand": "",
+    "model": "Veshje fëmijësh",
+    "condition": "shume-mire",
+    "city": "Tiranë",
+    "area": "Kinostudio",
+    "minutesAgo": 240,
+    "views": 52,
+    "sellerId": "ana-lika",
+    "images": [
+      "/images/listings/veshje-femijesh.jpg"
+    ],
+    "description": "Pako me 15 copë veshje për fëmijë 2-6 vjeç: bluza, fustane, pantallona dhe këpucë.\n\nÇmimi është për të gjithë pakon.",
+    "details": [
+      {
+        "label": "Mosha",
+        "value": "2-6 vjeç"
+      },
+      {
+        "label": "Copë",
+        "value": "15"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ],
+    "rating": 0,
+    "ratingCount": 0,
+    "inStock": true
+  },
+  {
+    "id": "29",
+    "title": "Aparat Dron DJI Mini 3 Pro, kutia origjinale",
+    "price": 680,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Dronë & Kamera",
+    "brand": "DJI",
+    "model": "DJI Mini 3 Pro",
+    "condition": "i-ri",
+    "city": "Gjilan",
+    "area": "Qendër",
+    "minutesAgo": 300,
+    "views": 233,
+    "sellerId": "arta-berisha",
+    "images": [
+      "/images/listings/dron-dji.jpg"
+    ],
+    "description": "DJI Mini 3 Pro me telekomandën DJI RC (me ekran). I ri, në kutinë origjinale.\n\nPërfshin 2 bateri dhe çantë transporti.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "DJI"
+      },
+      {
+        "label": "Modeli",
+        "value": "Mini 3 Pro"
+      },
+      {
+        "label": "Kamera",
+        "value": "4K HDR"
+      },
+      {
+        "label": "Bateri",
+        "value": "2"
+      },
+      {
+        "label": "Gjendja",
+        "value": "I Ri"
+      }
+    ],
+    "rating": 4.6,
+    "ratingCount": 13,
+    "inStock": true
+  },
+  {
+    "id": "30",
+    "title": "Tavolinë ngrënieje me 4 karrige, dru masiv",
+    "price": 180,
+    "negotiable": true,
+    "category": "mobilje",
+    "subcategory": "Tavolina & Karrige",
+    "brand": "",
+    "model": "Tavolinë ngrënieje",
+    "condition": "shume-mire",
+    "city": "Tiranë",
+    "area": "Sauk",
+    "minutesAgo": 360,
+    "views": 98,
+    "sellerId": "ana-lika",
+    "images": [
+      "/images/listings/tavoline-ngrenie.jpg"
+    ],
+    "description": "Tavolinë ngrënieje prej druri masiv (160x90 cm) me 4 karrige.\n\nShumë e qëndrueshme, pa dëmtime.",
+    "details": [
+      {
+        "label": "Materiali",
+        "value": "Dru masiv"
+      },
+      {
+        "label": "Përmasat",
+        "value": "160 x 90 cm"
+      },
+      {
+        "label": "Karrige",
+        "value": "4"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ],
+    "rating": 4.2,
+    "ratingCount": 4,
+    "inStock": true
+  },
+  {
+    "id": "31",
+    "title": "Samsung Galaxy S24 Ultra 256GB, Titanium Gray",
+    "price": 1050,
+    "oldPrice": 1299,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Samsung",
+    "model": "Galaxy S24 Ultra",
+    "condition": "i-ri",
+    "city": "Prishtinë",
+    "area": "Rruga B",
+    "minutesAgo": 420,
+    "views": 1290,
+    "sellerId": "teknomarket-prishtina",
+    "premium": true,
+    "inStock": true,
+    "rating": 4.9,
+    "ratingCount": 86,
+    "images": [
+      "/images/listings/samsung-s24-ultra.jpg",
+      "/images/listings/samsung-s24-ultra-2.jpg"
+    ],
+    "description": "Samsung Galaxy S24 Ultra i ri, i pahapur, me 256GB memorie dhe 12GB RAM. Ekran Dynamic AMOLED 6.8\" 120Hz, kamerë kryesore 200 MP me zoom optik 5x dhe S Pen i integruar. Përfshin funksionet Galaxy AI për përkthim dhe përmbledhje teksti.\n\nFaturë dhe garanci nga dyqani. Mund ta shihni produktin në dyqanin tonë në Prishtinë, Rruga B.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Samsung"
+      },
+      {
+        "label": "Modeli",
+        "value": "Galaxy S24 Ultra"
+      },
+      {
+        "label": "Viti",
+        "value": "2024"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "256 GB"
+      },
+      {
+        "label": "RAM",
+        "value": "12 GB"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Titanium Gray"
+      },
+      {
+        "label": "Ekrani",
+        "value": "6.8\" AMOLED"
+      },
+      {
+        "label": "Kamera",
+        "value": "200 MP"
+      },
+      {
+        "label": "Garancia",
+        "value": "2 vite"
+      },
+      {
+        "label": "Gjendja",
+        "value": "I Ri"
+      }
+    ]
+  },
+  {
+    "id": "32",
+    "title": "Samsung Galaxy S24 Ultra 512GB Titanium Violet, si i ri",
+    "price": 980,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Samsung",
+    "model": "Galaxy S24 Ultra",
+    "condition": "si-i-ri",
+    "city": "Prishtinë",
+    "area": "Dardania",
+    "minutesAgo": 1300,
+    "views": 640,
+    "sellerId": "dren-morina",
+    "inStock": true,
+    "rating": 4.8,
+    "ratingCount": 23,
+    "images": [
+      "/images/listings/samsung-s24-ultra-violet.jpg",
+      "/images/listings/samsung-s24-ultra-violet-2.jpg"
+    ],
+    "description": "E kam përdorur vetëm katër muaj, gjithmonë me mbrojtëse ekrani dhe këllëf. Bateria është në 98% dhe nuk ka asnjë gërvishtje. Vjen me kutinë origjinale, kabllon USB-C dhe faturën e blerjes.\n\nPër pyetje më shkruani në mesazh. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Samsung"
+      },
+      {
+        "label": "Modeli",
+        "value": "Galaxy S24 Ultra"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "512 GB"
+      },
+      {
+        "label": "RAM",
+        "value": "12 GB"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Titanium Violet"
+      },
+      {
+        "label": "Bateria",
+        "value": "98%"
+      },
+      {
+        "label": "Garancia",
+        "value": "20 muaj"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ]
+  },
+  {
+    "id": "33",
+    "title": "Samsung Galaxy S24 128GB, Onyx Black",
+    "price": 620,
+    "oldPrice": 699,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Samsung",
+    "model": "Galaxy S24",
+    "condition": "i-ri",
+    "city": "Tiranë",
+    "area": "Rruga e Durrësit",
+    "minutesAgo": 900,
+    "views": 512,
+    "sellerId": "techstore-tirana",
+    "inStock": true,
+    "rating": 4.7,
+    "ratingCount": 41,
+    "images": [
+      "/images/listings/samsung-s24.jpg",
+      "/images/listings/samsung-s24-2.jpg"
+    ],
+    "description": "Samsung Galaxy S24 kompakt me ekran 6.2\" Dynamic AMOLED 2X dhe procesor Exynos 2400. Kamerë 50 MP me zoom optik 3x dhe bateri 4000 mAh me karikim të shpejtë 25W. Telefon i ri në kuti të mbyllur.\n\nPër më shumë informacion na shkruani në mesazh ose na telefononi gjatë orarit të punës.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Samsung"
+      },
+      {
+        "label": "Modeli",
+        "value": "Galaxy S24"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "128 GB"
+      },
+      {
+        "label": "RAM",
+        "value": "8 GB"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Onyx Black"
+      },
+      {
+        "label": "Ekrani",
+        "value": "6.2\""
+      },
+      {
+        "label": "Garancia",
+        "value": "2 vite"
+      },
+      {
+        "label": "Gjendja",
+        "value": "I Ri"
+      }
+    ]
+  },
+  {
+    "id": "34",
+    "title": "Samsung Galaxy S23 256GB Cream, gjendje shumë e mirë",
+    "price": 480,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Samsung",
+    "model": "Galaxy S23",
+    "condition": "shume-mire",
+    "city": "Durrës",
+    "area": "Plazh",
+    "minutesAgo": 1440,
+    "views": 388,
+    "sellerId": "elira-hoxha",
+    "inStock": true,
+    "rating": 4.5,
+    "ratingCount": 12,
+    "images": [
+      "/images/listings/samsung-s23.jpg",
+      "/images/listings/samsung-s23-2.jpg"
+    ],
+    "description": "Telefoni funksionon pa asnjë problem, ka vetëm një gërvishtje të vogël në kornizë. Bateria mban gjithë ditën (shëndeti 91%). Shitet me karikues dhe dy këllëfa.\n\nMund ta shihni në Durrës (Plazh). Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Samsung"
+      },
+      {
+        "label": "Modeli",
+        "value": "Galaxy S23"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "256 GB"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Cream"
+      },
+      {
+        "label": "Bateria",
+        "value": "91%"
+      },
+      {
+        "label": "Viti",
+        "value": "2023"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "35",
+    "title": "Samsung Galaxy A54 5G 128GB, Awesome Lime",
+    "price": 260,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Samsung",
+    "model": "Galaxy A54",
+    "condition": "si-i-ri",
+    "city": "Gjilan",
+    "area": "Qendër",
+    "minutesAgo": 2880,
+    "views": 271,
+    "sellerId": "arta-berisha",
+    "inStock": true,
+    "rating": 4.4,
+    "ratingCount": 9,
+    "images": [
+      "/images/listings/samsung-a54.jpg",
+      "/images/listings/samsung-a54-2.jpg"
+    ],
+    "description": "Galaxy A54 me ekran Super AMOLED 120Hz dhe rezistencë ndaj ujit IP67. Është përdorur gjashtë muaj si telefon i dytë, prandaj është praktikisht i ri.\n\nPër pyetje më shkruani në mesazh. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Samsung"
+      },
+      {
+        "label": "Modeli",
+        "value": "Galaxy A54"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "128 GB"
+      },
+      {
+        "label": "RAM",
+        "value": "8 GB"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Awesome Lime"
+      },
+      {
+        "label": "Rrjeti",
+        "value": "5G"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ]
+  },
+  {
+    "id": "36",
+    "title": "Samsung Galaxy A35 5G 256GB, i ri me garanci",
+    "price": 290,
+    "oldPrice": 329,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Samsung",
+    "model": "Galaxy A35",
+    "condition": "i-ri",
+    "city": "Prishtinë",
+    "area": "Rruga B",
+    "minutesAgo": 600,
+    "views": 205,
+    "sellerId": "teknomarket-prishtina",
+    "inStock": true,
+    "rating": 4.3,
+    "ratingCount": 17,
+    "images": [
+      "/images/listings/samsung-a35.jpg",
+      "/images/listings/samsung-a35-2.jpg"
+    ],
+    "description": "Model i vitit 2024 me kamerë 50 MP me stabilizim optik dhe bateri 5000 mAh. Ideal për përdorim të përditshëm, me përditësime sistemi të garantuara për katër vite.\n\nPër më shumë informacion na shkruani në mesazh ose na telefononi gjatë orarit të punës.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Samsung"
+      },
+      {
+        "label": "Modeli",
+        "value": "Galaxy A35"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "256 GB"
+      },
+      {
+        "label": "RAM",
+        "value": "8 GB"
+      },
+      {
+        "label": "Bateria",
+        "value": "5000 mAh"
+      },
+      {
+        "label": "Garancia",
+        "value": "2 vite"
+      },
+      {
+        "label": "Gjendja",
+        "value": "I Ri"
+      }
+    ]
+  },
+  {
+    "id": "37",
+    "title": "Samsung Galaxy Z Flip5 256GB, telefon që paloset",
+    "price": 690,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Samsung",
+    "model": "Galaxy Z Flip5",
+    "condition": "si-i-ri",
+    "city": "Vlorë",
+    "area": "Lungomare",
+    "minutesAgo": 4320,
+    "views": 455,
+    "sellerId": "klea-dervishi",
+    "inStock": true,
+    "rating": 4.6,
+    "ratingCount": 14,
+    "images": [
+      "/images/listings/samsung-z-flip5.jpg",
+      "/images/listings/samsung-z-flip5-2.jpg",
+      "/images/listings/samsung-z-flip5-3.jpg"
+    ],
+    "description": "Z Flip5 me ekran të jashtëm 3.4\" ku mund të lexoni njoftimet pa e hapur telefonin. Mentesha funksionon në mënyrë perfekte dhe vija e palosjes mezi dallohet.\n\nMund ta shihni në Vlorë (Lungomare). Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Samsung"
+      },
+      {
+        "label": "Modeli",
+        "value": "Galaxy Z Flip5"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "256 GB"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Mint"
+      },
+      {
+        "label": "Ekrani i jashtëm",
+        "value": "3.4\""
+      },
+      {
+        "label": "Bateria",
+        "value": "95%"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ]
+  },
+  {
+    "id": "38",
+    "title": "Samsung Galaxy S23 FE 128GB, Mint",
+    "price": 390,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Samsung",
+    "model": "Galaxy S23 FE",
+    "condition": "mire",
+    "city": "Pejë",
+    "area": "Qendër",
+    "minutesAgo": 7200,
+    "views": 190,
+    "sellerId": "valon-berisha",
+    "inStock": false,
+    "rating": 4.1,
+    "ratingCount": 6,
+    "images": [
+      "/images/listings/samsung-s23-fe.jpg",
+      "/images/listings/samsung-s23-fe-2.jpg"
+    ],
+    "description": "Telefon i përdorur rreth një vit, me disa shenja të vogla përdorimi në pjesën e pasme. Ekrani është pa gërvishtje dhe kamera bën foto shumë të mira edhe natën.\n\nPër pyetje më shkruani në mesazh. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Samsung"
+      },
+      {
+        "label": "Modeli",
+        "value": "Galaxy S23 FE"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "128 GB"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Mint"
+      },
+      {
+        "label": "Bateria",
+        "value": "88%"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Mirë"
+      }
+    ]
+  },
+  {
+    "id": "39",
+    "title": "Samsung Galaxy A15 128GB, ideal për fillestarë",
+    "price": 150,
+    "negotiable": false,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Samsung",
+    "model": "Galaxy A15",
+    "condition": "i-ri",
+    "city": "Tiranë",
+    "area": "Rruga e Durrësit",
+    "minutesAgo": 1600,
+    "views": 140,
+    "sellerId": "techstore-tirana",
+    "inStock": true,
+    "rating": 4.0,
+    "ratingCount": 22,
+    "images": [
+      "/images/listings/samsung-a15.jpg",
+      "/images/listings/samsung-a15-2.jpg"
+    ],
+    "description": "Telefon i thjeshtë dhe i besueshëm me ekran 6.5\" Super AMOLED dhe bateri 5000 mAh. Zgjedhje e mirë për fëmijë, të moshuar ose si telefon rezervë.\n\nPër më shumë informacion na shkruani në mesazh ose na telefononi gjatë orarit të punës.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Samsung"
+      },
+      {
+        "label": "Modeli",
+        "value": "Galaxy A15"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "128 GB"
+      },
+      {
+        "label": "RAM",
+        "value": "4 GB"
+      },
+      {
+        "label": "Ekrani",
+        "value": "6.5\""
+      },
+      {
+        "label": "Gjendja",
+        "value": "I Ri"
+      }
+    ]
+  },
+  {
+    "id": "40",
+    "title": "Xiaomi Redmi Note 13 Pro 256GB, kamerë 200 MP",
+    "price": 280,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Xiaomi",
+    "model": "Redmi Note 13 Pro",
+    "condition": "i-ri",
+    "city": "Prishtinë",
+    "area": "Rruga B",
+    "minutesAgo": 2100,
+    "views": 330,
+    "sellerId": "teknomarket-prishtina",
+    "inStock": true,
+    "rating": 4.4,
+    "ratingCount": 28,
+    "images": [
+      "/images/listings/xiaomi-redmi-note-13-pro.jpg"
+    ],
+    "description": "Redmi Note 13 Pro me kamerë 200 MP, ekran AMOLED 120Hz dhe karikim të shpejtë 67W që e mbush baterinë për më pak se një orë. Raport shumë i mirë çmim-cilësi.\n\nFaturë dhe garanci nga dyqani. Mund ta shihni produktin në dyqanin tonë në Prishtinë, Rruga B.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Xiaomi"
+      },
+      {
+        "label": "Modeli",
+        "value": "Redmi Note 13 Pro"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "256 GB"
+      },
+      {
+        "label": "RAM",
+        "value": "8 GB"
+      },
+      {
+        "label": "Karikimi",
+        "value": "67W"
+      },
+      {
+        "label": "Gjendja",
+        "value": "I Ri"
+      }
+    ]
+  },
+  {
+    "id": "41",
+    "title": "Xiaomi 13T 256GB, kamerë Leica",
+    "price": 450,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Xiaomi",
+    "model": "13T",
+    "condition": "si-i-ri",
+    "city": "Fier",
+    "area": "Qendër",
+    "minutesAgo": 5000,
+    "views": 210,
+    "sellerId": "gent-marku",
+    "inStock": true,
+    "rating": 4.5,
+    "ratingCount": 8,
+    "images": [
+      "/images/listings/xiaomi-13t.jpg"
+    ],
+    "description": "Xiaomi 13T me optikë Leica dhe ekran 144Hz. E bleva para pesë muajsh dhe e shes sepse kalova në telefon pune. Paketa e plotë me karikuesin origjinal 67W.\n\nPër pyetje më shkruani në mesazh. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Xiaomi"
+      },
+      {
+        "label": "Modeli",
+        "value": "13T"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "256 GB"
+      },
+      {
+        "label": "RAM",
+        "value": "12 GB"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Alpine Blue"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ]
+  },
+  {
+    "id": "42",
+    "title": "Google Pixel 8 128GB, Obsidian",
+    "price": 520,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Google",
+    "model": "Pixel 8",
+    "condition": "si-i-ri",
+    "city": "Tetovë",
+    "area": "Qendër",
+    "minutesAgo": 3600,
+    "views": 260,
+    "sellerId": "drita-leka",
+    "inStock": true,
+    "rating": 4.7,
+    "ratingCount": 11,
+    "images": [
+      "/images/listings/google-pixel-8.jpg",
+      "/images/listings/google-pixel-8-2.jpg"
+    ],
+    "description": "Pixel 8 me Android të pastër dhe shtatë vite përditësime nga Google. Kamera është ndër më të mirat për foto natën dhe portrete. Telefoni është i zhbllokuar për të gjithë operatorët.\n\nTakim në Tetovë ose dërgesë me postë me kosto të blerësit. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Google"
+      },
+      {
+        "label": "Modeli",
+        "value": "Pixel 8"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "128 GB"
+      },
+      {
+        "label": "RAM",
+        "value": "8 GB"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Obsidian"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ]
+  },
+  {
+    "id": "43",
+    "title": "Google Pixel 7a 128GB, Sea Blue",
+    "price": 330,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Google",
+    "model": "Pixel 7a",
+    "condition": "shume-mire",
+    "city": "Gjakovë",
+    "area": "Çarshia e Madhe",
+    "minutesAgo": 8640,
+    "views": 150,
+    "sellerId": "besnik-hoti",
+    "inStock": true,
+    "rating": 4.3,
+    "ratingCount": 5,
+    "images": [
+      "/images/listings/google-pixel-7a.jpg"
+    ],
+    "description": "Telefon kompakt me kamerë 64 MP dhe karikim pa kabëll. Ka një shenjë të vogël në cep, përndryshe funksionon si i ri.\n\nMund ta shihni në Gjakovë (Çarshia e Madhe). Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Google"
+      },
+      {
+        "label": "Modeli",
+        "value": "Pixel 7a"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "128 GB"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Sea Blue"
+      },
+      {
+        "label": "Bateria",
+        "value": "90%"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "44",
+    "title": "OnePlus 12 512GB, Flowy Emerald",
+    "price": 690,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "OnePlus",
+    "model": "OnePlus 12",
+    "condition": "i-ri",
+    "city": "Tiranë",
+    "area": "Rruga e Durrësit",
+    "minutesAgo": 1000,
+    "views": 230,
+    "sellerId": "techstore-tirana",
+    "inStock": true,
+    "rating": 4.6,
+    "ratingCount": 9,
+    "images": [
+      "/images/listings/oneplus-12.jpg"
+    ],
+    "description": "OnePlus 12 me Snapdragon 8 Gen 3, 16GB RAM dhe karikim 80W. Ekrani 2K 120Hz është shumë i ndritshëm edhe në diell. I ri, i pahapur, me garanci.\n\nDërgesa brenda 24–48 orëve në të gjithë vendin; pagesa edhe me kartë në dorëzim.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "OnePlus"
+      },
+      {
+        "label": "Modeli",
+        "value": "OnePlus 12"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "512 GB"
+      },
+      {
+        "label": "RAM",
+        "value": "16 GB"
+      },
+      {
+        "label": "Karikimi",
+        "value": "80W"
+      },
+      {
+        "label": "Garancia",
+        "value": "2 vite"
+      },
+      {
+        "label": "Gjendja",
+        "value": "I Ri"
+      }
+    ]
+  },
+  {
+    "id": "45",
+    "title": "Huawei P30 Pro 128GB, Breathing Crystal",
+    "price": 210,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Huawei",
+    "model": "P30 Pro",
+    "condition": "mire",
+    "city": "Elbasan",
+    "area": "Qendër",
+    "minutesAgo": 10080,
+    "views": 175,
+    "sellerId": "blerim-krasniqi",
+    "inStock": true,
+    "rating": 3.9,
+    "ratingCount": 7,
+    "images": [
+      "/images/listings/huawei-p30-pro.jpg",
+      "/images/listings/huawei-p30-pro-2.jpg"
+    ],
+    "description": "Huawei P30 Pro me zoom optik 5x dhe shërbime Google që funksionojnë. Bateria është ende e mirë (rreth 82%), ekrani ka një gërvishtje shumë të lehtë.\n\nTakim në Elbasan ose dërgesë me postë me kosto të blerësit. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Huawei"
+      },
+      {
+        "label": "Modeli",
+        "value": "P30 Pro"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "128 GB"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Breathing Crystal"
+      },
+      {
+        "label": "Bateria",
+        "value": "82%"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Mirë"
+      }
+    ]
+  },
+  {
+    "id": "46",
+    "title": "Nokia 3310 (2017), telefon klasik me bateri të gjatë",
+    "price": 35,
+    "negotiable": false,
+    "category": "elektronike",
+    "subcategory": "Telefona",
+    "brand": "Nokia",
+    "model": "3310",
+    "condition": "shume-mire",
+    "city": "Mitrovicë",
+    "area": "Qendër",
+    "minutesAgo": 12000,
+    "views": 95,
+    "sellerId": "fatlinda-rexhepi",
+    "inStock": true,
+    "rating": 4.2,
+    "ratingCount": 19,
+    "images": [
+      "/images/listings/nokia-3310.jpg"
+    ],
+    "description": "Telefon i thjeshtë me butona, bateria zgjat deri në një javë. Ideal për të moshuarit ose si telefon rezervë për udhëtime. Përfshihet edhe karikuesi.\n\nMund ta shihni në Mitrovicë (Qendër). Çmimi është fiks.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Nokia"
+      },
+      {
+        "label": "Modeli",
+        "value": "3310"
+      },
+      {
+        "label": "Viti",
+        "value": "2017"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Blu e errët"
+      },
+      {
+        "label": "Dual SIM",
+        "value": "Po"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "47",
+    "title": "Samsung Galaxy Tab S9 128GB me S Pen",
+    "price": 650,
+    "oldPrice": 799,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Tableta",
+    "brand": "Samsung",
+    "model": "Galaxy Tab S9",
+    "condition": "i-ri",
+    "city": "Prishtinë",
+    "area": "Rruga B",
+    "minutesAgo": 480,
+    "views": 410,
+    "sellerId": "teknomarket-prishtina",
+    "inStock": true,
+    "rating": 4.8,
+    "ratingCount": 31,
+    "images": [
+      "/images/listings/samsung-tab-s9.jpg"
+    ],
+    "description": "Tablet premium me ekran Dynamic AMOLED 11\" dhe S Pen në paketë. Rezistent ndaj ujit IP68, perfekt për shënime, vizatim dhe filma.\n\nDërgesa brenda 24–48 orëve në të gjithë vendin; pagesa edhe me kartë në dorëzim.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Samsung"
+      },
+      {
+        "label": "Modeli",
+        "value": "Galaxy Tab S9"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "128 GB"
+      },
+      {
+        "label": "RAM",
+        "value": "8 GB"
+      },
+      {
+        "label": "Ekrani",
+        "value": "11\""
+      },
+      {
+        "label": "Garancia",
+        "value": "2 vite"
+      },
+      {
+        "label": "Gjendja",
+        "value": "I Ri"
+      }
+    ]
+  },
+  {
+    "id": "48",
+    "title": "iPad Air 5 (M1) 64GB WiFi, Space Gray",
+    "price": 480,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Tableta",
+    "brand": "Apple",
+    "model": "iPad Air 5",
+    "condition": "si-i-ri",
+    "city": "Tiranë",
+    "area": "Astir",
+    "minutesAgo": 2400,
+    "views": 300,
+    "sellerId": "ana-lika",
+    "inStock": true,
+    "rating": 4.7,
+    "ratingCount": 15,
+    "images": [
+      "/images/listings/ipad-air-5.jpg"
+    ],
+    "description": "iPad Air me çip M1, shumë i shpejtë për studime dhe punë grafike. Është përdorur pak, gjithmonë me mbrojtëse ekrani. Dhurohet edhe një këllëf me tastierë.\n\nTakim në Tiranë ose dërgesë me postë me kosto të blerësit. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Apple"
+      },
+      {
+        "label": "Modeli",
+        "value": "iPad Air 5"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "64 GB"
+      },
+      {
+        "label": "Lidhja",
+        "value": "WiFi"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Space Gray"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ]
+  },
+  {
+    "id": "49",
+    "title": "iPad 9 (2021) 64GB, ideal për shkollë",
+    "price": 260,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Tableta",
+    "brand": "Apple",
+    "model": "iPad 9",
+    "condition": "shume-mire",
+    "city": "Gjilan",
+    "area": "Qendër",
+    "minutesAgo": 6000,
+    "views": 188,
+    "sellerId": "arta-berisha",
+    "inStock": true,
+    "rating": 4.5,
+    "ratingCount": 10,
+    "images": [
+      "/images/listings/ipad-9.jpg"
+    ],
+    "description": "iPad i gjeneratës së nëntë me ekran 10.2\" dhe Touch ID. Përdorej nga fëmija për mësime online. Bateria mban rreth tetë orë.\n\nMund ta shihni në Gjilan (Qendër). Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Apple"
+      },
+      {
+        "label": "Modeli",
+        "value": "iPad 9"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "64 GB"
+      },
+      {
+        "label": "Ekrani",
+        "value": "10.2\""
+      },
+      {
+        "label": "Viti",
+        "value": "2021"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "50",
+    "title": "Lenovo Tab P11 128GB, tablet për familjen",
+    "price": 190,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Tableta",
+    "brand": "Lenovo",
+    "model": "Tab P11",
+    "condition": "mire",
+    "city": "Mitrovicë",
+    "area": "Qendër",
+    "minutesAgo": 9000,
+    "views": 120,
+    "sellerId": "fatlinda-rexhepi",
+    "inStock": false,
+    "rating": 3.8,
+    "ratingCount": 4,
+    "images": [
+      "/images/listings/lenovo-tab-p11.jpg"
+    ],
+    "description": "Tablet me ekran 2K 11\" dhe katër altoparlantë. I përshtatshëm për filma dhe YouTube. Ka disa shenja përdorimi në anë.\n\nPër pyetje më shkruani në mesazh. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Lenovo"
+      },
+      {
+        "label": "Modeli",
+        "value": "Tab P11"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "128 GB"
+      },
+      {
+        "label": "Ekrani",
+        "value": "11\" 2K"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Mirë"
+      }
+    ]
+  },
+  {
+    "id": "51",
+    "title": "Dell XPS 13, Intel i7, 16GB RAM, 512GB SSD",
+    "price": 850,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Laptop & PC",
+    "brand": "Dell",
+    "model": "XPS 13 9310",
+    "condition": "shume-mire",
+    "city": "Fier",
+    "area": "Qendër",
+    "minutesAgo": 2000,
+    "views": 344,
+    "sellerId": "gent-marku",
+    "inStock": true,
+    "rating": 4.6,
+    "ratingCount": 13,
+    "images": [
+      "/images/listings/dell-xps-13.jpg"
+    ],
+    "description": "Laptop ultra i lehtë (1.2 kg) me ekran 13.4\" Full HD+ dhe procesor Intel Core i7 i gjeneratës së 11-të. Perfekt për studentë dhe programues që lëvizin shumë.\n\nTakim në Fier ose dërgesë me postë me kosto të blerësit. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Dell"
+      },
+      {
+        "label": "Modeli",
+        "value": "XPS 13 9310"
+      },
+      {
+        "label": "Procesori",
+        "value": "Intel Core i7-1165G7"
+      },
+      {
+        "label": "RAM",
+        "value": "16 GB"
+      },
+      {
+        "label": "Disku",
+        "value": "512 GB SSD"
+      },
+      {
+        "label": "Ekrani",
+        "value": "13.4\""
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "52",
+    "title": "Lenovo ThinkPad T14 Gen 2, Ryzen 7, 16GB RAM",
+    "price": 620,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Laptop & PC",
+    "brand": "Lenovo",
+    "model": "ThinkPad T14",
+    "condition": "shume-mire",
+    "city": "Tiranë",
+    "area": "Rruga e Durrësit",
+    "minutesAgo": 3000,
+    "views": 260,
+    "sellerId": "techstore-tirana",
+    "inStock": true,
+    "rating": 4.5,
+    "ratingCount": 21,
+    "images": [
+      "/images/listings/lenovo-thinkpad-t14.jpg"
+    ],
+    "description": "Laptop biznesi shumë i qëndrueshëm, me tastierë të shkëlqyer dhe lexues gishtash. Vjen nga leasing korporate, i kontrolluar dhe i pastruar plotësisht.\n\nFaturë dhe garanci nga dyqani. Mund ta shihni produktin në dyqanin tonë në Tiranë, Rruga e Durrësit.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Lenovo"
+      },
+      {
+        "label": "Modeli",
+        "value": "ThinkPad T14"
+      },
+      {
+        "label": "Procesori",
+        "value": "AMD Ryzen 7 PRO 5850U"
+      },
+      {
+        "label": "RAM",
+        "value": "16 GB"
+      },
+      {
+        "label": "Disku",
+        "value": "512 GB SSD"
+      },
+      {
+        "label": "Garancia",
+        "value": "6 muaj"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "53",
+    "title": "HP Pavilion 15, Intel i5, 8GB RAM, për studentë",
+    "price": 480,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Laptop & PC",
+    "brand": "HP",
+    "model": "Pavilion 15",
+    "condition": "mire",
+    "city": "Durrës",
+    "area": "Plazh",
+    "minutesAgo": 5200,
+    "views": 230,
+    "sellerId": "elira-hoxha",
+    "inStock": true,
+    "rating": 4.1,
+    "ratingCount": 9,
+    "images": [
+      "/images/listings/hp-pavilion-15.jpg"
+    ],
+    "description": "Laptop i besueshëm për detyra shkollore, Office dhe Netflix. Bateria zgjat rreth pesë orë. Windows 11 është i instaluar dhe i aktivizuar.\n\nPër pyetje më shkruani në mesazh. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "HP"
+      },
+      {
+        "label": "Modeli",
+        "value": "Pavilion 15"
+      },
+      {
+        "label": "Procesori",
+        "value": "Intel Core i5-1135G7"
+      },
+      {
+        "label": "RAM",
+        "value": "8 GB"
+      },
+      {
+        "label": "Disku",
+        "value": "256 GB SSD"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Mirë"
+      }
+    ]
+  },
+  {
+    "id": "54",
+    "title": "Asus ROG Strix G15, RTX 3060, laptop gaming",
+    "price": 1100,
+    "oldPrice": 1250,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Laptop & PC",
+    "brand": "Asus",
+    "model": "ROG Strix G15",
+    "condition": "si-i-ri",
+    "city": "Prishtinë",
+    "area": "Dardania",
+    "minutesAgo": 1800,
+    "views": 520,
+    "sellerId": "dren-morina",
+    "inStock": true,
+    "rating": 4.7,
+    "ratingCount": 18,
+    "images": [
+      "/images/listings/asus-rog-strix-g15.jpg"
+    ],
+    "description": "Laptop gaming me Ryzen 7, RTX 3060 dhe ekran 144Hz. Luan të gjitha lojërat e reja në cilësime të larta. Ndriçim RGB në tastierë dhe ftohje shumë e mirë.\n\nTakim në Prishtinë ose dërgesë me postë me kosto të blerësit. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Asus"
+      },
+      {
+        "label": "Modeli",
+        "value": "ROG Strix G15"
+      },
+      {
+        "label": "Procesori",
+        "value": "AMD Ryzen 7 6800H"
+      },
+      {
+        "label": "Grafika",
+        "value": "RTX 3060 6GB"
+      },
+      {
+        "label": "RAM",
+        "value": "16 GB"
+      },
+      {
+        "label": "Ekrani",
+        "value": "15.6\" 144Hz"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ]
+  },
+  {
+    "id": "55",
+    "title": "MacBook Pro 14\" M3, 16GB RAM, 512GB SSD",
+    "price": 1750,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Laptop & PC",
+    "brand": "Apple",
+    "model": "MacBook Pro 14 M3",
+    "condition": "i-ri",
+    "city": "Shkodër",
+    "area": "Qendër",
+    "minutesAgo": 700,
+    "views": 610,
+    "sellerId": "istore-shkoder",
+    "premium": true,
+    "inStock": true,
+    "rating": 4.9,
+    "ratingCount": 24,
+    "images": [
+      "/images/listings/macbook-pro-14.jpg"
+    ],
+    "description": "MacBook Pro me çipin M3 dhe ekran Liquid Retina XDR. Bateria zgjat deri në 22 orë. I ri, i pahapur, me garanci zyrtare Apple një vit.\n\nFaturë dhe garanci nga dyqani. Mund ta shihni produktin në dyqanin tonë në Shkodër, Qendër.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Apple"
+      },
+      {
+        "label": "Modeli",
+        "value": "MacBook Pro 14 M3"
+      },
+      {
+        "label": "Procesori",
+        "value": "Apple M3"
+      },
+      {
+        "label": "RAM",
+        "value": "16 GB"
+      },
+      {
+        "label": "Disku",
+        "value": "512 GB SSD"
+      },
+      {
+        "label": "Ekrani",
+        "value": "14.2\""
+      },
+      {
+        "label": "Garancia",
+        "value": "1 vit"
+      },
+      {
+        "label": "Gjendja",
+        "value": "I Ri"
+      }
+    ]
+  },
+  {
+    "id": "56",
+    "title": "Asus ROG Ally Z1 Extreme 512GB, PC portativ për lojëra",
+    "price": 520,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Konsola & Lojëra",
+    "brand": "Asus",
+    "model": "ROG Ally",
+    "condition": "shume-mire",
+    "city": "Pejë",
+    "area": "Qendër",
+    "minutesAgo": 4000,
+    "views": 470,
+    "sellerId": "valon-berisha",
+    "inStock": true,
+    "rating": 4.4,
+    "ratingCount": 6,
+    "images": [
+      "/images/listings/asus-rog-ally.jpg"
+    ],
+    "description": "Kompjuter portativ për lojëra me Windows 11: procesor AMD Z1 Extreme, 16GB RAM, SSD 512GB dhe ekran 7\" 120Hz. Luan lojërat nga Steam dhe Xbox Game Pass. Vjen me karikuesin origjinal.\n\nPër pyetje më shkruani në mesazh. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Asus"
+      },
+      {
+        "label": "Modeli",
+        "value": "ROG Ally"
+      },
+      {
+        "label": "Procesori",
+        "value": "AMD Z1 Extreme"
+      },
+      {
+        "label": "RAM",
+        "value": "16 GB"
+      },
+      {
+        "label": "Disku",
+        "value": "512 GB SSD"
+      },
+      {
+        "label": "Ekrani",
+        "value": "7\" 120Hz"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "57",
+    "title": "Microsoft Surface Pro 8 me tastierë dhe stilolaps",
+    "price": 700,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Laptop & PC",
+    "brand": "Microsoft",
+    "model": "Surface Pro 8",
+    "condition": "si-i-ri",
+    "city": "Tiranë",
+    "area": "Astir",
+    "minutesAgo": 6500,
+    "views": 205,
+    "sellerId": "ana-lika",
+    "inStock": true,
+    "rating": 4.4,
+    "ratingCount": 7,
+    "images": [
+      "/images/listings/surface-pro-8.jpg"
+    ],
+    "description": "Tablet dhe laptop në një pajisje: ekran 13\" 120Hz, Intel i5 dhe 8GB RAM. Përfshihen tastiera Signature Keyboard dhe stilolapsi Slim Pen 2.\n\nTakim në Tiranë ose dërgesë me postë me kosto të blerësit. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Microsoft"
+      },
+      {
+        "label": "Modeli",
+        "value": "Surface Pro 8"
+      },
+      {
+        "label": "Procesori",
+        "value": "Intel Core i5"
+      },
+      {
+        "label": "RAM",
+        "value": "8 GB"
+      },
+      {
+        "label": "Disku",
+        "value": "256 GB SSD"
+      },
+      {
+        "label": "Ekrani",
+        "value": "13\" 120Hz"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ]
+  },
+  {
+    "id": "58",
+    "title": "Samsung Galaxy Watch6 44mm, Graphite",
+    "price": 210,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Aksesore",
+    "brand": "Samsung",
+    "model": "Galaxy Watch6",
+    "condition": "si-i-ri",
+    "city": "Gjilan",
+    "area": "Qendër",
+    "minutesAgo": 3300,
+    "views": 180,
+    "sellerId": "arta-berisha",
+    "inStock": true,
+    "rating": 4.5,
+    "ratingCount": 16,
+    "images": [
+      "/images/listings/samsung-galaxy-watch6.jpg"
+    ],
+    "description": "Orë inteligjente që mat rrahjet e zemrës, gjumin dhe oksigjenin në gjak. Bateria zgjat dy ditë dhe funksionon me çdo telefon Android.\n\nMund ta shihni në Gjilan (Qendër). Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Samsung"
+      },
+      {
+        "label": "Modeli",
+        "value": "Galaxy Watch6"
+      },
+      {
+        "label": "Madhësia",
+        "value": "44 mm"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Graphite"
+      },
+      {
+        "label": "Lidhja",
+        "value": "Bluetooth"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ]
+  },
+  {
+    "id": "59",
+    "title": "Samsung Galaxy Buds2 Pro, kufje me anulim zhurme",
+    "price": 110,
+    "negotiable": false,
+    "category": "elektronike",
+    "subcategory": "Aksesore",
+    "brand": "Samsung",
+    "model": "Galaxy Buds2 Pro",
+    "condition": "i-ri",
+    "city": "Prishtinë",
+    "area": "Rruga B",
+    "minutesAgo": 2500,
+    "views": 230,
+    "sellerId": "teknomarket-prishtina",
+    "inStock": true,
+    "rating": 4.6,
+    "ratingCount": 37,
+    "images": [
+      "/images/listings/samsung-galaxy-buds2-pro.jpg"
+    ],
+    "description": "Kufje pa kabllo me anulim aktiv të zhurmës dhe zë 24-bit Hi-Fi. Kutia mbushet edhe pa kabëll. Të reja, në paketim origjinal.\n\nDërgesa brenda 24–48 orëve në të gjithë vendin; pagesa edhe me kartë në dorëzim.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Samsung"
+      },
+      {
+        "label": "Modeli",
+        "value": "Galaxy Buds2 Pro"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Bora Purple"
+      },
+      {
+        "label": "Bateria",
+        "value": "deri 29 orë me kutinë"
+      },
+      {
+        "label": "Garancia",
+        "value": "2 vite"
+      },
+      {
+        "label": "Gjendja",
+        "value": "I Ri"
+      }
+    ]
+  },
+  {
+    "id": "60",
+    "title": "Apple AirPods Pro 2 me kuti USB-C",
+    "price": 180,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Aksesore",
+    "brand": "Apple",
+    "model": "AirPods Pro 2",
+    "condition": "si-i-ri",
+    "city": "Shkodër",
+    "area": "Qendër",
+    "minutesAgo": 1900,
+    "views": 400,
+    "sellerId": "istore-shkoder",
+    "inStock": true,
+    "rating": 4.8,
+    "ratingCount": 45,
+    "images": [
+      "/images/listings/airpods-pro-2.jpg"
+    ],
+    "description": "AirPods Pro të gjeneratës së dytë me anulim aktiv të zhurmës dhe audio hapësinore. Përdoren pak dhe janë të pastruara. Përfshihen të gjitha madhësitë e gomave.\n\nPër më shumë informacion na shkruani në mesazh ose na telefononi gjatë orarit të punës.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Apple"
+      },
+      {
+        "label": "Modeli",
+        "value": "AirPods Pro 2"
+      },
+      {
+        "label": "Kutia",
+        "value": "MagSafe USB-C"
+      },
+      {
+        "label": "Bateria",
+        "value": "100%"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ]
+  },
+  {
+    "id": "61",
+    "title": "Apple Watch Series 8 45mm GPS, Midnight",
+    "price": 260,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Aksesore",
+    "brand": "Apple",
+    "model": "Watch Series 8",
+    "condition": "shume-mire",
+    "city": "Vlorë",
+    "area": "Lungomare",
+    "minutesAgo": 7600,
+    "views": 210,
+    "sellerId": "klea-dervishi",
+    "inStock": true,
+    "rating": 4.6,
+    "ratingCount": 12,
+    "images": [
+      "/images/listings/apple-watch-series-8.jpg"
+    ],
+    "description": "Orë me sensor temperature dhe EKG, me ekran gjithmonë aktiv. Rripi sportiv origjinal dhe karikuesi magnetik përfshihen.\n\nMund ta shihni në Vlorë (Lungomare). Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Apple"
+      },
+      {
+        "label": "Modeli",
+        "value": "Watch Series 8"
+      },
+      {
+        "label": "Madhësia",
+        "value": "45 mm"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Midnight"
+      },
+      {
+        "label": "Bateria",
+        "value": "89%"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "62",
+    "title": "Logitech MX Master 3S, maus pa kabëll",
+    "price": 70,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Aksesore",
+    "brand": "Logitech",
+    "model": "MX Master 3S",
+    "condition": "si-i-ri",
+    "city": "Fier",
+    "area": "Qendër",
+    "minutesAgo": 8200,
+    "views": 98,
+    "sellerId": "gent-marku",
+    "inStock": true,
+    "rating": 4.8,
+    "ratingCount": 27,
+    "images": [
+      "/images/listings/logitech-mx-master-3s.jpg"
+    ],
+    "description": "Maus ergonomik me klikime të heshtura dhe rrotë magnetike MagSpeed. Lidhet me tre pajisje njëkohësisht. Ideal për punë në zyrë dhe dizajn.\n\nPër pyetje më shkruani në mesazh. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Logitech"
+      },
+      {
+        "label": "Modeli",
+        "value": "MX Master 3S"
+      },
+      {
+        "label": "Lidhja",
+        "value": "Bluetooth / USB"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Graphite"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ]
+  },
+  {
+    "id": "63",
+    "title": "Power bank Anker 20000 mAh, karikim i shpejtë",
+    "price": 25,
+    "negotiable": false,
+    "category": "elektronike",
+    "subcategory": "Aksesore",
+    "brand": "Anker",
+    "model": "PowerCore 20000",
+    "condition": "i-ri",
+    "city": "Tiranë",
+    "area": "Rruga e Durrësit",
+    "minutesAgo": 11000,
+    "views": 160,
+    "sellerId": "techstore-tirana",
+    "inStock": true,
+    "rating": 4.5,
+    "ratingCount": 40,
+    "images": [
+      "/images/listings/anker-powerbank.jpg"
+    ],
+    "description": "Bateri e jashtme me kapacitet 20000 mAh që e mbush telefonin katër deri në pesë herë. Ka dy dalje USB dhe një hyrje USB-C. Shumë e dobishme për udhëtime.\n\nPër më shumë informacion na shkruani në mesazh ose na telefononi gjatë orarit të punës.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Anker"
+      },
+      {
+        "label": "Modeli",
+        "value": "PowerCore 20000"
+      },
+      {
+        "label": "Kapaciteti",
+        "value": "20000 mAh"
+      },
+      {
+        "label": "Daljet",
+        "value": "2x USB-A, 1x USB-C"
+      },
+      {
+        "label": "Gjendja",
+        "value": "I Ri"
+      }
+    ]
+  },
+  {
+    "id": "64",
+    "title": "Samsung QLED 55\" 4K Smart TV, model 2023",
+    "price": 520,
+    "oldPrice": 649,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "TV & Audio",
+    "brand": "Samsung",
+    "model": "QE55Q60C",
+    "condition": "i-ri",
+    "city": "Prishtinë",
+    "area": "Rruga B",
+    "minutesAgo": 1200,
+    "views": 540,
+    "sellerId": "teknomarket-prishtina",
+    "inStock": true,
+    "rating": 4.6,
+    "ratingCount": 19,
+    "images": [
+      "/images/listings/samsung-qled-55.jpg"
+    ],
+    "description": "Televizor 55 inç me teknologji Quantum Dot dhe rezolucion 4K. Smart TV me Netflix, YouTube dhe Disney+ të instaluara. Dërgesa dhe montimi falas në Prishtinë.\n\nFaturë dhe garanci nga dyqani. Mund ta shihni produktin në dyqanin tonë në Prishtinë, Rruga B.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Samsung"
+      },
+      {
+        "label": "Modeli",
+        "value": "QE55Q60C"
+      },
+      {
+        "label": "Diagonalja",
+        "value": "55\""
+      },
+      {
+        "label": "Rezolucioni",
+        "value": "4K UHD"
+      },
+      {
+        "label": "Viti",
+        "value": "2023"
+      },
+      {
+        "label": "Garancia",
+        "value": "2 vite"
+      },
+      {
+        "label": "Gjendja",
+        "value": "I Ri"
+      }
+    ]
+  },
+  {
+    "id": "65",
+    "title": "Televizor retro Elektronika C-430, i kuq, për koleksionistë",
+    "price": 85,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "TV & Audio",
+    "brand": "Elektronika",
+    "model": "C-430",
+    "condition": "mire",
+    "city": "Gjakovë",
+    "area": "Çarshia e Madhe",
+    "minutesAgo": 3100,
+    "views": 380,
+    "sellerId": "besnik-hoti",
+    "inStock": true,
+    "rating": 4.5,
+    "ratingCount": 4,
+    "images": [
+      "/images/listings/televizor-retro.jpg"
+    ],
+    "description": "Televizor portativ nga vitet '80 me kasë të kuqe dhe butona mekanikë për kanalet. Ndizet dhe punon me sinjal analog; shumë i bukur si dekor ose për koleksionistë të pajisjeve retro.\n\nPër pyetje më shkruani në mesazh. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Elektronika"
+      },
+      {
+        "label": "Modeli",
+        "value": "C-430"
+      },
+      {
+        "label": "Viti",
+        "value": "Vitet '80"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "E kuqe"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Mirë"
+      }
+    ]
+  },
+  {
+    "id": "66",
+    "title": "JBL Charge 5, altoparlant Bluetooth i papërshkueshëm nga uji",
+    "price": 110,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "TV & Audio",
+    "brand": "JBL",
+    "model": "Charge 5",
+    "condition": "i-ri",
+    "city": "Tiranë",
+    "area": "Rruga e Durrësit",
+    "minutesAgo": 2700,
+    "views": 290,
+    "sellerId": "techstore-tirana",
+    "inStock": true,
+    "rating": 4.7,
+    "ratingCount": 52,
+    "images": [
+      "/images/listings/jbl-charge-5.jpg"
+    ],
+    "description": "Altoparlant portativ me zë të fuqishëm dhe bas të thellë, bateri deri në 20 orë dhe mbrojtje IP67. Mund të karikojë edhe telefonin.\n\nPër më shumë informacion na shkruani në mesazh ose na telefononi gjatë orarit të punës.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "JBL"
+      },
+      {
+        "label": "Modeli",
+        "value": "Charge 5"
+      },
+      {
+        "label": "Bateria",
+        "value": "20 orë"
+      },
+      {
+        "label": "Mbrojtja",
+        "value": "IP67"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Blu"
+      },
+      {
+        "label": "Gjendja",
+        "value": "I Ri"
+      }
+    ]
+  },
+  {
+    "id": "67",
+    "title": "Bose QuietComfort 45, kufje me anulim zhurme",
+    "price": 190,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "TV & Audio",
+    "brand": "Bose",
+    "model": "QuietComfort 45",
+    "condition": "shume-mire",
+    "city": "Tetovë",
+    "area": "Qendër",
+    "minutesAgo": 5400,
+    "views": 170,
+    "sellerId": "drita-leka",
+    "inStock": true,
+    "rating": 4.5,
+    "ratingCount": 11,
+    "images": [
+      "/images/listings/bose-qc45.jpg"
+    ],
+    "description": "Kufje shumë komode për udhëtime të gjata me avion. Anulimi i zhurmës është i shkëlqyer dhe bateria zgjat 24 orë. Vjen me kutinë e transportit.\n\nMund ta shihni në Tetovë (Qendër). Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Bose"
+      },
+      {
+        "label": "Modeli",
+        "value": "QuietComfort 45"
+      },
+      {
+        "label": "Bateria",
+        "value": "24 orë"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "E zezë"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "68",
+    "title": "Sony WH-1000XM5, kufje premium, të zeza",
+    "price": 260,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "TV & Audio",
+    "brand": "Sony",
+    "model": "WH-1000XM5",
+    "condition": "si-i-ri",
+    "city": "Vlorë",
+    "area": "Lungomare",
+    "minutesAgo": 4700,
+    "views": 260,
+    "sellerId": "klea-dervishi",
+    "inStock": true,
+    "rating": 4.8,
+    "ratingCount": 33,
+    "images": [
+      "/images/listings/sony-wh-1000xm5.jpg"
+    ],
+    "description": "Kufjet më të mira të Sony me anulim zhurme me tetë mikrofona. Përdorur vetëm disa herë, në gjendje perfekte.\n\nPër pyetje më shkruani në mesazh. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Sony"
+      },
+      {
+        "label": "Modeli",
+        "value": "WH-1000XM5"
+      },
+      {
+        "label": "Bateria",
+        "value": "30 orë"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "E zezë"
+      },
+      {
+        "label": "Lidhja",
+        "value": "Bluetooth 5.2"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ]
+  },
+  {
+    "id": "69",
+    "title": "Nintendo Switch OLED + 2 lojëra",
+    "price": 280,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Konsola & Lojëra",
+    "brand": "Nintendo",
+    "model": "Switch OLED",
+    "condition": "shume-mire",
+    "city": "Mitrovicë",
+    "area": "Qendër",
+    "minutesAgo": 3900,
+    "views": 330,
+    "sellerId": "fatlinda-rexhepi",
+    "inStock": true,
+    "rating": 4.7,
+    "ratingCount": 14,
+    "images": [
+      "/images/listings/nintendo-switch-oled.jpg"
+    ],
+    "description": "Konsola Switch OLED me ekran 7\" dhe dy lojëra: Mario Kart 8 Deluxe dhe Zelda: Breath of the Wild. Mund të luhet në televizor ose kudo në lëvizje.\n\nTakim në Mitrovicë ose dërgesë me postë me kosto të blerësit. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Nintendo"
+      },
+      {
+        "label": "Modeli",
+        "value": "Switch OLED"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "64 GB"
+      },
+      {
+        "label": "Lojërat",
+        "value": "2"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "E bardhë"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "70",
+    "title": "Xbox Series X 1TB me dy kontrollerë",
+    "price": 390,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Konsola & Lojëra",
+    "brand": "Microsoft",
+    "model": "Xbox Series X",
+    "condition": "si-i-ri",
+    "city": "Pejë",
+    "area": "Qendër",
+    "minutesAgo": 2200,
+    "views": 300,
+    "sellerId": "valon-berisha",
+    "inStock": true,
+    "rating": 4.6,
+    "ratingCount": 10,
+    "images": [
+      "/images/listings/xbox-series-x.jpg"
+    ],
+    "description": "Konsolë e fuqishme 4K me lojëra deri në 120 fps. Përfshihen dy kontrollerë dhe tre muaj Game Pass Ultimate.\n\nMund ta shihni në Pejë (Qendër). Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Microsoft"
+      },
+      {
+        "label": "Modeli",
+        "value": "Xbox Series X"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "1 TB SSD"
+      },
+      {
+        "label": "Kontrollerë",
+        "value": "2"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ]
+  },
+  {
+    "id": "71",
+    "title": "PlayStation 4 Slim 500GB + FIFA 23",
+    "price": 160,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Konsola & Lojëra",
+    "brand": "Sony",
+    "model": "PS4 Slim",
+    "condition": "mire",
+    "city": "Elbasan",
+    "area": "Qendër",
+    "minutesAgo": 14000,
+    "views": 220,
+    "sellerId": "blerim-krasniqi",
+    "inStock": false,
+    "rating": 4.0,
+    "ratingCount": 8,
+    "images": [
+      "/images/listings/ps4-slim.jpg"
+    ],
+    "description": "PS4 Slim që punon pa probleme, me një kontroller dhe lojën FIFA 23. Ideal për ata që duan të luajnë me buxhet të vogël.\n\nPër pyetje më shkruani në mesazh. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Sony"
+      },
+      {
+        "label": "Modeli",
+        "value": "PS4 Slim"
+      },
+      {
+        "label": "Ruajtja",
+        "value": "500 GB"
+      },
+      {
+        "label": "Kontrollerë",
+        "value": "1"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Mirë"
+      }
+    ]
+  },
+  {
+    "id": "72",
+    "title": "Kontroller DualSense për PS5, i bardhë",
+    "price": 55,
+    "negotiable": false,
+    "category": "elektronike",
+    "subcategory": "Konsola & Lojëra",
+    "brand": "Sony",
+    "model": "DualSense",
+    "condition": "shume-mire",
+    "city": "Fier",
+    "area": "Qendër",
+    "minutesAgo": 9800,
+    "views": 85,
+    "sellerId": "gent-marku",
+    "inStock": true,
+    "rating": 4.4,
+    "ratingCount": 6,
+    "images": [
+      "/images/listings/dualsense.jpg"
+    ],
+    "description": "Kontroller origjinal për PlayStation 5 me dridhje haptike dhe butona adaptivë. Funksionon perfekt, pa probleme me levat.\n\nTakim në Fier ose dërgesë me postë me kosto të blerësit. Çmimi është fiks.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Sony"
+      },
+      {
+        "label": "Modeli",
+        "value": "DualSense"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "E bardhë"
+      },
+      {
+        "label": "Lidhja",
+        "value": "Bluetooth / USB-C"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "73",
+    "title": "Canon EOS 250D me objektiv 18-55mm",
+    "price": 420,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Dronë & Kamera",
+    "brand": "Canon",
+    "model": "EOS 250D",
+    "condition": "shume-mire",
+    "city": "Vlorë",
+    "area": "Lungomare",
+    "minutesAgo": 6100,
+    "views": 240,
+    "sellerId": "klea-dervishi",
+    "inStock": true,
+    "rating": 4.6,
+    "ratingCount": 12,
+    "images": [
+      "/images/listings/canon-eos-250d.jpg"
+    ],
+    "description": "Kamerë DSLR e lehtë dhe e thjeshtë për fillestarë, 24 MP me video 4K. Ka rreth 6.000 shkrepje. Përfshihen çanta, karta 64GB dhe bateri rezervë.\n\nMund ta shihni në Vlorë (Lungomare). Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Canon"
+      },
+      {
+        "label": "Modeli",
+        "value": "EOS 250D"
+      },
+      {
+        "label": "Rezolucioni",
+        "value": "24 MP"
+      },
+      {
+        "label": "Objektivi",
+        "value": "18-55mm"
+      },
+      {
+        "label": "Shkrepje",
+        "value": "6.000"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "74",
+    "title": "GoPro HERO10 Black + aksesorë",
+    "price": 230,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Dronë & Kamera",
+    "brand": "GoPro",
+    "model": "HERO10 Black",
+    "condition": "si-i-ri",
+    "city": "Shkup",
+    "area": "Qendër",
+    "minutesAgo": 2600,
+    "views": 270,
+    "sellerId": "sport-zone-shkup",
+    "inStock": true,
+    "rating": 4.7,
+    "ratingCount": 15,
+    "images": [
+      "/images/listings/gopro-hero10.jpg"
+    ],
+    "description": "Kamerë aksioni e papërshkueshme nga uji deri në 10 m, video 5.3K dhe stabilizim HyperSmooth 4.0. Përfshihen tre bateri, mbajtëse për helmetë dhe shkop selfie.\n\nDërgesa brenda 24–48 orëve në të gjithë vendin; pagesa edhe me kartë në dorëzim.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "GoPro"
+      },
+      {
+        "label": "Modeli",
+        "value": "HERO10 Black"
+      },
+      {
+        "label": "Video",
+        "value": "5.3K 60fps"
+      },
+      {
+        "label": "Bateri",
+        "value": "3"
+      },
+      {
+        "label": "Rezistenca",
+        "value": "10 m nën ujë"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ]
+  },
+  {
+    "id": "75",
+    "title": "Sony Alpha a6400 + objektiv Sigma 16mm f/1.4",
+    "price": 650,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Dronë & Kamera",
+    "brand": "Sony",
+    "model": "Alpha a6400",
+    "condition": "shume-mire",
+    "city": "Gjakovë",
+    "area": "Çarshia e Madhe",
+    "minutesAgo": 8800,
+    "views": 200,
+    "sellerId": "besnik-hoti",
+    "inStock": true,
+    "rating": 4.8,
+    "ratingCount": 7,
+    "images": [
+      "/images/listings/sony-a6400.jpg"
+    ],
+    "description": "Kamerë mirrorless shumë e shpejtë në fokusim, perfekte për vlogging dhe fotografi portreti. Objektivi Sigma 16mm jep sfond të bukur të turbullt.\n\nTakim në Gjakovë ose dërgesë me postë me kosto të blerësit. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Sony"
+      },
+      {
+        "label": "Modeli",
+        "value": "Alpha a6400"
+      },
+      {
+        "label": "Rezolucioni",
+        "value": "24 MP"
+      },
+      {
+        "label": "Objektivi",
+        "value": "Sigma 16mm f/1.4"
+      },
+      {
+        "label": "Video",
+        "value": "4K"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "76",
+    "title": "DJI Mavic Air 2 Fly More Combo",
+    "price": 480,
+    "negotiable": true,
+    "category": "elektronike",
+    "subcategory": "Dronë & Kamera",
+    "brand": "DJI",
+    "model": "Mavic Air 2",
+    "condition": "shume-mire",
+    "city": "Prishtinë",
+    "area": "Dardania",
+    "minutesAgo": 10500,
+    "views": 310,
+    "sellerId": "dren-morina",
+    "inStock": true,
+    "rating": 4.5,
+    "ratingCount": 9,
+    "images": [
+      "/images/listings/dji-mavic-air-2.jpg"
+    ],
+    "description": "Dron me kamerë 48 MP dhe video 4K 60fps, fluturim deri në 34 minuta. Paketa Fly More përfshin tre bateri, stacion karikimi dhe çantë.\n\nMund ta shihni në Prishtinë (Dardania). Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "DJI"
+      },
+      {
+        "label": "Modeli",
+        "value": "Mavic Air 2"
+      },
+      {
+        "label": "Kamera",
+        "value": "48 MP"
+      },
+      {
+        "label": "Video",
+        "value": "4K 60fps"
+      },
+      {
+        "label": "Fluturimi",
+        "value": "34 min"
+      },
+      {
+        "label": "Bateri",
+        "value": "3"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "77",
+    "title": "Volkswagen Golf 7 1.6 TDI 2016, Highline",
+    "price": 10900,
+    "negotiable": true,
+    "category": "makina",
+    "subcategory": "Vetura",
+    "brand": "Volkswagen",
+    "model": "Golf 7",
+    "condition": "shume-mire",
+    "city": "Ferizaj",
+    "area": "Rruga e Prishtinës",
+    "minutesAgo": 1700,
+    "views": 1430,
+    "sellerId": "auto-dardania",
+    "inStock": true,
+    "rating": 4.5,
+    "ratingCount": 6,
+    "images": [
+      "/images/listings/vw-golf-7.jpg"
+    ],
+    "description": "Golf 7 me naftë, 1.6 TDI 110 kuaj, kambio manuale. Servisi i rregullt në Volkswagen, 168.000 km reale. Pa aksidente, me doganë të paguar dhe regjistrim deri në 2027.\n\nDërgesa brenda 24–48 orëve në të gjithë vendin; pagesa edhe me kartë në dorëzim.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Volkswagen"
+      },
+      {
+        "label": "Modeli",
+        "value": "Golf 7"
+      },
+      {
+        "label": "Viti",
+        "value": "2016"
+      },
+      {
+        "label": "Kilometrazha",
+        "value": "168.000 km"
+      },
+      {
+        "label": "Karburanti",
+        "value": "Naftë"
+      },
+      {
+        "label": "Kambio",
+        "value": "Manuale"
+      },
+      {
+        "label": "Fuqia",
+        "value": "110 kuaj"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "78",
+    "title": "Mercedes-Benz C 220 d 2015, Avantgarde, automatik",
+    "price": 16500,
+    "negotiable": true,
+    "category": "makina",
+    "subcategory": "Vetura",
+    "brand": "Mercedes-Benz",
+    "model": "C 220 d",
+    "condition": "shume-mire",
+    "city": "Ferizaj",
+    "area": "Rruga e Prishtinës",
+    "minutesAgo": 2300,
+    "views": 2100,
+    "sellerId": "auto-dardania",
+    "premium": true,
+    "inStock": true,
+    "rating": 4.7,
+    "ratingCount": 8,
+    "images": [
+      "/images/listings/mercedes-c220.jpg"
+    ],
+    "description": "Mercedes C-Class W205 me paketë Avantgarde, navigacion, kamerë mbrapa dhe sedilje me ngrohje. Kilometrazh 142.000 km, të gjitha servisimet janë në libër.\n\nPër më shumë informacion na shkruani në mesazh ose na telefononi gjatë orarit të punës.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Mercedes-Benz"
+      },
+      {
+        "label": "Modeli",
+        "value": "C 220 d"
+      },
+      {
+        "label": "Viti",
+        "value": "2015"
+      },
+      {
+        "label": "Kilometrazha",
+        "value": "142.000 km"
+      },
+      {
+        "label": "Karburanti",
+        "value": "Naftë"
+      },
+      {
+        "label": "Kambio",
+        "value": "Automatik"
+      },
+      {
+        "label": "Fuqia",
+        "value": "170 kuaj"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "79",
+    "title": "Audi A4 2.0 TDI 2017, S line",
+    "price": 17900,
+    "negotiable": true,
+    "category": "makina",
+    "subcategory": "Vetura",
+    "brand": "Audi",
+    "model": "A4 B9",
+    "condition": "shume-mire",
+    "city": "Gjakovë",
+    "area": "Çarshia e Madhe",
+    "minutesAgo": 5800,
+    "views": 1650,
+    "sellerId": "besnik-hoti",
+    "inStock": true,
+    "rating": 4.6,
+    "ratingCount": 5,
+    "images": [
+      "/images/listings/audi-a4.jpg"
+    ],
+    "description": "Audi A4 B9 me paketë S line, drita LED Matrix dhe Virtual Cockpit. Ka 128.000 km dhe gomat e dimrit përfshihen në çmim.\n\nMund ta shihni në Gjakovë (Çarshia e Madhe). Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Audi"
+      },
+      {
+        "label": "Modeli",
+        "value": "A4 B9"
+      },
+      {
+        "label": "Viti",
+        "value": "2017"
+      },
+      {
+        "label": "Kilometrazha",
+        "value": "128.000 km"
+      },
+      {
+        "label": "Karburanti",
+        "value": "Naftë"
+      },
+      {
+        "label": "Kambio",
+        "value": "Automatik"
+      },
+      {
+        "label": "Fuqia",
+        "value": "150 kuaj"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "80",
+    "title": "Toyota Yaris Hybrid 2019, konsum shumë i ulët",
+    "price": 12400,
+    "negotiable": true,
+    "category": "makina",
+    "subcategory": "Vetura",
+    "brand": "Toyota",
+    "model": "Yaris Hybrid",
+    "condition": "shume-mire",
+    "city": "Durrës",
+    "area": "Plazh",
+    "minutesAgo": 7900,
+    "views": 980,
+    "sellerId": "elira-hoxha",
+    "inStock": true,
+    "rating": 4.8,
+    "ratingCount": 4,
+    "images": [
+      "/images/listings/toyota-yaris-hybrid.jpg"
+    ],
+    "description": "Veturë e vogël hibride ideale për qytet, konsumi rreth 4 L/100 km. Kamerë mbrapa, Apple CarPlay dhe klimë automatike. Një pronar i vetëm.\n\nPër pyetje më shkruani në mesazh. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Toyota"
+      },
+      {
+        "label": "Modeli",
+        "value": "Yaris Hybrid"
+      },
+      {
+        "label": "Viti",
+        "value": "2019"
+      },
+      {
+        "label": "Kilometrazha",
+        "value": "76.000 km"
+      },
+      {
+        "label": "Karburanti",
+        "value": "Hibrid"
+      },
+      {
+        "label": "Kambio",
+        "value": "Automatik"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "81",
+    "title": "Opel Astra J 1.7 CDTI 2012",
+    "price": 5200,
+    "negotiable": true,
+    "category": "makina",
+    "subcategory": "Vetura",
+    "brand": "Opel",
+    "model": "Astra J",
+    "condition": "mire",
+    "city": "Fier",
+    "area": "Qendër",
+    "minutesAgo": 15000,
+    "views": 760,
+    "sellerId": "gent-marku",
+    "inStock": false,
+    "rating": 3.9,
+    "ratingCount": 3,
+    "images": [
+      "/images/listings/opel-astra-j.jpg",
+      "/images/listings/opel-astra-j-2.jpg"
+    ],
+    "description": "Veturë ekonomike dhe e besueshme; sapo i janë ndërruar vajrat, filtrat dhe frenat. Ka disa gërvishtje të vogla në parakolp.\n\nTakim në Fier ose dërgesë me postë me kosto të blerësit. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Opel"
+      },
+      {
+        "label": "Modeli",
+        "value": "Astra J"
+      },
+      {
+        "label": "Viti",
+        "value": "2012"
+      },
+      {
+        "label": "Kilometrazha",
+        "value": "231.000 km"
+      },
+      {
+        "label": "Karburanti",
+        "value": "Naftë"
+      },
+      {
+        "label": "Kambio",
+        "value": "Manuale"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Mirë"
+      }
+    ]
+  },
+  {
+    "id": "82",
+    "title": "Škoda Octavia 2.0 TDI 2018 Combi, DSG",
+    "price": 13500,
+    "negotiable": true,
+    "category": "makina",
+    "subcategory": "Vetura",
+    "brand": "Škoda",
+    "model": "Octavia III",
+    "condition": "shume-mire",
+    "city": "Ferizaj",
+    "area": "Rruga e Prishtinës",
+    "minutesAgo": 4100,
+    "views": 1120,
+    "sellerId": "auto-dardania",
+    "inStock": true,
+    "rating": 4.6,
+    "ratingCount": 7,
+    "images": [
+      "/images/listings/skoda-octavia.jpg"
+    ],
+    "description": "Octavia Combi me bagazh shumë të madh (610 L), ideale për familje. Kambio automatike DSG, sensorë parkimi para dhe mbrapa, 155.000 km.\n\nFaturë dhe garanci nga dyqani. Mund ta shihni produktin në dyqanin tonë në Ferizaj, Rruga e Prishtinës.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Škoda"
+      },
+      {
+        "label": "Modeli",
+        "value": "Octavia III"
+      },
+      {
+        "label": "Viti",
+        "value": "2018"
+      },
+      {
+        "label": "Kilometrazha",
+        "value": "155.000 km"
+      },
+      {
+        "label": "Karburanti",
+        "value": "Naftë"
+      },
+      {
+        "label": "Kambio",
+        "value": "Automatik DSG"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "83",
+    "title": "Renault Clio 1.5 dCi 2014, ekonomike",
+    "price": 5900,
+    "negotiable": true,
+    "category": "makina",
+    "subcategory": "Vetura",
+    "brand": "Renault",
+    "model": "Clio IV",
+    "condition": "mire",
+    "city": "Mitrovicë",
+    "area": "Qendër",
+    "minutesAgo": 12500,
+    "views": 690,
+    "sellerId": "fatlinda-rexhepi",
+    "inStock": true,
+    "rating": 4.2,
+    "ratingCount": 3,
+    "images": [
+      "/images/listings/renault-clio.jpg"
+    ],
+    "description": "Renault Clio me konsum 4.5 L/100 km, ideale për punë dhe për shoferë të rinj. Ka kondicioner, Bluetooth dhe dritare elektrike.\n\nPër pyetje më shkruani në mesazh. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Renault"
+      },
+      {
+        "label": "Modeli",
+        "value": "Clio IV"
+      },
+      {
+        "label": "Viti",
+        "value": "2014"
+      },
+      {
+        "label": "Kilometrazha",
+        "value": "189.000 km"
+      },
+      {
+        "label": "Karburanti",
+        "value": "Naftë"
+      },
+      {
+        "label": "Kambio",
+        "value": "Manuale"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Mirë"
+      }
+    ]
+  },
+  {
+    "id": "84",
+    "title": "Yamaha MT-07 2019, 689cc",
+    "price": 5800,
+    "negotiable": true,
+    "category": "makina",
+    "subcategory": "Motoçikleta",
+    "brand": "Yamaha",
+    "model": "MT-07",
+    "condition": "shume-mire",
+    "city": "Tetovë",
+    "area": "Qendër",
+    "minutesAgo": 6800,
+    "views": 640,
+    "sellerId": "drita-leka",
+    "inStock": true,
+    "rating": 4.7,
+    "ratingCount": 5,
+    "images": [
+      "/images/listings/yamaha-mt-07.jpg"
+    ],
+    "description": "Motoçikletë naked shumë e lehtë për t'u drejtuar, me 75 kuaj fuqi dhe ABS. Ka 18.000 km, goma të reja dhe servisin e kryer para sezonit.\n\nTakim në Tetovë ose dërgesë me postë me kosto të blerësit. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Yamaha"
+      },
+      {
+        "label": "Modeli",
+        "value": "MT-07"
+      },
+      {
+        "label": "Viti",
+        "value": "2019"
+      },
+      {
+        "label": "Kilometrazha",
+        "value": "18.000 km"
+      },
+      {
+        "label": "Motori",
+        "value": "689 cc"
+      },
+      {
+        "label": "Fuqia",
+        "value": "75 kuaj"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "85",
+    "title": "Vespa Primavera 125, skuter për qytet",
+    "price": 2900,
+    "negotiable": true,
+    "category": "makina",
+    "subcategory": "Motoçikleta",
+    "brand": "Vespa",
+    "model": "Primavera 125",
+    "condition": "si-i-ri",
+    "city": "Vlorë",
+    "area": "Lungomare",
+    "minutesAgo": 9500,
+    "views": 410,
+    "sellerId": "klea-dervishi",
+    "inStock": true,
+    "rating": 4.6,
+    "ratingCount": 4,
+    "images": [
+      "/images/listings/vespa-primavera.jpg"
+    ],
+    "description": "Skuter italian me stil klasik, vetëm 3.200 km. Konsum shumë i ulët dhe i lehtë për t'u parkuar në qendër të qytetit.\n\nMund ta shihni në Vlorë (Lungomare). Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Vespa"
+      },
+      {
+        "label": "Modeli",
+        "value": "Primavera 125"
+      },
+      {
+        "label": "Viti",
+        "value": "2021"
+      },
+      {
+        "label": "Kilometrazha",
+        "value": "3.200 km"
+      },
+      {
+        "label": "Motori",
+        "value": "125 cc"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ]
+  },
+  {
+    "id": "86",
+    "title": "Mercedes-Benz Sprinter 316 CDI 2014, furgon mallrash",
+    "price": 14000,
+    "negotiable": true,
+    "category": "makina",
+    "subcategory": "Kamionë & Furgona",
+    "brand": "Mercedes-Benz",
+    "model": "Sprinter 316",
+    "condition": "mire",
+    "city": "Ferizaj",
+    "area": "Rruga e Prishtinës",
+    "minutesAgo": 16000,
+    "views": 530,
+    "sellerId": "auto-dardania",
+    "inStock": true,
+    "rating": 4.3,
+    "ratingCount": 3,
+    "images": [
+      "/images/listings/mercedes-sprinter.jpg"
+    ],
+    "description": "Furgon me hapësirë të madhe ngarkese (L3H2) dhe 260.000 km; motori dhe kambio në gjendje shumë të mirë. I përshtatshëm për transport mallrash dhe mobiljesh.\n\nDërgesa brenda 24–48 orëve në të gjithë vendin; pagesa edhe me kartë në dorëzim.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Mercedes-Benz"
+      },
+      {
+        "label": "Modeli",
+        "value": "Sprinter 316"
+      },
+      {
+        "label": "Viti",
+        "value": "2014"
+      },
+      {
+        "label": "Kilometrazha",
+        "value": "260.000 km"
+      },
+      {
+        "label": "Karburanti",
+        "value": "Naftë"
+      },
+      {
+        "label": "Ngarkesa",
+        "value": "1.400 kg"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Mirë"
+      }
+    ]
+  },
+  {
+    "id": "87",
+    "title": "4 goma dimri Vredestein Wintrac Pro 205/55 R16",
+    "price": 220,
+    "negotiable": true,
+    "category": "makina",
+    "subcategory": "Pjesë këmbimi",
+    "brand": "Vredestein",
+    "model": "Wintrac Pro",
+    "condition": "shume-mire",
+    "city": "Pejë",
+    "area": "Qendër",
+    "minutesAgo": 13000,
+    "views": 210,
+    "sellerId": "valon-berisha",
+    "inStock": true,
+    "rating": 4.4,
+    "ratingCount": 6,
+    "images": [
+      "/images/listings/goma-dimri-vredestein.jpg"
+    ],
+    "description": "Set me katër goma dimri të përdorura vetëm një sezon, me thellësi profili 7 mm. Përshtaten për Golf, Octavia, Astra dhe vetura të ngjashme.\n\nTakim në Pejë ose dërgesë me postë me kosto të blerësit. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Vredestein"
+      },
+      {
+        "label": "Modeli",
+        "value": "Wintrac Pro"
+      },
+      {
+        "label": "Dimensioni",
+        "value": "205/55 R16"
+      },
+      {
+        "label": "Profili",
+        "value": "7 mm"
+      },
+      {
+        "label": "Sasia",
+        "value": "4 copë"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "88",
+    "title": "Bateri makine Bosch S4 74Ah, e re",
+    "price": 95,
+    "negotiable": false,
+    "category": "makina",
+    "subcategory": "Pjesë këmbimi",
+    "brand": "Bosch",
+    "model": "S4 74Ah",
+    "condition": "i-ri",
+    "city": "Ferizaj",
+    "area": "Rruga e Prishtinës",
+    "minutesAgo": 17500,
+    "views": 150,
+    "sellerId": "auto-dardania",
+    "inStock": true,
+    "rating": 4.7,
+    "ratingCount": 21,
+    "images": [
+      "/images/listings/bateri-bosch.jpg"
+    ],
+    "description": "Akumulator i ri me garanci dyvjeçare, i përshtatshëm për shumicën e veturave me naftë dhe benzinë. Montimi është falas në servisin tonë.\n\nFaturë dhe garanci nga dyqani. Mund ta shihni produktin në dyqanin tonë në Ferizaj, Rruga e Prishtinës.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Bosch"
+      },
+      {
+        "label": "Modeli",
+        "value": "S4 74Ah"
+      },
+      {
+        "label": "Kapaciteti",
+        "value": "74 Ah"
+      },
+      {
+        "label": "Rryma e ndezjes",
+        "value": "680 A"
+      },
+      {
+        "label": "Garancia",
+        "value": "2 vite"
+      },
+      {
+        "label": "Gjendja",
+        "value": "I Ri"
+      }
+    ]
+  },
+  {
+    "id": "89",
+    "title": "Apartament 2+1, 105 m², Tiranë, Komuna e Parisit",
+    "price": 135000,
+    "negotiable": true,
+    "category": "prona",
+    "subcategory": "Apartamente",
+    "brand": "",
+    "model": "Apartament 2+1",
+    "condition": "shume-mire",
+    "city": "Tiranë",
+    "area": "Komuna e Parisit",
+    "minutesAgo": 3400,
+    "views": 2240,
+    "sellerId": "prona-plus",
+    "inStock": true,
+    "rating": 4.6,
+    "ratingCount": 5,
+    "images": [
+      "/images/listings/apartament-tirane.jpg"
+    ],
+    "description": "Apartament i ndriçuar në katin e pestë me ashensor, dy dhoma gjumi, sallon me kuzhinë dhe dy banjo. Ballkon i madh me pamje nga parku. Hipotekë e rregullt.\n\nDërgesa brenda 24–48 orëve në të gjithë vendin; pagesa edhe me kartë në dorëzim.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Apartament 2+1"
+      },
+      {
+        "label": "Sipërfaqja",
+        "value": "105 m²"
+      },
+      {
+        "label": "Dhoma",
+        "value": "2+1"
+      },
+      {
+        "label": "Kati",
+        "value": "5/9"
+      },
+      {
+        "label": "Ashensor",
+        "value": "Po"
+      },
+      {
+        "label": "Viti i ndërtimit",
+        "value": "2018"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "90",
+    "title": "Apartament 1+1, 62 m², Prishtinë, Arbëria",
+    "price": 68000,
+    "negotiable": true,
+    "category": "prona",
+    "subcategory": "Apartamente",
+    "brand": "",
+    "model": "Apartament 1+1",
+    "condition": "si-i-ri",
+    "city": "Prishtinë",
+    "area": "Arbëria",
+    "minutesAgo": 5100,
+    "views": 1310,
+    "sellerId": "dren-morina",
+    "inStock": true,
+    "rating": 4.4,
+    "ratingCount": 3,
+    "images": [
+      "/images/listings/apartament-prishtine.jpg"
+    ],
+    "description": "Apartament i mobiluar plotësisht, afër shkollave dhe marketeve. Ka ngrohje qendrore, parking nëntokësor dhe hyrje me kod.\n\nTakim në Prishtinë ose dërgesë me postë me kosto të blerësit. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Apartament 1+1"
+      },
+      {
+        "label": "Sipërfaqja",
+        "value": "62 m²"
+      },
+      {
+        "label": "Dhoma",
+        "value": "1+1"
+      },
+      {
+        "label": "Kati",
+        "value": "3/7"
+      },
+      {
+        "label": "Ngrohja",
+        "value": "Qendrore"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ]
+  },
+  {
+    "id": "91",
+    "title": "Shtëpi 2 kate me oborr, 220 m², Prizren",
+    "price": 145000,
+    "negotiable": true,
+    "category": "prona",
+    "subcategory": "Shtëpi",
+    "brand": "",
+    "model": "Shtëpi",
+    "condition": "shume-mire",
+    "city": "Prizren",
+    "area": "Ortakoll",
+    "minutesAgo": 8100,
+    "views": 1700,
+    "sellerId": "prona-plus",
+    "inStock": true,
+    "rating": 4.5,
+    "ratingCount": 4,
+    "images": [
+      "/images/listings/shtepi-prizren.jpg"
+    ],
+    "description": "Shtëpi familjare në dy kate me oborr 4 ari, garazh dhe pemë frutore. Ndodhet në një lagje të qetë, pesë minuta nga qendra historike.\n\nFaturë dhe garanci nga dyqani. Mund ta shihni produktin në dyqanin tonë në Prizren, Ortakoll.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Shtëpi"
+      },
+      {
+        "label": "Sipërfaqja",
+        "value": "220 m²"
+      },
+      {
+        "label": "Oborri",
+        "value": "4 ari"
+      },
+      {
+        "label": "Katet",
+        "value": "2"
+      },
+      {
+        "label": "Dhoma",
+        "value": "5"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "92",
+    "title": "Tokë 10 ari, me dokumentacion, Fushë Kosovë",
+    "price": 45000,
+    "negotiable": true,
+    "category": "prona",
+    "subcategory": "Toka",
+    "brand": "",
+    "model": "Tokë",
+    "condition": "mire",
+    "city": "Prishtinë",
+    "area": "Fushë Kosovë",
+    "minutesAgo": 20000,
+    "views": 860,
+    "sellerId": "valon-berisha",
+    "inStock": true,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "/images/listings/toke-fushe-kosove.jpg"
+    ],
+    "description": "Parcelë e rrafshët me dokumentacion të rregullt, qasje në rrugë asfalti dhe rrjet elektrik afër. E përshtatshme për ndërtim shtëpie ose për bujqësi.\n\nPër pyetje më shkruani në mesazh. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Tokë"
+      },
+      {
+        "label": "Sipërfaqja",
+        "value": "10 ari"
+      },
+      {
+        "label": "Qasja",
+        "value": "Rrugë asfalti"
+      },
+      {
+        "label": "Dokumentacioni",
+        "value": "I rregullt"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Mirë"
+      }
+    ]
+  },
+  {
+    "id": "93",
+    "title": "Lokal afarist 80 m² në qendër të Gjakovës",
+    "price": 98000,
+    "negotiable": true,
+    "category": "prona",
+    "subcategory": "Lokale",
+    "brand": "",
+    "model": "Lokal afarist",
+    "condition": "mire",
+    "city": "Gjakovë",
+    "area": "Çarshia e Madhe",
+    "minutesAgo": 11200,
+    "views": 640,
+    "sellerId": "besnik-hoti",
+    "inStock": true,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "/images/listings/lokal-gjakove.jpg"
+    ],
+    "description": "Lokal në katin përdhes me vitrinë të madhe, në rrugë me shumë lëvizje këmbësorësh. I përshtatshëm për kafene, dyqan veshjesh ose zyrë.\n\nTakim në Gjakovë ose dërgesë me postë me kosto të blerësit. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Lokal afarist"
+      },
+      {
+        "label": "Sipërfaqja",
+        "value": "80 m²"
+      },
+      {
+        "label": "Kati",
+        "value": "Përdhes"
+      },
+      {
+        "label": "Vitrina",
+        "value": "Po"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Mirë"
+      }
+    ]
+  },
+  {
+    "id": "94",
+    "title": "Garsonierë me qira 38 m², Prishtinë Qendër (çmimi mujor)",
+    "price": 280,
+    "negotiable": true,
+    "category": "prona",
+    "subcategory": "Me qira",
+    "brand": "",
+    "model": "Garsonierë",
+    "condition": "si-i-ri",
+    "city": "Prishtinë",
+    "area": "Qendër",
+    "minutesAgo": 2600,
+    "views": 980,
+    "sellerId": "prona-plus",
+    "inStock": true,
+    "rating": 4.3,
+    "ratingCount": 6,
+    "images": [
+      "/images/listings/garsoniere-qira.jpg"
+    ],
+    "description": "Garsonierë e mobiluar për student ose çift, me internet dhe ngrohje të përfshira në çmim. Depozita është një muaj dhe kontrata minimale gjashtë muaj.\n\nFaturë dhe garanci nga dyqani. Mund ta shihni produktin në dyqanin tonë në Prishtinë, Qendër.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Garsonierë"
+      },
+      {
+        "label": "Sipërfaqja",
+        "value": "38 m²"
+      },
+      {
+        "label": "Pagesa",
+        "value": "Mujore"
+      },
+      {
+        "label": "E mobiluar",
+        "value": "Po"
+      },
+      {
+        "label": "Depozita",
+        "value": "1 muaj"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ]
+  },
+  {
+    "id": "95",
+    "title": "Kostum Hugo Boss, masa 50, blu e errët",
+    "price": 180,
+    "negotiable": true,
+    "category": "veshje",
+    "subcategory": "Veshje meshkuj",
+    "brand": "Hugo Boss",
+    "model": "Kostum slim fit",
+    "condition": "si-i-ri",
+    "city": "Fier",
+    "area": "Qendër",
+    "minutesAgo": 4400,
+    "views": 160,
+    "sellerId": "gent-marku",
+    "inStock": true,
+    "rating": 4.5,
+    "ratingCount": 3,
+    "images": [
+      "/images/listings/kostum-hugo-boss.jpg"
+    ],
+    "description": "Kostum elegant prej leshi 100%, i veshur vetëm në një dasmë. Përfshin xhaketën dhe pantallonat, masa 50 (M). I pastruar kimikisht.\n\nPër pyetje më shkruani në mesazh. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Hugo Boss"
+      },
+      {
+        "label": "Modeli",
+        "value": "Kostum slim fit"
+      },
+      {
+        "label": "Masa",
+        "value": "50 (M)"
+      },
+      {
+        "label": "Materiali",
+        "value": "Lesh 100%"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Blu e errët"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ]
+  },
+  {
+    "id": "96",
+    "title": "Xhinse Levi's 501 Original, W32 L32",
+    "price": 40,
+    "negotiable": false,
+    "category": "veshje",
+    "subcategory": "Veshje meshkuj",
+    "brand": "Levi's",
+    "model": "501 Original",
+    "condition": "shume-mire",
+    "city": "Gjakovë",
+    "area": "Çarshia e Madhe",
+    "minutesAgo": 9900,
+    "views": 120,
+    "sellerId": "besnik-hoti",
+    "inStock": true,
+    "rating": 4.6,
+    "ratingCount": 8,
+    "images": [
+      "/images/listings/levis-501.jpg"
+    ],
+    "description": "Xhinse klasike Levi's 501 me prerje të drejtë, ngjyrë blu e mesme. Materiali është i fortë dhe nuk ka asnjë dëmtim.\n\nTakim në Gjakovë ose dërgesë me postë me kosto të blerësit. Çmimi është fiks.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Levi's"
+      },
+      {
+        "label": "Modeli",
+        "value": "501 Original"
+      },
+      {
+        "label": "Masa",
+        "value": "W32 L32"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Blu e mesme"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "97",
+    "title": "Fustan mbrëmjeje i gjatë, i gjelbër, masa S",
+    "price": 70,
+    "negotiable": true,
+    "category": "veshje",
+    "subcategory": "Veshje femra",
+    "brand": "",
+    "model": "Fustan mbrëmjeje",
+    "condition": "si-i-ri",
+    "city": "Tetovë",
+    "area": "Qendër",
+    "minutesAgo": 3200,
+    "views": 140,
+    "sellerId": "drita-leka",
+    "inStock": true,
+    "rating": 4.4,
+    "ratingCount": 5,
+    "images": [
+      "/images/listings/fustan-mbremjeje.jpg"
+    ],
+    "description": "Fustan i gjatë mbrëmjeje prej mëndafshi jersey, me korse të rrudhosur dhe fund me pala. I veshur vetëm një herë. Shumë i bukur për dasma dhe ahengje familjare.\n\nMund ta shihni në Tetovë (Qendër). Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Fustan mbrëmjeje"
+      },
+      {
+        "label": "Masa",
+        "value": "S"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "E gjelbër"
+      },
+      {
+        "label": "Materiali",
+        "value": "Mëndafsh jersey"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ]
+  },
+  {
+    "id": "98",
+    "title": "Pallto leshi vintage, bezhë, me jakë gëzofi, masa M",
+    "price": 60,
+    "negotiable": true,
+    "category": "veshje",
+    "subcategory": "Veshje femra",
+    "brand": "",
+    "model": "Pallto vintage",
+    "condition": "mire",
+    "city": "Tiranë",
+    "area": "Astir",
+    "minutesAgo": 10300,
+    "views": 110,
+    "sellerId": "ana-lika",
+    "inStock": false,
+    "rating": 4.3,
+    "ratingCount": 4,
+    "images": [
+      "/images/listings/pallto-vintage.jpg"
+    ],
+    "description": "Pallto e gjatë vintage prej leshi, me jakë dhe mansheta gëzofi natyral dhe astar të plotë. Shumë e ngrohtë për dimër. Ka disa njolla të vogla në astar, që nuk duken nga jashtë.\n\nPër pyetje më shkruani në mesazh. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Pallto vintage"
+      },
+      {
+        "label": "Masa",
+        "value": "M"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Bezhë"
+      },
+      {
+        "label": "Materiali",
+        "value": "Lesh, jakë gëzofi"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Mirë"
+      }
+    ]
+  },
+  {
+    "id": "99",
+    "title": "Nike Air Max 90, të bardha, numri 43",
+    "price": 85,
+    "negotiable": true,
+    "category": "veshje",
+    "subcategory": "Këpucë",
+    "brand": "Nike",
+    "model": "Air Max 90",
+    "condition": "si-i-ri",
+    "city": "Shkup",
+    "area": "Qendër",
+    "minutesAgo": 2900,
+    "views": 250,
+    "sellerId": "sport-zone-shkup",
+    "inStock": true,
+    "rating": 4.7,
+    "ratingCount": 18,
+    "images": [
+      "/images/listings/nike-air-max-90.jpg"
+    ],
+    "description": "Atlete origjinale Nike Air Max 90, të veshura vetëm dy herë. Shumë komode për ecje të gjata. Vijnë me kutinë origjinale.\n\nPër më shumë informacion na shkruani në mesazh ose na telefononi gjatë orarit të punës.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Nike"
+      },
+      {
+        "label": "Modeli",
+        "value": "Air Max 90"
+      },
+      {
+        "label": "Numri",
+        "value": "43"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "E bardhë"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ]
+  },
+  {
+    "id": "100",
+    "title": "Atlete vrapimi Asics GEL, vjollcë, numri 39",
+    "price": 55,
+    "oldPrice": 90,
+    "negotiable": true,
+    "category": "veshje",
+    "subcategory": "Këpucë",
+    "brand": "Asics",
+    "model": "GEL",
+    "condition": "si-i-ri",
+    "city": "Shkup",
+    "area": "Qendër",
+    "minutesAgo": 3700,
+    "views": 230,
+    "sellerId": "sport-zone-shkup",
+    "inStock": true,
+    "rating": 4.8,
+    "ratingCount": 22,
+    "images": [
+      "/images/listings/asics-gel.jpg"
+    ],
+    "description": "Atlete të lehta vrapimi me shollë GEL që zbut goditjet. Ngjyrë vjollcë me detaje rozë dhe të verdha. Model i ekspozuar në dyqan, i provuar vetëm disa herë.\n\nFaturë dhe garanci nga dyqani. Mund ta shihni produktin në dyqanin tonë në Shkup, Qendër.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Asics"
+      },
+      {
+        "label": "Modeli",
+        "value": "GEL"
+      },
+      {
+        "label": "Numri",
+        "value": "39"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Vjollcë"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ]
+  },
+  {
+    "id": "101",
+    "title": "Çizme Timberland 6-Inch Premium, numri 41",
+    "price": 70,
+    "negotiable": true,
+    "category": "veshje",
+    "subcategory": "Këpucë",
+    "brand": "Timberland",
+    "model": "6-Inch Premium",
+    "condition": "shume-mire",
+    "city": "Pejë",
+    "area": "Qendër",
+    "minutesAgo": 13500,
+    "views": 130,
+    "sellerId": "valon-berisha",
+    "inStock": true,
+    "rating": 4.2,
+    "ratingCount": 6,
+    "images": [
+      "/images/listings/timberland-cizme.jpg"
+    ],
+    "description": "Çizme lëkure të papërshkueshme nga uji, shumë të qëndrueshme për dimër. Të pastruara dhe të lyera me krem mbrojtës.\n\nPër pyetje më shkruani në mesazh. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Timberland"
+      },
+      {
+        "label": "Modeli",
+        "value": "6-Inch Premium"
+      },
+      {
+        "label": "Numri",
+        "value": "41"
+      },
+      {
+        "label": "Materiali",
+        "value": "Lëkurë nubuk"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "102",
+    "title": "Syze dielli Ray-Ban Aviator, origjinale",
+    "price": 85,
+    "negotiable": true,
+    "category": "veshje",
+    "subcategory": "Çanta & Aksesore",
+    "brand": "Ray-Ban",
+    "model": "Aviator RB3025",
+    "condition": "si-i-ri",
+    "city": "Vlorë",
+    "area": "Lungomare",
+    "minutesAgo": 6200,
+    "views": 175,
+    "sellerId": "klea-dervishi",
+    "inStock": true,
+    "rating": 4.5,
+    "ratingCount": 9,
+    "images": [
+      "/images/listings/rayban-aviator.jpg"
+    ],
+    "description": "Syze klasike Aviator me xhama polarizues të gjelbër dhe kornizë metalike ngjyrë hiri. Vijnë me këllëfin dhe pastruesen origjinale.\n\nTakim në Vlorë ose dërgesë me postë me kosto të blerësit. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Ray-Ban"
+      },
+      {
+        "label": "Modeli",
+        "value": "Aviator RB3025"
+      },
+      {
+        "label": "Xhamat",
+        "value": "Polarizues, të gjelbër"
+      },
+      {
+        "label": "Korniza",
+        "value": "Metal, ngjyrë hiri"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ]
+  },
+  {
+    "id": "103",
+    "title": "Çantë e thurur me dorë, stil boho, me rripa lëkure",
+    "price": 35,
+    "negotiable": true,
+    "category": "veshje",
+    "subcategory": "Çanta & Aksesore",
+    "brand": "",
+    "model": "Çantë e thurur",
+    "condition": "shume-mire",
+    "city": "Tiranë",
+    "area": "Astir",
+    "minutesAgo": 7400,
+    "views": 190,
+    "sellerId": "ana-lika",
+    "inStock": true,
+    "rating": 4.4,
+    "ratingCount": 7,
+    "images": [
+      "/images/listings/cante-e-thurur.jpg"
+    ],
+    "description": "Çantë e thurur me dorë nga fije bari natyral, me ngjyra blu, jeshile dhe bezhë dhe rripa lëkure. E lehtë dhe e fortë, e përshtatshme për plazh ose pazar.\n\nMund ta shihni në Tiranë (Astir). Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Çantë e thurur"
+      },
+      {
+        "label": "Materiali",
+        "value": "Bar i thurur, lëkurë"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Shumëngjyrëshe"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "104",
+    "title": "Orë Casio G-Shock GA-2100, e zezë",
+    "price": 75,
+    "negotiable": false,
+    "category": "veshje",
+    "subcategory": "Çanta & Aksesore",
+    "brand": "Casio",
+    "model": "G-Shock GA-2100",
+    "condition": "i-ri",
+    "city": "Shkup",
+    "area": "Qendër",
+    "minutesAgo": 5000,
+    "views": 160,
+    "sellerId": "sport-zone-shkup",
+    "inStock": true,
+    "rating": 4.7,
+    "ratingCount": 26,
+    "images": [
+      "/images/listings/casio-g-shock.jpg"
+    ],
+    "description": "Orë shumë rezistente ndaj goditjeve dhe ujit deri në 200 m. Dizajn i hollë tetëkëndësh, ideale për sport dhe përdorim të përditshëm.\n\nDërgesa brenda 24–48 orëve në të gjithë vendin; pagesa edhe me kartë në dorëzim.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Casio"
+      },
+      {
+        "label": "Modeli",
+        "value": "G-Shock GA-2100"
+      },
+      {
+        "label": "Rezistenca",
+        "value": "200 m"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "E zezë"
+      },
+      {
+        "label": "Garancia",
+        "value": "2 vite"
+      },
+      {
+        "label": "Gjendja",
+        "value": "I Ri"
+      }
+    ]
+  },
+  {
+    "id": "105",
+    "title": "Kolltuk IKEA Poäng me jastëk bezhë",
+    "price": 60,
+    "negotiable": true,
+    "category": "mobilje",
+    "subcategory": "Divane & Kolltukë",
+    "brand": "IKEA",
+    "model": "Poäng",
+    "condition": "shume-mire",
+    "city": "Durrës",
+    "area": "Plazh",
+    "minutesAgo": 8300,
+    "views": 140,
+    "sellerId": "elira-hoxha",
+    "inStock": true,
+    "rating": 4.5,
+    "ratingCount": 10,
+    "images": [
+      "/images/listings/kolltuk-ikea-poang.jpg"
+    ],
+    "description": "Kolltuk relaksi me kornizë druri thupre dhe jastëk bezhë që hiqet dhe lahet. Shumë komod për lexim.\n\nTakim në Durrës ose dërgesë me postë me kosto të blerësit. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "IKEA"
+      },
+      {
+        "label": "Modeli",
+        "value": "Poäng"
+      },
+      {
+        "label": "Materiali",
+        "value": "Dru thupre"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Bezhë"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "106",
+    "title": "Karrige zyre ergonomike me mbështetëse koke",
+    "price": 120,
+    "negotiable": true,
+    "category": "mobilje",
+    "subcategory": "Tavolina & Karrige",
+    "brand": "",
+    "model": "Karrige zyre",
+    "condition": "i-ri",
+    "city": "Prizren",
+    "area": "Qendër",
+    "minutesAgo": 1500,
+    "views": 260,
+    "sellerId": "mobileria-prizren",
+    "inStock": true,
+    "rating": 4.6,
+    "ratingCount": 14,
+    "images": [
+      "/images/listings/karrige-zyre.jpg"
+    ],
+    "description": "Karrige me rrjetë që lejon ajrosje, mbështetëse për mesin dhe krahë të rregullueshëm. E përshtatshme për punë nga shtëpia tetë orë në ditë.\n\nFaturë dhe garanci nga dyqani. Mund ta shihni produktin në dyqanin tonë në Prizren, Qendër.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Karrige zyre"
+      },
+      {
+        "label": "Materiali",
+        "value": "Rrjetë dhe alumin"
+      },
+      {
+        "label": "Pesha maksimale",
+        "value": "130 kg"
+      },
+      {
+        "label": "Garancia",
+        "value": "1 vit"
+      },
+      {
+        "label": "Gjendja",
+        "value": "I Ri"
+      }
+    ]
+  },
+  {
+    "id": "107",
+    "title": "Tavolinë kompjuteri me rafte, kafe-bezhë",
+    "price": 70,
+    "negotiable": true,
+    "category": "mobilje",
+    "subcategory": "Tavolina & Karrige",
+    "brand": "",
+    "model": "Tavolinë kompjuteri",
+    "condition": "mire",
+    "city": "Gjilan",
+    "area": "Qendër",
+    "minutesAgo": 11800,
+    "views": 95,
+    "sellerId": "arta-berisha",
+    "inStock": true,
+    "rating": 4.0,
+    "ratingCount": 5,
+    "images": [
+      "/images/listings/tavoline-kompjuteri.jpg"
+    ],
+    "description": "Tavolinë pune 120x60 cm me raft për printerin dhe sirtar për tastierën. E përshtatshme për dhomë studenti ose zyrë shtëpie.\n\nPër pyetje më shkruani në mesazh. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Tavolinë kompjuteri"
+      },
+      {
+        "label": "Dimensionet",
+        "value": "120 x 60 cm"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Kafe-bezhë"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Mirë"
+      }
+    ]
+  },
+  {
+    "id": "108",
+    "title": "Krevat dopio 160x200 me dyshek ortopedik",
+    "price": 350,
+    "negotiable": true,
+    "category": "mobilje",
+    "subcategory": "Dhoma gjumi",
+    "brand": "",
+    "model": "Krevat dopio",
+    "condition": "i-ri",
+    "city": "Prizren",
+    "area": "Qendër",
+    "minutesAgo": 2200,
+    "views": 330,
+    "sellerId": "mobileria-prizren",
+    "inStock": true,
+    "rating": 4.7,
+    "ratingCount": 12,
+    "images": [
+      "/images/listings/krevat-dopio.jpg"
+    ],
+    "description": "Krevat prej druri me kokë të veshur me pëlhurë gri dhe dyshek ortopedik 25 cm. Prodhim vendor, dërgesa dhe montimi falas në Prizren.\n\nPër më shumë informacion na shkruani në mesazh ose na telefononi gjatë orarit të punës.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Krevat dopio"
+      },
+      {
+        "label": "Dimensionet",
+        "value": "160 x 200 cm"
+      },
+      {
+        "label": "Dysheku",
+        "value": "Ortopedik 25 cm"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Gri"
+      },
+      {
+        "label": "Gjendja",
+        "value": "I Ri"
+      }
+    ]
+  },
+  {
+    "id": "109",
+    "title": "Dollap rrobash me 3 dyer dhe pasqyrë",
+    "price": 200,
+    "negotiable": true,
+    "category": "mobilje",
+    "subcategory": "Dhoma gjumi",
+    "brand": "",
+    "model": "Dollap rrobash",
+    "condition": "i-ri",
+    "city": "Prizren",
+    "area": "Qendër",
+    "minutesAgo": 4600,
+    "views": 210,
+    "sellerId": "mobileria-prizren",
+    "inStock": false,
+    "rating": 4.4,
+    "ratingCount": 8,
+    "images": [
+      "/images/listings/dollap-rrobash.jpg"
+    ],
+    "description": "Dollap i bardhë 150 cm i gjerë me raft, varëse dhe dy sirtarë. Dera e mesme ka pasqyrë në gjatësi të plotë.\n\nFaturë dhe garanci nga dyqani. Mund ta shihni produktin në dyqanin tonë në Prizren, Qendër.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Dollap rrobash"
+      },
+      {
+        "label": "Dimensionet",
+        "value": "150 x 60 x 210 cm"
+      },
+      {
+        "label": "Dyer",
+        "value": "3"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "E bardhë"
+      },
+      {
+        "label": "Gjendja",
+        "value": "I Ri"
+      }
+    ]
+  },
+  {
+    "id": "110",
+    "title": "Lavastovilje Bosch Serie 4, 60 cm",
+    "price": 250,
+    "negotiable": true,
+    "category": "mobilje",
+    "subcategory": "Kuzhina",
+    "brand": "Bosch",
+    "model": "Serie 4",
+    "condition": "shume-mire",
+    "city": "Tetovë",
+    "area": "Qendër",
+    "minutesAgo": 7000,
+    "views": 175,
+    "sellerId": "drita-leka",
+    "inStock": true,
+    "rating": 4.5,
+    "ratingCount": 6,
+    "images": [
+      "/images/listings/lavastovilje-bosch.jpg"
+    ],
+    "description": "Lavastovilje për 13 komplete enësh, shumë e qetë (44 dB). Shitet sepse ndryshuam kuzhinën.\n\nPër pyetje më shkruani në mesazh. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Bosch"
+      },
+      {
+        "label": "Modeli",
+        "value": "Serie 4"
+      },
+      {
+        "label": "Kapaciteti",
+        "value": "13 komplete"
+      },
+      {
+        "label": "Zhurma",
+        "value": "44 dB"
+      },
+      {
+        "label": "Gjerësia",
+        "value": "60 cm"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "111",
+    "title": "Frigorifer Samsung me ngrirës poshtë, No Frost",
+    "price": 380,
+    "negotiable": true,
+    "category": "mobilje",
+    "subcategory": "Kuzhina",
+    "brand": "Samsung",
+    "model": "RB34T",
+    "condition": "si-i-ri",
+    "city": "Prishtinë",
+    "area": "Rruga B",
+    "minutesAgo": 3500,
+    "views": 290,
+    "sellerId": "teknomarket-prishtina",
+    "inStock": true,
+    "rating": 4.6,
+    "ratingCount": 15,
+    "images": [
+      "/images/listings/frigorifer-samsung.jpg"
+    ],
+    "description": "Frigorifer kombinat 344 L me teknologjinë No Frost, nuk krijon akull. Klasë energjie A++, ngjyrë inoks.\n\nPër më shumë informacion na shkruani në mesazh ose na telefononi gjatë orarit të punës.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Samsung"
+      },
+      {
+        "label": "Modeli",
+        "value": "RB34T"
+      },
+      {
+        "label": "Kapaciteti",
+        "value": "344 L"
+      },
+      {
+        "label": "Klasa e energjisë",
+        "value": "A++"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Inoks"
+      },
+      {
+        "label": "Garancia",
+        "value": "2 vite"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ]
+  },
+  {
+    "id": "112",
+    "title": "Llambë dyshemeje me dritë të ngrohtë, stil skandinav",
+    "price": 35,
+    "negotiable": false,
+    "category": "mobilje",
+    "subcategory": "Dekor",
+    "brand": "",
+    "model": "Llambë dyshemeje",
+    "condition": "i-ri",
+    "city": "Prizren",
+    "area": "Qendër",
+    "minutesAgo": 9200,
+    "views": 90,
+    "sellerId": "mobileria-prizren",
+    "inStock": true,
+    "rating": 4.3,
+    "ratingCount": 7,
+    "images": [
+      "/images/listings/llambe-dyshemeje.jpg"
+    ],
+    "description": "Llambë me këmbë druri dhe abazhur pëlhure, lartësia 150 cm. Krijon atmosferë të ngrohtë në sallon apo dhomë gjumi.\n\nFaturë dhe garanci nga dyqani. Mund ta shihni produktin në dyqanin tonë në Prizren, Qendër.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Llambë dyshemeje"
+      },
+      {
+        "label": "Lartësia",
+        "value": "150 cm"
+      },
+      {
+        "label": "Materiali",
+        "value": "Dru dhe pëlhurë"
+      },
+      {
+        "label": "Gjendja",
+        "value": "I Ri"
+      }
+    ]
+  },
+  {
+    "id": "113",
+    "title": "Pasqyrë muri e rrumbullakët me kornizë ari, 80 cm",
+    "price": 45,
+    "negotiable": true,
+    "category": "mobilje",
+    "subcategory": "Dekor",
+    "brand": "",
+    "model": "Pasqyrë muri",
+    "condition": "si-i-ri",
+    "city": "Vlorë",
+    "area": "Lungomare",
+    "minutesAgo": 14500,
+    "views": 70,
+    "sellerId": "klea-dervishi",
+    "inStock": true,
+    "rating": 4.1,
+    "ratingCount": 3,
+    "images": [
+      "/images/listings/pasqyre-muri.jpg"
+    ],
+    "description": "Pasqyrë dekorative me kornizë metalike ngjyrë ari, ideale për korridor ose banjo. Vjen me varëse për montim.\n\nPër pyetje më shkruani në mesazh. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Pasqyrë muri"
+      },
+      {
+        "label": "Diametri",
+        "value": "80 cm"
+      },
+      {
+        "label": "Korniza",
+        "value": "Metal"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ]
+  },
+  {
+    "id": "114",
+    "title": "Biçikletë mali Giant Talon 3, rrota 29\"",
+    "price": 450,
+    "negotiable": true,
+    "category": "sport",
+    "subcategory": "Biçikleta",
+    "brand": "Giant",
+    "model": "Talon 3",
+    "condition": "shume-mire",
+    "city": "Shkup",
+    "area": "Qendër",
+    "minutesAgo": 3000,
+    "views": 290,
+    "sellerId": "sport-zone-shkup",
+    "inStock": true,
+    "rating": 4.6,
+    "ratingCount": 9,
+    "images": [
+      "/images/listings/giant-talon.jpg"
+    ],
+    "description": "Biçikletë mali me kornizë alumini (masa M), frena hidraulike me disk dhe amortizator përpara. E servisuar para dy javësh.\n\nPër më shumë informacion na shkruani në mesazh ose na telefononi gjatë orarit të punës.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Giant"
+      },
+      {
+        "label": "Modeli",
+        "value": "Talon 3"
+      },
+      {
+        "label": "Masa e kornizës",
+        "value": "M"
+      },
+      {
+        "label": "Rrotat",
+        "value": "29\""
+      },
+      {
+        "label": "Frenat",
+        "value": "Disk hidraulik"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "115",
+    "title": "Trotinet elektrik Xiaomi Mi Pro 2, 45 km autonomi",
+    "price": 260,
+    "negotiable": true,
+    "category": "sport",
+    "subcategory": "Biçikleta",
+    "brand": "Xiaomi",
+    "model": "Mi Electric Scooter Pro 2",
+    "condition": "mire",
+    "city": "Fier",
+    "area": "Qendër",
+    "minutesAgo": 7700,
+    "views": 310,
+    "sellerId": "gent-marku",
+    "inStock": true,
+    "rating": 4.2,
+    "ratingCount": 11,
+    "images": [
+      "/images/listings/trotinet-xiaomi.jpg"
+    ],
+    "description": "Trotinet elektrik me shpejtësi maksimale 25 km/h dhe autonomi deri në 45 km. Paloset lehtë për ta futur në bagazh ose në zyrë.\n\nMund ta shihni në Fier (Qendër). Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Xiaomi"
+      },
+      {
+        "label": "Modeli",
+        "value": "Mi Electric Scooter Pro 2"
+      },
+      {
+        "label": "Shpejtësia",
+        "value": "25 km/h"
+      },
+      {
+        "label": "Autonomia",
+        "value": "45 km"
+      },
+      {
+        "label": "Pesha",
+        "value": "14 kg"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Mirë"
+      }
+    ]
+  },
+  {
+    "id": "116",
+    "title": "Shirit vrapimi profesional për palestër, i përdorur",
+    "price": 650,
+    "negotiable": true,
+    "category": "sport",
+    "subcategory": "Fitness",
+    "brand": "",
+    "model": "Shirit vrapimi profesional",
+    "condition": "shume-mire",
+    "city": "Mitrovicë",
+    "area": "Qendër",
+    "minutesAgo": 10700,
+    "views": 200,
+    "sellerId": "fatlinda-rexhepi",
+    "inStock": true,
+    "rating": 4.1,
+    "ratingCount": 4,
+    "images": [
+      "/images/listings/shirit-vrapimi.jpg"
+    ],
+    "description": "Palestra ku punoj po rinovon pajisjet dhe shet shiritat e vrapimit që shihni në foto; çmimi është për një copë. Kanë ekran me programe stërvitjeje, matës pulsi dhe pjerrësi automatike. Mbajnë deri në 150 kg.\n\nPër pyetje më shkruani në mesazh. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Shirit vrapimi profesional"
+      },
+      {
+        "label": "Shpejtësia",
+        "value": "1-20 km/h"
+      },
+      {
+        "label": "Pesha maksimale",
+        "value": "150 kg"
+      },
+      {
+        "label": "Programe",
+        "value": "12"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "117",
+    "title": "Set peshash me disqe 20 kg + dy shufra",
+    "price": 60,
+    "negotiable": false,
+    "category": "sport",
+    "subcategory": "Fitness",
+    "brand": "",
+    "model": "Set peshash",
+    "condition": "mire",
+    "city": "Elbasan",
+    "area": "Qendër",
+    "minutesAgo": 16500,
+    "views": 115,
+    "sellerId": "blerim-krasniqi",
+    "inStock": true,
+    "rating": 4.0,
+    "ratingCount": 3,
+    "images": [
+      "/images/listings/set-peshash.jpg"
+    ],
+    "description": "Dy shufra të shkurtra dhe disqe gize nga 1.25 kg deri në 5 kg, gjithsej 20 kg. Perfekt për stërvitje në shtëpi.\n\nTakim në Elbasan ose dërgesë me postë me kosto të blerësit. Çmimi është fiks.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Set peshash"
+      },
+      {
+        "label": "Pesha gjithsej",
+        "value": "20 kg"
+      },
+      {
+        "label": "Materiali",
+        "value": "Gize"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Mirë"
+      }
+    ]
+  },
+  {
+    "id": "118",
+    "title": "Çadër kampingu Coleman për 4 persona",
+    "price": 90,
+    "negotiable": true,
+    "category": "sport",
+    "subcategory": "Kamping",
+    "brand": "Coleman",
+    "model": "Darwin 4",
+    "condition": "shume-mire",
+    "city": "Shkup",
+    "area": "Qendër",
+    "minutesAgo": 6600,
+    "views": 145,
+    "sellerId": "sport-zone-shkup",
+    "inStock": true,
+    "rating": 4.5,
+    "ratingCount": 6,
+    "images": [
+      "/images/listings/cader-coleman.jpg"
+    ],
+    "description": "Çadër e papërshkueshme nga uji me dy dhoma dhe paradhomë. Ngrihet për 15 minuta. E kemi përdorur në tri pushime në Theth dhe Valbonë.\n\nFaturë dhe garanci nga dyqani. Mund ta shihni produktin në dyqanin tonë në Shkup, Qendër.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Coleman"
+      },
+      {
+        "label": "Modeli",
+        "value": "Darwin 4"
+      },
+      {
+        "label": "Kapaciteti",
+        "value": "4 persona"
+      },
+      {
+        "label": "Pesha",
+        "value": "6.5 kg"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "119",
+    "title": "Çantë shpine Deuter Aircontact 50+10 L",
+    "price": 75,
+    "negotiable": true,
+    "category": "sport",
+    "subcategory": "Kamping",
+    "brand": "Deuter",
+    "model": "Aircontact 50+10",
+    "condition": "shume-mire",
+    "city": "Tetovë",
+    "area": "Qendër",
+    "minutesAgo": 12800,
+    "views": 100,
+    "sellerId": "drita-leka",
+    "inStock": true,
+    "rating": 4.6,
+    "ratingCount": 5,
+    "images": [
+      "/images/listings/cante-shpine-deuter.jpg"
+    ],
+    "description": "Çantë malore për ekskursione disaditore, me sistem ajrimi në shpinë dhe mbulesë shiu. Shumë e rehatshme edhe me ngarkesë të rëndë.\n\nPër pyetje më shkruani në mesazh. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Deuter"
+      },
+      {
+        "label": "Modeli",
+        "value": "Aircontact 50+10"
+      },
+      {
+        "label": "Vëllimi",
+        "value": "50+10 L"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Blu"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "120",
+    "title": "Kitarë akustike Yamaha F310 + çantë",
+    "price": 110,
+    "negotiable": true,
+    "category": "sport",
+    "subcategory": "Instrumente muzikore",
+    "brand": "Yamaha",
+    "model": "F310",
+    "condition": "shume-mire",
+    "city": "Gjakovë",
+    "area": "Çarshia e Madhe",
+    "minutesAgo": 5600,
+    "views": 180,
+    "sellerId": "besnik-hoti",
+    "inStock": true,
+    "rating": 4.7,
+    "ratingCount": 13,
+    "images": [
+      "/images/listings/kitare-yamaha-f310.jpg"
+    ],
+    "description": "Kitarë ideale për fillestarë, me zë të pastër dhe tela të ndërruara së fundmi. Përfshihen çanta, kapoja dhe akorduesi.\n\nTakim në Gjakovë ose dërgesë me postë me kosto të blerësit. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Yamaha"
+      },
+      {
+        "label": "Modeli",
+        "value": "F310"
+      },
+      {
+        "label": "Lloji",
+        "value": "Akustike"
+      },
+      {
+        "label": "Telat",
+        "value": "Metalike, të reja"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "121",
+    "title": "Piano digjitale Yamaha P-45, 88 taste",
+    "price": 330,
+    "negotiable": true,
+    "category": "sport",
+    "subcategory": "Instrumente muzikore",
+    "brand": "Yamaha",
+    "model": "P-45",
+    "condition": "si-i-ri",
+    "city": "Tiranë",
+    "area": "Astir",
+    "minutesAgo": 8900,
+    "views": 220,
+    "sellerId": "ana-lika",
+    "inStock": true,
+    "rating": 4.8,
+    "ratingCount": 10,
+    "images": [
+      "/images/listings/piano-yamaha-p45.jpg"
+    ],
+    "description": "Piano me 88 taste të peshuara që imitojnë pianon klasike. Përfshihen pedali dhe mbajtësja e notave. Shumë e mirë për mësime muzike.\n\nMund ta shihni në Tiranë (Astir). Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Yamaha"
+      },
+      {
+        "label": "Modeli",
+        "value": "P-45"
+      },
+      {
+        "label": "Taste",
+        "value": "88 të peshuara"
+      },
+      {
+        "label": "Pedali",
+        "value": "Po"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Si i Ri"
+      }
+    ]
+  },
+  {
+    "id": "122",
+    "title": "Ismail Kadare – Kronikë në gur, botim i ri",
+    "price": 9,
+    "negotiable": false,
+    "category": "libra",
+    "subcategory": "Letërsi",
+    "brand": "",
+    "model": "Kronikë në gur",
+    "condition": "i-ri",
+    "city": "Tiranë",
+    "area": "Rruga e Kavajës",
+    "minutesAgo": 1100,
+    "views": 150,
+    "sellerId": "libraria-shkronja",
+    "inStock": true,
+    "rating": 4.9,
+    "ratingCount": 34,
+    "images": [
+      "/images/listings/kadare-kronike-ne-gur.jpg"
+    ],
+    "description": "Romani i njohur i Ismail Kadaresë për fëmijërinë në Gjirokastër gjatë Luftës së Dytë Botërore. Botim me kapak të fortë, 260 faqe.\n\nDërgesa brenda 24–48 orëve në të gjithë vendin; pagesa edhe me kartë në dorëzim.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Kronikë në gur"
+      },
+      {
+        "label": "Autori",
+        "value": "Ismail Kadare"
+      },
+      {
+        "label": "Faqe",
+        "value": "260"
+      },
+      {
+        "label": "Gjuha",
+        "value": "Shqip"
+      },
+      {
+        "label": "Gjendja",
+        "value": "I Ri"
+      }
+    ]
+  },
+  {
+    "id": "123",
+    "title": "Harry Potter – seti i plotë 7 libra në shqip",
+    "price": 60,
+    "negotiable": true,
+    "category": "libra",
+    "subcategory": "Letërsi",
+    "brand": "",
+    "model": "Harry Potter",
+    "condition": "shume-mire",
+    "city": "Tiranë",
+    "area": "Rruga e Kavajës",
+    "minutesAgo": 4900,
+    "views": 230,
+    "sellerId": "libraria-shkronja",
+    "inStock": true,
+    "rating": 4.8,
+    "ratingCount": 17,
+    "images": [
+      "/images/listings/harry-potter-set.jpg"
+    ],
+    "description": "Të shtatë librat e serisë Harry Potter në shqip, në gjendje shumë të mirë. Ideal si dhuratë për lexuesit e rinj.\n\nPër më shumë informacion na shkruani në mesazh ose na telefononi gjatë orarit të punës.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Harry Potter"
+      },
+      {
+        "label": "Autori",
+        "value": "J. K. Rowling"
+      },
+      {
+        "label": "Vëllime",
+        "value": "7"
+      },
+      {
+        "label": "Gjuha",
+        "value": "Shqip"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "124",
+    "title": "Libra shkollorë për klasën e 10-të, set i plotë",
+    "price": 25,
+    "negotiable": true,
+    "category": "libra",
+    "subcategory": "Libra shkollorë",
+    "brand": "",
+    "model": "Klasa 10",
+    "condition": "mire",
+    "city": "Gjilan",
+    "area": "Qendër",
+    "minutesAgo": 6300,
+    "views": 120,
+    "sellerId": "arta-berisha",
+    "inStock": true,
+    "rating": 4.2,
+    "ratingCount": 4,
+    "images": [
+      "/images/listings/libra-klasa-10.jpg"
+    ],
+    "description": "Set me libra për gjimnaz, klasa e 10-të: matematikë, fizikë, kimi, biologji, gjuhë shqipe dhe anglisht. Pa shënime me stilolaps.\n\nMund ta shihni në Gjilan (Qendër). Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Klasa 10"
+      },
+      {
+        "label": "Klasa",
+        "value": "10"
+      },
+      {
+        "label": "Libra",
+        "value": "6"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Mirë"
+      }
+    ]
+  },
+  {
+    "id": "125",
+    "title": "Libra për mësimin e frëngjishtes, 15 copë (metoda dhe gramatika)",
+    "price": 60,
+    "negotiable": true,
+    "category": "libra",
+    "subcategory": "Kurse & Mësime",
+    "brand": "",
+    "model": "Libra frëngjisht",
+    "condition": "shume-mire",
+    "city": "Tiranë",
+    "area": "Rruga e Kavajës",
+    "minutesAgo": 8000,
+    "views": 105,
+    "sellerId": "libraria-shkronja",
+    "inStock": true,
+    "rating": 4.6,
+    "ratingCount": 8,
+    "images": [
+      "/images/listings/libra-frengjisht.jpg"
+    ],
+    "description": "Koleksion me 15 libra për mësimin e frëngjishtes nga niveli A1 deri në B2: metoda mësimi, gramatika, libra konjugimi dhe ushtrime. Shumë të dobishëm për kurse ose për mësim individual.\n\nDërgesa brenda 24–48 orëve në të gjithë vendin; pagesa edhe me kartë në dorëzim.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Libra frëngjisht"
+      },
+      {
+        "label": "Libra",
+        "value": "15"
+      },
+      {
+        "label": "Gjuha",
+        "value": "Frëngjisht"
+      },
+      {
+        "label": "Nivelet",
+        "value": "A1–B2"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "126",
+    "title": "Fjalor Anglisht–Shqip, 40.000 fjalë",
+    "price": 15,
+    "negotiable": false,
+    "category": "libra",
+    "subcategory": "Kurse & Mësime",
+    "brand": "",
+    "model": "Fjalor",
+    "condition": "i-ri",
+    "city": "Tiranë",
+    "area": "Rruga e Kavajës",
+    "minutesAgo": 15500,
+    "views": 60,
+    "sellerId": "libraria-shkronja",
+    "inStock": true,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "/images/listings/fjalor-anglisht.jpg"
+    ],
+    "description": "Fjalor xhepi me shqiptimin e fjalëve dhe shembuj përdorimi. I përshtatshëm për nxënës dhe studentë.\n\nPër më shumë informacion na shkruani në mesazh ose na telefononi gjatë orarit të punës.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Fjalor"
+      },
+      {
+        "label": "Fjalë",
+        "value": "40.000"
+      },
+      {
+        "label": "Faqe",
+        "value": "820"
+      },
+      {
+        "label": "Gjendja",
+        "value": "I Ri"
+      }
+    ]
+  },
+  {
+    "id": "127",
+    "title": "Këlysh Labrador Retriever, 3 muajsh, me pasaportë",
+    "price": 350,
+    "negotiable": true,
+    "category": "kafshe",
+    "subcategory": "Qen",
+    "brand": "",
+    "model": "Labrador Retriever",
+    "condition": "",
+    "city": "Pejë",
+    "area": "Qendër",
+    "minutesAgo": 2700,
+    "views": 510,
+    "sellerId": "valon-berisha",
+    "inStock": true,
+    "rating": 4.8,
+    "ratingCount": 6,
+    "images": [
+      "/images/listings/kelysh-labrador.jpg"
+    ],
+    "description": "Këlysh i gëzuar dhe shumë i shoqërueshëm, i vaksinuar dhe me mikroçip. Prindërit mund t'i shihni në shtëpi. Ideal për familje me fëmijë.\n\nMund ta shihni në Pejë (Qendër). Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Labrador Retriever"
+      },
+      {
+        "label": "Mosha",
+        "value": "3 muaj"
+      },
+      {
+        "label": "Vaksinat",
+        "value": "Po"
+      },
+      {
+        "label": "Mikroçip",
+        "value": "Po"
+      }
+    ]
+  },
+  {
+    "id": "128",
+    "title": "Mace britanike me qime të shkurtra, 4 muajshe",
+    "price": 200,
+    "negotiable": true,
+    "category": "kafshe",
+    "subcategory": "Mace",
+    "brand": "",
+    "model": "British Shorthair",
+    "condition": "",
+    "city": "Mitrovicë",
+    "area": "Qendër",
+    "minutesAgo": 5300,
+    "views": 300,
+    "sellerId": "fatlinda-rexhepi",
+    "inStock": true,
+    "rating": 4.6,
+    "ratingCount": 4,
+    "images": [
+      "/images/listings/mace-britanike.jpg"
+    ],
+    "description": "Mace e qetë dhe e dashur, e mësuar me tualetin dhe ushqimin e thatë. E vaksinuar dhe e trajtuar kundër parazitëve.\n\nPër pyetje më shkruani në mesazh. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "British Shorthair"
+      },
+      {
+        "label": "Mosha",
+        "value": "4 muaj"
+      },
+      {
+        "label": "Vaksinat",
+        "value": "Po"
+      }
+    ]
+  },
+  {
+    "id": "129",
+    "title": "Akuarium 100 L me filtër, ndriçim dhe peshq",
+    "price": 90,
+    "negotiable": true,
+    "category": "kafshe",
+    "subcategory": "Zogj & Peshq",
+    "brand": "",
+    "model": "Akuarium 100 L",
+    "condition": "",
+    "city": "Elbasan",
+    "area": "Qendër",
+    "minutesAgo": 9700,
+    "views": 130,
+    "sellerId": "blerim-krasniqi",
+    "inStock": true,
+    "rating": 4.3,
+    "ratingCount": 3,
+    "images": [
+      "/images/listings/akuarium-100l.jpg"
+    ],
+    "description": "Akuarium komplet me filtër të brendshëm, ngrohës, ndriçim LED dhe dekor. Përfshihen dhjetë peshq tropikalë. Duhet marrë me makinë.\n\nTakim në Elbasan ose dërgesë me postë me kosto të blerësit. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Akuarium 100 L"
+      },
+      {
+        "label": "Vëllimi",
+        "value": "100 L"
+      },
+      {
+        "label": "Peshq",
+        "value": "10"
+      },
+      {
+        "label": "Ndriçimi",
+        "value": "LED"
+      }
+    ]
+  },
+  {
+    "id": "130",
+    "title": "Ushqim i lagësht për mace Royal Canin, pako 12 kanaçe",
+    "price": 30,
+    "negotiable": false,
+    "category": "kafshe",
+    "subcategory": "Ushqim & Aksesorë",
+    "brand": "Royal Canin",
+    "model": "Ushqim i lagësht",
+    "condition": "",
+    "city": "Pejë",
+    "area": "Rruga e Deçanit",
+    "minutesAgo": 4200,
+    "views": 140,
+    "sellerId": "agro-dukagjini",
+    "inStock": true,
+    "rating": 4.7,
+    "ratingCount": 19,
+    "images": [
+      "/images/listings/royal-canin-mace.jpg"
+    ],
+    "description": "Ushqim i plotë i lagësht (pate) për mace të rritura, me proteina dhe fibra që ndihmojnë tretjen. Pako me 12 kanaçe të mbyllura, me afat deri në vitin 2027. Dërgesë falas në Pejë.\n\nFaturë dhe garanci nga dyqani. Mund ta shihni produktin në dyqanin tonë në Pejë, Rruga e Deçanit.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Royal Canin"
+      },
+      {
+        "label": "Modeli",
+        "value": "Ushqim i lagësht"
+      },
+      {
+        "label": "Sasia",
+        "value": "12 × 400 g"
+      },
+      {
+        "label": "Mosha e maces",
+        "value": "1-7 vjeç"
+      }
+    ]
+  },
+  {
+    "id": "131",
+    "title": "Kafaz për papagaj me aksesorë",
+    "price": 40,
+    "negotiable": true,
+    "category": "kafshe",
+    "subcategory": "Zogj & Peshq",
+    "brand": "",
+    "model": "Kafaz zogjsh",
+    "condition": "",
+    "city": "Durrës",
+    "area": "Plazh",
+    "minutesAgo": 16800,
+    "views": 75,
+    "sellerId": "elira-hoxha",
+    "inStock": true,
+    "rating": 4.0,
+    "ratingCount": 2,
+    "images": [
+      "/images/listings/kafaz-papagalli.jpg"
+    ],
+    "description": "Kafaz metalik 60x40x80 cm me dy ushqyese, shkop qëndrimi dhe lodra. I pastër dhe pa ndryshk.\n\nPër pyetje më shkruani në mesazh. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Kafaz zogjsh"
+      },
+      {
+        "label": "Dimensionet",
+        "value": "60 x 40 x 80 cm"
+      },
+      {
+        "label": "Materiali",
+        "value": "Metal"
+      }
+    ]
+  },
+  {
+    "id": "132",
+    "title": "LEGO Technic – kamion i montuar me vinç, model i madh",
+    "price": 140,
+    "negotiable": true,
+    "category": "femije",
+    "subcategory": "Lodra",
+    "brand": "LEGO",
+    "model": "Technic kamion",
+    "condition": "shume-mire",
+    "city": "Prishtinë",
+    "area": "Dardania",
+    "minutesAgo": 6900,
+    "views": 260,
+    "sellerId": "dren-morina",
+    "inStock": true,
+    "rating": 4.9,
+    "ratingCount": 12,
+    "images": [
+      "/images/listings/lego-technic-kamion.jpg"
+    ],
+    "description": "Kamion LEGO Technic i montuar plotësisht, me vinç që lëviz, rrota me amortizatorë dhe shumë detaje. I ruajtur në vitrinë, pa pjesë që mungojnë. Ideal për koleksionistë ose si dhuratë.\n\nTakim në Prishtinë ose dërgesë me postë me kosto të blerësit. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "LEGO"
+      },
+      {
+        "label": "Modeli",
+        "value": "Technic kamion"
+      },
+      {
+        "label": "Mosha",
+        "value": "11+"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "133",
+    "title": "LEGO City tren pasagjerësh (7897) me shina",
+    "price": 75,
+    "negotiable": true,
+    "category": "femije",
+    "subcategory": "Lodra",
+    "brand": "LEGO",
+    "model": "City 7897",
+    "condition": "shume-mire",
+    "city": "Tiranë",
+    "area": "Rruga e Kavajës",
+    "minutesAgo": 3800,
+    "views": 170,
+    "sellerId": "libraria-shkronja",
+    "inStock": true,
+    "rating": 4.8,
+    "ratingCount": 9,
+    "images": [
+      "/images/listings/lego-city-tren.jpg"
+    ],
+    "description": "Set i plotë me lokomotivë me bateri, dy vagona, shina dhe stacion. Përfshihen telekomanda dhe udhëzimet. Për fëmijë 6+ vjeç.\n\nFaturë dhe garanci nga dyqani. Mund ta shihni produktin në dyqanin tonë në Tiranë, Rruga e Kavajës.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "LEGO"
+      },
+      {
+        "label": "Modeli",
+        "value": "City 7897"
+      },
+      {
+        "label": "Pjesë",
+        "value": "1162"
+      },
+      {
+        "label": "Mosha",
+        "value": "6+"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "134",
+    "title": "Kalë lëkundës prej druri për fëmijë",
+    "price": 70,
+    "negotiable": true,
+    "category": "femije",
+    "subcategory": "Lodra",
+    "brand": "",
+    "model": "Kalë lëkundës",
+    "condition": "shume-mire",
+    "city": "Tiranë",
+    "area": "Astir",
+    "minutesAgo": 5900,
+    "views": 210,
+    "sellerId": "ana-lika",
+    "inStock": true,
+    "rating": 4.5,
+    "ratingCount": 7,
+    "images": [
+      "/images/listings/kale-lekundes.jpg"
+    ],
+    "description": "Lodër klasike prej druri, e qëndrueshme dhe e sigurt për fëmijë 2–6 vjeç. Ka doreza dhe mbështetëse për këmbët. Lyerja është pa dëmtime.\n\nPër pyetje më shkruani në mesazh. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Kalë lëkundës"
+      },
+      {
+        "label": "Materiali",
+        "value": "Dru"
+      },
+      {
+        "label": "Mosha",
+        "value": "2-6 vjeç"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "135",
+    "title": "Ulëse makine për fëmijë Cybex Solution, 15–36 kg",
+    "price": 80,
+    "negotiable": true,
+    "category": "femije",
+    "subcategory": "Karroca & Ulëse",
+    "brand": "Cybex",
+    "model": "Solution",
+    "condition": "mire",
+    "city": "Gjilan",
+    "area": "Qendër",
+    "minutesAgo": 10900,
+    "views": 120,
+    "sellerId": "arta-berisha",
+    "inStock": true,
+    "rating": 4.4,
+    "ratingCount": 5,
+    "images": [
+      "/images/listings/ulese-makine-cybex.jpg"
+    ],
+    "description": "Ulëse për fëmijë 4–12 vjeç me sistem ISOFIX dhe mbrojtje anësore. Mbulesa hiqet dhe lahet në lavatriçe.\n\nTakim në Gjilan ose dërgesë me postë me kosto të blerësit. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Cybex"
+      },
+      {
+        "label": "Modeli",
+        "value": "Solution"
+      },
+      {
+        "label": "Pesha e fëmijës",
+        "value": "15-36 kg"
+      },
+      {
+        "label": "ISOFIX",
+        "value": "Po"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Mirë"
+      }
+    ]
+  },
+  {
+    "id": "136",
+    "title": "Xhaketë dimri për fëmijë, 6–7 vjeç",
+    "price": 25,
+    "negotiable": true,
+    "category": "femije",
+    "subcategory": "Veshje fëmijësh",
+    "brand": "",
+    "model": "Xhaketë dimri",
+    "condition": "shume-mire",
+    "city": "Mitrovicë",
+    "area": "Qendër",
+    "minutesAgo": 17200,
+    "views": 65,
+    "sellerId": "fatlinda-rexhepi",
+    "inStock": true,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "/images/listings/xhakete-dimri-femije.jpg"
+    ],
+    "description": "Xhaketë e ngrohtë me kapuç dhe astar polar, ngjyrë blu. E veshur një sezon, pa njolla apo dëmtime.\n\nMund ta shihni në Mitrovicë (Qendër). Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Xhaketë dimri"
+      },
+      {
+        "label": "Mosha",
+        "value": "6-7 vjeç"
+      },
+      {
+        "label": "Ngjyra",
+        "value": "Blu"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "137",
+    "title": "Traktor IMT 539, i rregulluar, me plug",
+    "price": 6500,
+    "negotiable": true,
+    "category": "bujqesi",
+    "subcategory": "Makineri bujqësore",
+    "brand": "IMT",
+    "model": "539",
+    "condition": "mire",
+    "city": "Pejë",
+    "area": "Rruga e Deçanit",
+    "minutesAgo": 6400,
+    "views": 720,
+    "sellerId": "agro-dukagjini",
+    "inStock": true,
+    "rating": 4.3,
+    "ratingCount": 4,
+    "images": [
+      "/images/listings/traktor-imt-539.jpg"
+    ],
+    "description": "Traktor 39 kuaj fuqi me motor të rregulluar dhe goma të reja mbrapa. Përfshihen plugu dhe rimorkio tretonëshe.\n\nDërgesa brenda 24–48 orëve në të gjithë vendin; pagesa edhe me kartë në dorëzim.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "IMT"
+      },
+      {
+        "label": "Modeli",
+        "value": "539"
+      },
+      {
+        "label": "Fuqia",
+        "value": "39 kuaj"
+      },
+      {
+        "label": "Viti",
+        "value": "1988"
+      },
+      {
+        "label": "Pajisje",
+        "value": "Plug, rimorkio"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Mirë"
+      }
+    ]
+  },
+  {
+    "id": "138",
+    "title": "Sharrë me motor Stihl MS 250",
+    "price": 220,
+    "negotiable": true,
+    "category": "bujqesi",
+    "subcategory": "Makineri bujqësore",
+    "brand": "Stihl",
+    "model": "MS 250",
+    "condition": "shume-mire",
+    "city": "Pejë",
+    "area": "Rruga e Deçanit",
+    "minutesAgo": 8700,
+    "views": 190,
+    "sellerId": "agro-dukagjini",
+    "inStock": true,
+    "rating": 4.6,
+    "ratingCount": 11,
+    "images": [
+      "/images/listings/sharre-stihl-ms250.jpg"
+    ],
+    "description": "Sharrë benzine 45 cm, shumë e fuqishme për prerjen e drurëve të zjarrit. Zinxhiri është i mprehur dhe ndizet që në tërheqjen e parë.\n\nPër më shumë informacion na shkruani në mesazh ose na telefononi gjatë orarit të punës.",
+    "details": [
+      {
+        "label": "Marka",
+        "value": "Stihl"
+      },
+      {
+        "label": "Modeli",
+        "value": "MS 250"
+      },
+      {
+        "label": "Gjatësia e shpatës",
+        "value": "45 cm"
+      },
+      {
+        "label": "Motori",
+        "value": "45 cm³"
+      },
+      {
+        "label": "Gjendja",
+        "value": "Shumë mirë"
+      }
+    ]
+  },
+  {
+    "id": "139",
+    "title": "Fidanë molle Golden dhe Granny Smith, 2 vjeçarë",
+    "price": 4,
+    "negotiable": false,
+    "category": "bujqesi",
+    "subcategory": "Fara & Fidanë",
+    "brand": "",
+    "model": "Fidanë molle",
+    "condition": "i-ri",
+    "city": "Pejë",
+    "area": "Rruga e Deçanit",
+    "minutesAgo": 3000,
+    "views": 260,
+    "sellerId": "agro-dukagjini",
+    "inStock": true,
+    "rating": 4.5,
+    "ratingCount": 15,
+    "images": [
+      "/images/listings/fidane-molle.jpg",
+      "/images/listings/fidane-molle-2.jpg"
+    ],
+    "description": "Fidanë të shartuar në fidanishte me certifikatë. Çmimi është për një copë; për mbi 100 copë bëjmë zbritje 15%.\n\nFaturë dhe garanci nga dyqani. Mund ta shihni produktin në dyqanin tonë në Pejë, Rruga e Deçanit.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Fidanë molle"
+      },
+      {
+        "label": "Mosha",
+        "value": "2 vjeç"
+      },
+      {
+        "label": "Varietetet",
+        "value": "Golden, Granny Smith"
+      },
+      {
+        "label": "Gjendja",
+        "value": "I Ri"
+      }
+    ]
+  },
+  {
+    "id": "140",
+    "title": "Lopë qumështore Holstein, 4 vjeçe",
+    "price": 1400,
+    "negotiable": true,
+    "category": "bujqesi",
+    "subcategory": "Bagëti",
+    "brand": "",
+    "model": "Holstein",
+    "condition": "",
+    "city": "Pejë",
+    "area": "Qendër",
+    "minutesAgo": 14200,
+    "views": 330,
+    "sellerId": "valon-berisha",
+    "inStock": true,
+    "rating": 0,
+    "ratingCount": 0,
+    "images": [
+      "/images/listings/lope-holstein.jpg"
+    ],
+    "description": "Lopë e shëndetshme që jep 25 litra qumësht në ditë. E vaksinuar dhe me dokumente nga veterineri.\n\nPër pyetje më shkruani në mesazh. Çmimi është i diskutueshëm.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Holstein"
+      },
+      {
+        "label": "Mosha",
+        "value": "4 vjeç"
+      },
+      {
+        "label": "Qumështi",
+        "value": "25 L/ditë"
+      }
+    ]
+  },
+  {
+    "id": "141",
+    "title": "Riparim telefonash – ndërrim ekrani dhe baterie",
+    "price": 20,
+    "negotiable": true,
+    "category": "sherbime",
+    "subcategory": "Riparime",
+    "brand": "",
+    "model": "Riparim telefonash",
+    "condition": "",
+    "city": "Prishtinë",
+    "area": "Ulpianë",
+    "minutesAgo": 1000,
+    "views": 420,
+    "sellerId": "servis-express",
+    "inStock": true,
+    "rating": 4.7,
+    "ratingCount": 58,
+    "images": [
+      "/images/listings/riparim-telefonash.jpg"
+    ],
+    "description": "Ndërrojmë ekranin, baterinë dhe portin e karikimit për iPhone, Samsung dhe Xiaomi brenda ditës. Garanci gjashtë muaj për çdo riparim. Çmimi fillon nga 20 €.\n\nPër më shumë informacion na shkruani në mesazh ose na telefononi gjatë orarit të punës.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Riparim telefonash"
+      },
+      {
+        "label": "Koha",
+        "value": "Brenda ditës"
+      },
+      {
+        "label": "Garancia",
+        "value": "6 muaj"
+      }
+    ]
+  },
+  {
+    "id": "142",
+    "title": "Mësime private matematike për maturë",
+    "price": 10,
+    "negotiable": false,
+    "category": "sherbime",
+    "subcategory": "Mësime private",
+    "brand": "",
+    "model": "Mësime matematike",
+    "condition": "",
+    "city": "Gjilan",
+    "area": "Qendër",
+    "minutesAgo": 4600,
+    "views": 190,
+    "sellerId": "arta-berisha",
+    "inStock": true,
+    "rating": 4.9,
+    "ratingCount": 21,
+    "images": [
+      "/images/listings/mesime-matematike.jpg"
+    ],
+    "description": "Mësuese me përvojë tetëvjeçare ofron mësime matematike për nxënës të shkollës së mesme dhe përgatitje për maturë. Çmimi 10 € për orë, edhe online.\n\nMund ta shihni në Gjilan (Qendër). Çmimi është fiks.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Mësime matematike"
+      },
+      {
+        "label": "Çmimi",
+        "value": "10 € / orë"
+      },
+      {
+        "label": "Online",
+        "value": "Po"
+      }
+    ]
+  },
+  {
+    "id": "143",
+    "title": "Transport mobiljesh dhe shpërngulje",
+    "price": 30,
+    "negotiable": true,
+    "category": "sherbime",
+    "subcategory": "Transport",
+    "brand": "",
+    "model": "Transport",
+    "condition": "",
+    "city": "Prishtinë",
+    "area": "Ulpianë",
+    "minutesAgo": 2400,
+    "views": 260,
+    "sellerId": "servis-express",
+    "inStock": true,
+    "rating": 4.5,
+    "ratingCount": 16,
+    "images": [
+      "/images/listings/transport-mobiljesh.jpg"
+    ],
+    "description": "Kamion me vëllim 20 m³ dhe dy punëtorë për ngarkim. Çmimi fillon nga 30 € brenda qytetit; për relacione më të gjata kontaktoni për ofertë.\n\nDërgesa brenda 24–48 orëve në të gjithë vendin; pagesa edhe me kartë në dorëzim.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Transport"
+      },
+      {
+        "label": "Kamioni",
+        "value": "20 m³"
+      },
+      {
+        "label": "Punëtorë",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "id": "144",
+    "title": "Pastrim profesional apartamentesh dhe zyrash",
+    "price": 50,
+    "negotiable": true,
+    "category": "sherbime",
+    "subcategory": "Pastrim",
+    "brand": "",
+    "model": "Pastrim",
+    "condition": "",
+    "city": "Prishtinë",
+    "area": "Ulpianë",
+    "minutesAgo": 5700,
+    "views": 175,
+    "sellerId": "servis-express",
+    "inStock": true,
+    "rating": 4.6,
+    "ratingCount": 12,
+    "images": [
+      "/images/listings/pastrim-apartamentesh.jpg"
+    ],
+    "description": "Pastrim i thellë i kuzhinës, banjove, dritareve dhe dyshemeve me produkte ekologjike. Çmimi 50 € për apartament deri në 70 m².\n\nPër më shumë informacion na shkruani në mesazh ose na telefononi gjatë orarit të punës.",
+    "details": [
+      {
+        "label": "Modeli",
+        "value": "Pastrim"
+      },
+      {
+        "label": "Çmimi",
+        "value": "50 € / apartament"
+      },
+      {
+        "label": "Produktet",
+        "value": "Ekologjike"
+      }
+    ]
+  }
+]

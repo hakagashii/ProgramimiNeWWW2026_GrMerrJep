@@ -1,0 +1,92 @@
+.city-select {
+  position: relative;
+}
+
+.city-select__control {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 42px;
+  padding: 0 8px 0 14px;
+  border: 1.5px solid var(--gray-300);
+  border-radius: var(--radius-sm);
+  background: #fff;
+  transition: border-color 0.15s;
+}
+
+.city-select__control:focus-within {
+  border-color: var(--red-500);
+}
+
+.city-select__control--error {
+  border-color: var(--red-500);
+}
+
+.city-select__dot {
+  flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--primary);
+}
+
+.city-select__control input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  background: transparent;
+  font-size: 15px;
+}
+
+.city-select__control input:focus {
+  outline: none;
+}
+
+.city-select__control input::placeholder {
+  color: var(--gray-400);
+}
+
+.city-select__clear,
+.city-select__toggle {
+  display: flex;
+  color: var(--gray-500);
+  padding: 4px;
+}
+
+.city-select__menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  z-index: 20;
+  max-height: 240px;
+  overflow-y: auto;
+  padding: 6px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: var(--shadow-lg);
+}
+
+.city-select__menu button {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 6px;
+  text-align: left;
+  font-size: 15px;
+}
+
+.city-select__menu button:hover {
+  background: var(--gray-100);
+}
+
+.city-select__option--selected {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.city-select__empty {
+  padding: 8px 10px;
+  color: var(--gray-500);
+  font-size: 14px;
+}

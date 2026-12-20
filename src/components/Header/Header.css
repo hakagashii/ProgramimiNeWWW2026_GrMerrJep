@@ -1,0 +1,132 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  max-width: 1440px;
+  height: 64px;
+  margin: 0 auto;
+  padding: 0 24px 0 72px;
+}
+
+.header__search {
+  flex: 0 1 600px;
+  min-width: 0; /* fusha e kërkimit të mos dalë jashtë ekranit kur shfaqet butoni × */
+}
+
+.header__search--compact {
+  flex-basis: 400px;
+}
+
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-left: auto;
+}
+
+.header__icon-link {
+  position: relative;
+  display: flex;
+  color: var(--gray-700);
+  transition: color 0.15s;
+}
+
+.header__icon-link:hover {
+  color: var(--primary);
+}
+
+.header__badge {
+  position: absolute;
+  top: -6px;
+  right: -9px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 9px;
+  background: var(--primary);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 18px;
+  text-align: center;
+  border: 2px solid #fff;
+  box-sizing: content-box;
+}
+
+.header__login {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--gray-900);
+}
+
+.header__login:hover {
+  color: var(--primary);
+}
+
+.header__user {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.header__user:hover .header__user-name {
+  color: var(--primary);
+}
+
+.header__post {
+  height: 40px;
+  padding: 0 20px;
+  gap: 6px;
+  font-size: 15px;
+  box-shadow: var(--shadow-red);
+}
+
+/* ---------- Tablet ---------- */
+@media (max-width: 1024px) {
+  .header__inner {
+    gap: 20px;
+    padding: 0 20px;
+  }
+
+  .header__user-name {
+    display: none;
+  }
+}
+
+/* ---------- Mobile: kërkimi kalon në rreshtin e dytë ---------- */
+@media (max-width: 768px) {
+  .header__inner {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 10px 16px;
+    row-gap: 10px;
+  }
+
+  .header__search {
+    order: 3;
+    flex: 1 1 100%;
+  }
+
+  .header__actions {
+    gap: 14px;
+  }
+
+  .header__post {
+    width: 40px;
+    padding: 0;
+  }
+
+  .header__post span {
+    display: none;
+  }
+}

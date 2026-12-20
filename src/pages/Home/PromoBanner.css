@@ -1,0 +1,64 @@
+.promo-banner {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 30px 40px;
+  border-radius: 20px;
+  background: linear-gradient(100deg, var(--red-600) 0%, #cf2a24 100%);
+  color: #fff;
+}
+
+/* Rrethi dekorativ në të djathtë */
+.promo-banner::after {
+  content: '';
+  position: absolute;
+  right: -60px;
+  top: -40px;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.promo-banner__title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.promo-banner__text {
+  margin-top: 6px;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.promo-banner__button {
+  position: relative;
+  z-index: 1;
+  height: 46px;
+  padding: 0 46px;
+  font-size: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 768px) {
+  .promo-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px;
+  }
+
+  .promo-banner__title {
+    font-size: 21px;
+  }
+
+  .promo-banner__text {
+    font-size: 14.5px;
+  }
+}

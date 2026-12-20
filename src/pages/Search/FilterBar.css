@@ -1,0 +1,168 @@
+/* ---------- Shiriti i filtrave të shpejtë ---------- */
+.filter-bar {
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+}
+
+.filter-bar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 52px;
+  padding-top: 9px;
+  padding-bottom: 9px;
+}
+
+.filter-bar__chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+}
+
+.filter-chip {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 31px;
+  padding: 0 14px;
+  border: 1.5px solid var(--gray-200);
+  border-radius: var(--radius-full);
+  background: #fff;
+  color: var(--gray-600);
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: border-color 0.15s, color 0.15s, background-color 0.15s;
+}
+
+.filter-chip:hover {
+  border-color: var(--gray-300);
+  color: var(--gray-900);
+}
+
+.filter-chip__arrow {
+  font-size: 10px;
+  transition: transform 0.15s;
+}
+
+.filter-chip__arrow--up {
+  transform: rotate(180deg);
+}
+
+/* Chip-i i tekstit të kërkimit dhe filtrat aktivë */
+.filter-chip--query,
+.filter-chip--selected {
+  background: var(--red-50);
+  border-color: var(--red-200);
+  color: var(--red-600);
+}
+
+.filter-chip--query:hover,
+.filter-chip--selected:hover {
+  border-color: var(--red-300);
+  color: var(--red-700);
+}
+
+.filter-bar__clear {
+  flex-shrink: 0;
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.filter-bar__clear:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Menuja e chip-it ---------- */
+.dropdown-chip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+/* Chip aktiv: lihet vend djathtas për butonin × që vendoset mbi chip (margin negativ) */
+.dropdown-chip--active .filter-chip {
+  padding-right: 34px;
+}
+
+.dropdown-chip__clear {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  margin-left: -29px;
+  margin-right: 7px;
+  border-radius: 50%;
+  color: var(--red-600);
+}
+
+.dropdown-chip__clear:hover {
+  background: var(--red-100);
+}
+
+.dropdown-chip__menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  z-index: 30;
+  min-width: 210px;
+  max-height: 320px;
+  overflow-y: auto;
+  padding: 6px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: var(--shadow-lg);
+}
+
+.dropdown-chip__menu button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  text-align: left;
+  color: var(--gray-700);
+}
+
+.dropdown-chip__menu button:hover {
+  background: var(--gray-100);
+}
+
+.dropdown-chip__menu .dropdown-chip__option--active {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .filter-bar__clear-extra {
+    display: none;
+  }
+
+  /* Në celular chip-at rrëshqasin horizontalisht në vend që të kalojnë në shumë rreshta */
+  .filter-bar__chips {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .dropdown-chip {
+    position: static;
+  }
+
+  .dropdown-chip__menu {
+    top: auto;
+    left: 16px;
+    right: 16px;
+    margin-top: 6px;
+  }
+}

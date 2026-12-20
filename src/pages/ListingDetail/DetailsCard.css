@@ -1,0 +1,81 @@
+.details-card {
+  padding: 26px 0 30px 24px;
+  overflow: hidden;
+}
+
+.details-card__title {
+  margin-bottom: 14px;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.details-table__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-bottom: 1px solid transparent;
+}
+
+.details-table__row:nth-child(odd) {
+  background: var(--gray-50);
+}
+
+.details-table__item {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  min-height: 38px;
+  padding: 0 10px;
+  font-size: 14.5px;
+}
+
+.details-table__item dt {
+  color: var(--gray-500);
+}
+
+.details-table__item dd {
+  font-weight: 700;
+  color: var(--gray-900);
+}
+
+.details-card__subtitle {
+  margin-top: 18px;
+  padding-top: 26px;
+  border-top: 1px solid var(--border);
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.details-card__description {
+  padding-right: 24px;
+  margin-top: 18px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--gray-700);
+}
+
+.details-card__description p + p {
+  margin-top: 16px;
+}
+
+@media (max-width: 560px) {
+  .details-card {
+    padding: 22px 0 24px 16px;
+  }
+
+  .details-table__row {
+    grid-template-columns: 1fr;
+  }
+
+  /* Në celular çdo detaj ka rreshtin e vet, ndaj ngjyrosim çdo element të dytë */
+  .details-table__row:nth-child(odd) {
+    background: none;
+  }
+
+  .details-table__item {
+    padding-right: 16px;
+  }
+
+  .details-table__item:nth-child(odd) {
+    background: var(--gray-50);
+  }
+}

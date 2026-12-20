@@ -1,63 +1,80 @@
-# MerrJep — academic full-stack implementation (v0.3)
-Independent learning project, not the official MerrJep service. React / CSS / Node / Express / MongoDB.
+# MerrJep – Gjej, Shit, Blej
 
-## Run locally on macOS
-Prerequisites: Node.js 22+, npm, a running MongoDB instance (local or a connection string you control). From the extracted project directory:
+Projekt për lëndën **Programimi në WWW**: platformë njoftimesh (blej/shit) e ndërtuar me **React**, sipas dizajnit në Figma.
 
-```sh
-npm install
-cp .env.example .env
-```
-Edit `.env`: set MONGO_URI to your actual database and SESSION_SECRET to a random value of at least 32 characters (`openssl rand -hex 32`). Then:
+## Si ekzekutohet
 
-```sh
-npm run seed
-npm run server
-```
-In another terminal, from the same directory:
+Kërkon **Node.js 18** ose më të ri.
 
-```sh
-npm run dev
-```
-Open http://localhost:5173. Demo users: seller@example.test and buyer@example.test; both use `DemoMerrjep2026!`. Do not seed publicly accessible production databases with these accounts.
-
-`npm test` runs isolated domain tests. `npm run build` builds the frontend once packages are installed. Production requires NODE_ENV=production, HTTPS reverse proxy (including /ws), persistent uploads and secure database configuration. Do not deploy this educational v0.1 publicly before integration testing and security review.
-
-## Known limitations
-- npm registry and Figma asset hosts were unreachable in the build environment; dependencies were not installed, and MongoDB is not running here. No live deployment or integration/browser tests were performed. Six isolated unit tests passed; JS and JSX syntax checked separately.
-- Original Figma images, icons and Inter font could not be downloaded. Listing photos are explicitly empty in seed data; generic glyphs and system font fallback are used. Visual matching is partial, not pixel-perfect. Import authorized assets locally to restore fidelity; no temporary asset URLs included.
-- Image upload checks signatures and size, not full decoding or re-encoding. Add full image decoding, tighter resource limits, cleanup, and production storage before deployment.
-- Photo search validates an uploaded image and offers manual search only; no AI matching. Google login, password reset, paid promotions, maps and call-seller integration not implemented. No real email delivery.
-- Profile photo editing, full job filtering/pagination and job management UI, listing photo thumbnail previews in create flow, some detailed Figma states, comprehensive API docs, accessibility audit and full visual parity remain unfinished. WebSocket transport and session integration require live testing. Backend route handlers are grouped in one entry file for this initial version; further modularization is needed.
-- No fabricated usability results or verified marketplace statistics. Demo data is synthetic. Original academic report excluded coding; this is an extension and learning scaffold, not a representation of original student work.
-
-## v0.2 — API response troubleshooting
-The frontend now handles empty, non-JSON, failed and unavailable API responses without throwing the browser JSON parser error. No mock data is returned on connection failure.
-
-After starting MongoDB and `npm run server`, run:
-
-```sh
-curl -i http://127.0.0.1:3001/api/health
-curl -i http://127.0.0.1:5173/api/health
+```bash
+npm install      # instalon varësitë (vetëm herën e parë)
+npm run dev      # nis serverin e zhvillimit
 ```
 
-Both should return HTTP 200 and JSON `{"ok":true,"database":"connected"}` if MongoDB, the API and Vite proxy are running. The second command requires `npm run dev`. If the first fails, inspect the server terminal for the startup error. If only the second fails, check Vite's URL/port and proxy configuration. This project cannot run as a static HTML-only preview: the Node server and database must be available.
+Pastaj hapni adresën që shfaqet në terminal (zakonisht http://localhost:5173).
 
-Seven additional isolated API-client tests pass, for 13 total. Live database and browser integration testing remains pending.
+Komanda të tjera:
 
-## v0.3 — Start both services with a health check
-With Node 22+ and Docker Desktop running (or your existing MongoDB service), run from the extracted project directory:
-
-```sh
-npm install
-npm run configure
-docker compose up -d --wait
-npm run seed
-npm start
+```bash
+npm run build    # krijon versionin final në folderin dist/
+npm run preview  # shfaq versionin e ndërtuar
 ```
 
-If you already have MongoDB running, skip the Docker command. If `.env` already exists, configure leaves it unchanged; ensure its URI points to your database. `npm start` starts the backend and only starts Vite after the database health check succeeds. It stops the other child process when one exits. Stop existing dev/backend processes before using it. Local database binding is loopback only. Docker and npm dependencies must be available on your computer.
+## Llogaria demo
 
-If startup fails, copy the terminal error (redact secrets and connection strings). Test the API directly with `curl -i http://127.0.0.1:3001/api/health` and `curl -i http://127.0.0.1:3001/api/categories`. A blank response from Vite does not prove the database is at fault.
+| Email              | Fjalëkalimi |
+| ------------------ | ----------- |
+| demo@merrjep.com   | Demo1234    |
 
-The v0.3 startup scripts and edited server/proxy were syntax checked. Isolated tests were rerun; live startup and proxy behavior require installed packages and MongoDB. This release is not a verified end-to-end fix.
+Mund të krijoni edhe llogari të re te **Hyr → Regjistrohu**.
+
+## Teknologjitë
+
+- React 18 (komponentë funksionalë, hooks)
+- React Router 6 (navigimi mes faqeve)
+- Vite (serveri i zhvillimit dhe build-i)
+- CSS i thjeshtë (një skedar CSS për çdo komponent)
+- `fetch()` për të dhënat JSON te `public/api/` dhe `localStorage` për të dhënat e përdoruesit
+
+## Kërkimi dhe filtrat
+
+Faqja **/kerko** i llogarit rezultatet në tre hapa (`src/pages/Search/SearchPage.jsx`):
+
+1. **Kërkimi me tekst** (`src/utils/search.js`): teksti ndahet në fjalë dhe çdo fjalë duhet të gjendet
+   te titulli, marka/modeli, kategoria ose përshkrimi. Nuk ka rëndësi shkronjat e mëdha/të vogla dhe
+   "ë/ç"; pranohen fjalë të pjesshme ("sams" → Samsung) dhe gabime të vogla shkrimi ("samsnug").
+   Rezultatet renditen sipas përputhjes (titulli vlen më shumë se përshkrimi).
+2. **Filtrat** (`src/utils/listingFilters.js`) aplikohen mbi rezultatet e kërkimit: kategoria,
+   nënkategoria, çmimi min/max, gjendja, marka, disponueshmëria, vlerësimi, qyteti, lloji i shitësit.
+3. **Renditja**: relevante, më të rejat, çmimi ↑/↓, emri A–Z/Z–A, vlerësimi më i lartë.
+
+Të gjithë filtrat ruhen në URL (p.sh. `/kerko?q=samsung&kategoria=elektronike&nenkategoria=Telefona&min=200&max=800`),
+prandaj butoni "Back" dhe ndarja e linkut funksionojnë.
+
+## Struktura
+
+```
+public/
+  api/            listings.json, sellers.json, jobs.json (të dhënat demo)
+  images/         fotot e njoftimeve dhe të shitësve
+src/
+  components/     komponentë të ripërdorshëm (Header, ListingCard, Modal, ...)
+  context/        AuthContext (përdoruesi) dhe MarketContext (njoftimet, të preferuarat, bisedat)
+  data/           kategoritë, opsionet e filtrave, faqet informuese
+  hooks/          useFetch, useLocalStorage, useClickOutside
+  pages/          një folder për çdo faqe (Home, Search, ListingDetail, ...)
+  styles/         global.css (ngjyrat, butonat, fushat e formularëve)
+  utils/          funksione ndihmëse (formatimi, filtrimi, validimi)
+  App.jsx         rrugët (routes) e aplikacionit
+  main.jsx        pika e hyrjes
+```
+
+## Fotot e produkteve
+
+Fotot e produkteve të reja janë marrë nga [Wikimedia Commons](https://commons.wikimedia.org) me licenca të lira
+(CC0, CC BY, CC BY-SA ose domen publik), të zvogëluara në 720px. Autori, licenca dhe burimi i secilës foto
+janë te skedari [`KREDITE_E_FOTOVE.md`](KREDITE_E_FOTOVE.md).
+
+## Shënim
+
+Nuk ka server: të dhënat që krijon përdoruesi (njoftimet, bisedat, llogaritë) ruhen vetëm në `localStorage` të shfletuesit. Për t'i fshirë të gjitha, pastroni të dhënat e faqes nga shfletuesi (DevTools → Application → Local Storage).
