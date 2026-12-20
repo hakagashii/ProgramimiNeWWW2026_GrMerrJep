@@ -1,80 +1,136 @@
 # MerrJep – Gjej, Shit, Blej
 
-Projekt për lëndën **Programimi në WWW**: platformë njoftimesh (blej/shit) e ndërtuar me **React**, sipas dizajnit në Figma.
+Projekti përfundimtar për lëndën **Programimi në WWW 2026**.
 
-## Si ekzekutohet
+## Tema dhe qëllimi
 
-Kërkon **Node.js 18** ose më të ri.
+**Tema:** platformë e njoftimeve (blej/shit) për një biznes të vogël imagjinar, *MerrJep*.
 
-```bash
-npm install      # instalon varësitë (vetëm herën e parë)
-npm run dev      # nis serverin e zhvillimit
-```
+**Qëllimi:** vizitori mund të shfletojë kategoritë dhe njoftimet më të fundit, të kërkojë njoftime sipas titullit,
+t'i filtrojë sipas kategorisë, të ruajë njoftimet që i pëlqejnë dhe të na kontaktojë (p.sh. për të postuar një njoftim).
+Njoftimet, çmimet, shitësit dhe statistikat janë demonstruese.
 
-Pastaj hapni adresën që shfaqet në terminal (zakonisht http://localhost:5173).
+## Autorët
 
-Komanda të tjera:
+| Studenti | Llogaria GitHub |
+| --- | --- |
+| Blearta Kodraliu | [@llogaria] |
+| Anduena Zogaj | [@llogaria] |
+| Haka Gashi | [@llogaria] |
 
-```bash
-npm run build    # krijon versionin final në folderin dist/
-npm run preview  # shfaq versionin e ndërtuar
-```
+## Hapja e projektit
 
-## Llogaria demo
+Projekti është ndërtuar vetëm me **HTML, CSS dhe JavaScript** – nuk ka nevojë për instalim apo server.
 
-| Email              | Fjalëkalimi |
-| ------------------ | ----------- |
-| demo@merrjep.com   | Demo1234    |
+1. Shkarkoni repository-n (**Code → Download ZIP**) ose klononi atë:
+   `git clone https://github.com/[llogaria]/ProgramimiNeWWW2026_GrMerrJep.git`
+2. Hapni skedarin **`index.html`** në shfletues (dy klikime mbi skedar).
+3. Lëvizni mes faqeve me menynë lart: **Kryefaqja**, **Njoftimet**, **Kontakti**.
 
-Mund të krijoni edhe llogari të re te **Hyr → Regjistrohu**.
-
-## Teknologjitë
-
-- React 18 (komponentë funksionalë, hooks)
-- React Router 6 (navigimi mes faqeve)
-- Vite (serveri i zhvillimit dhe build-i)
-- CSS i thjeshtë (një skedar CSS për çdo komponent)
-- `fetch()` për të dhënat JSON te `public/api/` dhe `localStorage` për të dhënat e përdoruesit
-
-## Kërkimi dhe filtrat
-
-Faqja **/kerko** i llogarit rezultatet në tre hapa (`src/pages/Search/SearchPage.jsx`):
-
-1. **Kërkimi me tekst** (`src/utils/search.js`): teksti ndahet në fjalë dhe çdo fjalë duhet të gjendet
-   te titulli, marka/modeli, kategoria ose përshkrimi. Nuk ka rëndësi shkronjat e mëdha/të vogla dhe
-   "ë/ç"; pranohen fjalë të pjesshme ("sams" → Samsung) dhe gabime të vogla shkrimi ("samsnug").
-   Rezultatet renditen sipas përputhjes (titulli vlen më shumë se përshkrimi).
-2. **Filtrat** (`src/utils/listingFilters.js`) aplikohen mbi rezultatet e kërkimit: kategoria,
-   nënkategoria, çmimi min/max, gjendja, marka, disponueshmëria, vlerësimi, qyteti, lloji i shitësit.
-3. **Renditja**: relevante, më të rejat, çmimi ↑/↓, emri A–Z/Z–A, vlerësimi më i lartë.
-
-Të gjithë filtrat ruhen në URL (p.sh. `/kerko?q=samsung&kategoria=elektronike&nenkategoria=Telefona&min=200&max=800`),
-prandaj butoni "Back" dhe ndarja e linkut funksionojnë.
+> Fonti *Inter* ngarkohet nga Google Fonts; pa internet faqja përdor fontin e sistemit dhe funksionon njësoj.
 
 ## Struktura
 
-```
-public/
-  api/            listings.json, sellers.json, jobs.json (të dhënat demo)
-  images/         fotot e njoftimeve dhe të shitësve
-src/
-  components/     komponentë të ripërdorshëm (Header, ListingCard, Modal, ...)
-  context/        AuthContext (përdoruesi) dhe MarketContext (njoftimet, të preferuarat, bisedat)
-  data/           kategoritë, opsionet e filtrave, faqet informuese
-  hooks/          useFetch, useLocalStorage, useClickOutside
-  pages/          një folder për çdo faqe (Home, Search, ListingDetail, ...)
-  styles/         global.css (ngjyrat, butonat, fushat e formularëve)
-  utils/          funksione ndihmëse (formatimi, filtrimi, validimi)
-  App.jsx         rrugët (routes) e aplikacionit
-  main.jsx        pika e hyrjes
+```text
+ProgramimiNeWWW2026_GrMerrJep/
+├── index.html       Ballina: hero me kërkim, kategoritë, njoftimet premium dhe të fundit
+├── katalogu.html    Përmbajtja kryesore: 12 njoftime, kërkimi, filtrat dhe të ruajturat
+├── kontakti.html    Kontakti: informacionet dhe formulari interaktiv
+├── css/
+│   └── style.css    Të gjitha stilet (Flexbox + Grid, media queries për telefon/tablet/desktop)
+├── js/
+│   └── script.js    Tri funksionalitetet JavaScript (A, B, C)
+├── images/          Fotot e njoftimeve (shih "Burimet dhe licencat") dhe favicon-i
+└── README.md
 ```
 
-## Fotot e produkteve
+## Funksionalitetet JavaScript
 
-Fotot e produkteve të reja janë marrë nga [Wikimedia Commons](https://commons.wikimedia.org) me licenca të lira
-(CC0, CC BY, CC BY-SA ose domen publik), të zvogëluara në 720px. Autori, licenca dhe burimi i secilës foto
-janë te skedari [`KREDITE_E_FOTOVE.md`](KREDITE_E_FOTOVE.md).
+Të gjitha janë te `js/script.js`; çdo funksion niset vetëm në faqen ku gjenden elementet e tij.
 
-## Shënim
+### A. Kërkimi dhe filtrimi – `setupSearch()` (katalogu.html)
 
-Nuk ka server: të dhënat që krijon përdoruesi (njoftimet, bisedat, llogaritë) ruhen vetëm në `localStorage` të shfletuesit. Për t'i fshirë të gjitha, pastroni të dhënat e faqes nga shfletuesi (DevTools → Application → Local Storage).
+- **Kërkim sipas titullit:** gjatë shkrimit (`input`) krahasohet teksti me titullin e secilës prej 12 kartelave.
+  Funksioni `normalizeText()` i kthen të dyja në shkronja të vogla dhe heq ë/ç, që "biciklete" të gjejë "Biçikletë".
+- **Filtrim sipas kategorisë:** butonat (Të gjitha, Elektronikë, Makina, ...) krahasojnë atributin `data-category` të kartelës.
+  Kartela shfaqet vetëm kur përputhet edhe me tekstin edhe me kategorinë.
+- Numri i rezultateve përditësohet; kur nuk ka rezultate shfaqet mesazhi **"Nuk u gjet asnjë njoftim"**.
+- Butoni **"Shfaq të gjitha"** pastron kërkimin dhe kthen kategorinë "Të gjitha".
+- Kërkimi nga header-i/ballina (`katalogu.html?q=...`) dhe linket e kategorive (`?kategoria=...`) lexohen me `URLSearchParams`.
+
+### B. Formulari interaktiv – `setupContactForm()` (kontakti.html)
+
+- Fushat: **Emri** (`text`), **Email** (`email`), **Tema** (`select`) dhe **Mesazhi** (`textarea`), me `label for`/`id`, `name` dhe `required`.
+- Kontrollet shtesë përtej HTML-së:
+  - emri duhet të ketë **të paktën 3 karaktere pas `trim()`**;
+  - email-i duhet të ketë edhe domen me pikë (HTML-ja pranon edhe `ana@shkolla`);
+  - tema duhet të zgjidhet;
+  - mesazhi duhet të ketë **të paktën 10 karaktere pas `trim()`**.
+- Për çdo gabim shfaqet mesazh i qartë poshtë fushës dhe fusha ngjyroset me të kuqe.
+- Dërgimi real ndalohet me **`event.preventDefault()`**.
+- Për të dhëna të sakta shfaqet përmbledhja e tyre dhe shënimi që **ky është vetëm demonstrim** – mesazhi nuk dërgohet me email
+  dhe nuk ruhet në server.
+
+### C. Lista e të preferuarave – `setupFavorites()` (katalogu.html)
+
+- Butoni ♡ në çdo kartelë **shton** njoftimin në panelin "Të ruajturat"; klikimi i dytë (ose butoni **"Hiq"** në panel) e **heq**.
+- **Numëruesi** përditësohet në panel dhe te zemra në header.
+- Kur lista është bosh shfaqet mesazhi "Nuk keni ruajtur asnjë njoftim ende".
+- Lista mbahet vetëm sa është faqja e hapur (pa `localStorage`).
+
+## Përshtatja (responsive) dhe aksesueshmëria
+
+- Testuar në gjerësi **360 px** dhe **1000 px** pa lëvizje horizontale.
+- Kartelat: 3 kolona në desktop të gjerë, 2 kolona në 1000 px dhe tablet, 1 kolonë në telefon të ngushtë.
+- Menyja në telefon kalon në rresht të veçantë; fotot përshtaten me `max-width: 100%` dhe `object-fit`.
+- Fokusi me tastin **Tab** shihet qartë (`:focus-visible` me kornizë të kuqe).
+
+## Ndarja e punës
+
+| Pjesa | Kush e punoi | Commit-et përkatëse |
+| --- | --- | --- |
+| index.html (ballina) | [Blearta Kodraliu / Anduena Zogaj / Haka Gashi] | [linku/SHA i commit-it] |
+| katalogu.html + funksionaliteti A (kërkimi/filtrimi) | [emri] | [SHA] |
+| kontakti.html + funksionaliteti B (formulari) | [emri] | [SHA] |
+| Funksionaliteti C (të preferuarat) | [emri] | [SHA] |
+| css/style.css (pamja dhe responsive) | Punë e përbashkët | [SHA] |
+| README, testimi në 360/1000 px | Punë e përbashkët | [SHA] |
+
+## Burimet dhe licencat
+
+### Fotot
+
+Fotot janë marrë nga [Wikimedia Commons](https://commons.wikimedia.org), janë zvogëluar në gjerësi 720 px dhe janë ruajtur si JPEG;
+përndryshe nuk janë ndryshuar. Përdoren vetëm për të ilustruar njoftimet demo.
+
+| Skedari | Foto origjinale | Autori | Licenca |
+| --- | --- | --- | --- |
+| `samsung-s24-ultra.jpg` | [Samsung Galaxy S24 (webtekno) 008.png](https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S24_(webtekno)_008.png) | webtekno | CC BY 3.0 |
+| `macbook-pro-14.jpg` | [A 2021 14-inch Silver MacBook Pro (cropped).jpg](https://commons.wikimedia.org/wiki/File:A_2021_14-inch_Silver_MacBook_Pro_(cropped).jpg) | Oops4321 | CC BY-SA 4.0 |
+| `nintendo-switch-oled.jpg` | [Nintendo Switch OLED Model - 1.jpg](https://commons.wikimedia.org/wiki/File:Nintendo_Switch_OLED_Model_-_1.jpg) | Kyu3a | CC BY-SA 4.0 |
+| `mercedes-c220.jpg` | [Mercedes-Benz C 220 BlueTEC Exclusive (W 205) – Frontansicht, 12. Juli 2014, Düsseldorf.jpg](https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C_220_BlueTEC_Exclusive_(W_205)_%E2%80%93_Frontansicht,_12._Juli_2014,_D%C3%BCsseldorf.jpg) | M 93 | CC BY-SA 3.0 de |
+| `vw-golf-7.jpg` | [Volkswagen Golf 2.0 TDI Bluemotion Mk7 Night Blue Metallic (3).jpg](https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_2.0_TDI_Bluemotion_Mk7_Night_Blue_Metallic_(3).jpg) | Damian B Oh | CC BY-SA 4.0 |
+| `apartament-tirane.jpg` | [Sittingroom-edit1.jpg](https://commons.wikimedia.org/wiki/File:Sittingroom-edit1.jpg) | Mruk20 (English Wikipedia), përpunuar nga DWaterson | CC BY-SA 3.0 |
+| `garsoniere-qira.jpg` | [Studio apartment in Finland.jpg](https://commons.wikimedia.org/wiki/File:Studio_apartment_in_Finland.jpg) | Aaaatu | CC BY-SA 4.0 |
+| `karrige-zyre.jpg` | [Buerostuhl (fcm).jpg](https://commons.wikimedia.org/wiki/File:Buerostuhl_(fcm).jpg) | Frank C. Müller, Baden-Baden | CC BY-SA 4.0 |
+| `llambe-dyshemeje.jpg` | [Floor and table 2026-10-09 lamps.jpg](https://commons.wikimedia.org/wiki/File:Floor_and_table_2026-10-09_lamps.jpg) | P1898 | CC BY 4.0 |
+| `nike-air-max-90.jpg` | [Air max 90.JPG](https://commons.wikimedia.org/wiki/File:Air_max_90.JPG) | Mr._Carter4 | Domen publik |
+| `giant-talon.jpg` | [Mountain-bike-racing.jpg](https://commons.wikimedia.org/wiki/File:Mountain-bike-racing.jpg) | AndyArmstrong (ngarkuesi në Commons) | CC BY-SA 2.5 |
+| `mace-britanike.jpg` | [Mystica from British Empire Cattery.jpg](https://commons.wikimedia.org/wiki/File:Mystica_from_British_Empire_Cattery.jpg) | BritishEmpire | CC BY-SA 3.0 |
+| `favicon.svg` | Krijuar nga grupi | – | – |
+
+### Materiale dhe kod i përshtatur
+
+- **Dizajni, ngjyrat dhe tekstet** vijnë nga versioni ynë i mëparshëm i projektit (React), i cili u ndërtua sipas një dizajni në Figma.
+  Për këtë dorëzim u rishkrua në HTML, CSS dhe JavaScript të thjeshtë.
+- **Ikonat SVG** (vija të thjeshta, "outline") janë vizatuar në stilin e ikonave [Lucide](https://lucide.dev) (licenca ISC).
+- **Fonti Inter** – [Google Fonts](https://fonts.google.com/specimen/Inter), licenca SIL Open Font License 1.1.
+- Dokumentacioni i përdorur: [MDN Web Docs](https://developer.mozilla.org) (`URLSearchParams`, `String.normalize`, `:focus-visible`).
+
+## Deklarimi i përdorimit të AI-së
+
+- **Mjeti:** Claude Code (Anthropic).
+- **Ku është përdorur:** për kthimin e versionit tonë React në HTML/CSS/JavaScript të thjeshtë sipas kërkesave të projektit
+  (tri faqet, `css/style.css`, `js/script.js`) dhe për draftin e këtij README-je.
+- **Çfarë kemi verifikuar ose ndryshuar:** [plotësoni vetë: p.sh. i kemi testuar të tri funksionalitetet, kemi kontrolluar faqet në
+  360 px dhe 1000 px, kemi lexuar dhe kuptuar çdo funksion JavaScript, kemi ndryshuar ... ].

@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Të gjitha njoftimet në MerrJep: kërko sipas titullit, filtro sipas kategorisë dhe ruaj të preferuarat.">
+  <title>Njoftimet – MerrJep</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="logo" aria-label="MerrJep – Kryefaqja">MerrJep<span class="logo__dot"></span></a>
+
+      <form class="search-bar header__search" action="katalogu.html" method="get" role="search">
+        <label for="header-search" class="visually-hidden">Kërko njoftime</label>
+        <input id="header-search" class="search-bar__input" type="search" name="q" placeholder="Kërko produkte, marka, kategori...">
+        <button type="submit" class="search-bar__button" aria-label="Kërko">
+          <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+      </form>
+
+      <nav class="header__menu" aria-label="Menyja kryesore">
+        <ul>
+        <li><a href="index.html">Kryefaqja</a></li>
+        <li><a href="katalogu.html" aria-current="page">Njoftimet</a></li>
+        <li><a href="kontakti.html">Kontakti</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#te-ruajturat" class="header__icon-link" aria-label="Njoftimet e ruajtura">
+          <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg>
+          <span class="header__badge" id="fav-badge" hidden>0</span>
+        </a>
+        <a href="kontakti.html#formulari" class="btn btn--primary btn--pill header__post" aria-label="Posto Njoftim">
+          <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          <span>Posto Njoftim</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Kryefaqja</a> <span aria-hidden="true">›</span> <span>Njoftimet</span></p>
+        <h1>Të gjitha njoftimet</h1>
+        <p class="page-head__intro">Kërko sipas titullit, zgjidh një kategori dhe ruaj njoftimet që të pëlqejnë me ♡.</p>
+      </div>
+    </section>
+
+    <section class="container catalog" aria-label="Kërkimi dhe njoftimet">
+      <form class="card catalog__toolbar" id="search-form" role="search">
+        <div class="form-field catalog__search">
+          <label class="form-label" for="search-input">Kërko sipas titullit</label>
+          <input class="form-input" id="search-input" name="q" type="search" placeholder="p.sh. Samsung, Golf, apartament...">
+        </div>
+        <fieldset class="catalog__filters">
+          <legend class="form-label">Kategoria</legend>
+          <div class="catalog__pills">
+              <button type="button" class="pill pill--active" data-category="te-gjitha" aria-pressed="true">Të gjitha</button>
+              <button type="button" class="pill" data-category="elektronike" aria-pressed="false">Elektronikë</button>
+              <button type="button" class="pill" data-category="makina" aria-pressed="false">Makina</button>
+              <button type="button" class="pill" data-category="prona" aria-pressed="false">Prona</button>
+              <button type="button" class="pill" data-category="mobilje" aria-pressed="false">Mobilje</button>
+              <button type="button" class="pill" data-category="veshje" aria-pressed="false">Veshje</button>
+              <button type="button" class="pill" data-category="sport" aria-pressed="false">Sport &amp; Hobi</button>
+              <button type="button" class="pill" data-category="kafshe" aria-pressed="false">Kafshë</button>
+          </div>
+        </fieldset>
+      </form>
+
+      <div class="catalog__layout">
+        <div class="catalog__results">
+          <h2 class="visually-hidden">Rezultatet</h2>
+          <div class="catalog__results-head">
+            <p class="catalog__count" id="results-count" aria-live="polite"><strong>12</strong> njoftime</p>
+            <button type="button" class="btn btn--outline btn--sm js-show-all">Shfaq të gjitha</button>
+          </div>
+
+          <div class="listing-grid" id="listing-grid">
+            <article class="listing-card" data-id="31" data-category="elektronike">
+              <div class="listing-card__image">
+                <img src="images/samsung-s24-ultra.jpg" alt="Telefoni Samsung Galaxy S24 nga pas, me kamerat e tij" width="720" height="540" loading="lazy">
+                <span class="listing-card__badge badge badge--premium">Premium</span>
+                <button type="button" class="favorite-button" data-id="31" aria-pressed="false" aria-label="Ruaj njoftimin">
+                  <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg>
+                </button>
+              </div>
+              <div class="listing-card__body">
+                <h3 class="listing-card__title">Samsung Galaxy S24 Ultra 256GB, Titanium Gray</h3>
+                <div class="listing-card__price-row">
+                  <p class="listing-card__price">1,050 € <s>1,299 €</s></p>
+                  <span class="listing-card__rating" aria-label="Vlerësimi 4.9 nga 5"><svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></svg>4.9</span>
+                </div>
+                <p class="listing-card__text">I ri dhe i pahapur, 12GB RAM, kamerë 200 MP dhe S Pen. Me faturë dhe garanci nga dyqani.</p>
+                <p class="listing-card__meta">
+                  <span class="listing-card__city"><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Prishtinë</span>
+                  <span class="listing-card__time">7 orë</span>
+                </p>
+              </div>
+            </article>
+            <article class="listing-card" data-id="55" data-category="elektronike">
+              <div class="listing-card__image">
+                <img src="images/macbook-pro-14.jpg" alt="Laptop MacBook Pro 14 inç ngjyrë argjendi, i hapur" width="720" height="540" loading="lazy">
+                <span class="listing-card__badge badge badge--premium">Premium</span>
+                <button type="button" class="favorite-button" data-id="55" aria-pressed="false" aria-label="Ruaj njoftimin">
+                  <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg>
+                </button>
+              </div>
+              <div class="listing-card__body">
+                <h3 class="listing-card__title">MacBook Pro 14" M3, 16GB RAM, 512GB SSD</h3>
+                <div class="listing-card__price-row">
+                  <p class="listing-card__price">1,750 €</p>
+                  <span class="listing-card__rating" aria-label="Vlerësimi 4.9 nga 5"><svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></svg>4.9</span>
+                </div>
+                <p class="listing-card__text">Çipi M3, ekran Liquid Retina XDR dhe bateri deri në 22 orë. I pahapur, me garanci një vit.</p>
+                <p class="listing-card__meta">
+                  <span class="listing-card__city"><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Shkodër</span>
+                  <span class="listing-card__time">11 orë</span>
+                </p>
+              </div>
+            </article>
+            <article class="listing-card" data-id="69" data-category="elektronike">
+              <div class="listing-card__image">
+                <img src="images/nintendo-switch-oled.jpg" alt="Konsola Nintendo Switch OLED me kontrollerët anash" width="720" height="540" loading="lazy">
+                <button type="button" class="favorite-button" data-id="69" aria-pressed="false" aria-label="Ruaj njoftimin">
+                  <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg>
+                </button>
+              </div>
+              <div class="listing-card__body">
+                <h3 class="listing-card__title">Nintendo Switch OLED + 2 lojëra</h3>
+                <div class="listing-card__price-row">
+                  <p class="listing-card__price">280 €</p>
+                  <span class="listing-card__rating" aria-label="Vlerësimi 4.7 nga 5"><svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></svg>4.7</span>
+                </div>
+                <p class="listing-card__text">Ekran 7" OLED, me Mario Kart 8 Deluxe dhe Zelda. Luhet në televizor ose kudo në lëvizje.</p>
+                <p class="listing-card__meta">
+                  <span class="listing-card__city"><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Mitrovicë</span>
+                  <span class="listing-card__time">2 ditë</span>
+                </p>
+              </div>
+            </article>
+            <article class="listing-card" data-id="78" data-category="makina">
+              <div class="listing-card__image">
+                <img src="images/mercedes-c220.jpg" alt="Mercedes-Benz C-Class i bardhë i parë nga përpara" width="720" height="540" loading="lazy">
+                <span class="listing-card__badge badge badge--premium">Premium</span>
+                <button type="button" class="favorite-button" data-id="78" aria-pressed="false" aria-label="Ruaj njoftimin">
+                  <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg>
+                </button>
+              </div>
+              <div class="listing-card__body">
+                <h3 class="listing-card__title">Mercedes-Benz C 220 d 2015, Avantgarde, automatik</h3>
+                <div class="listing-card__price-row">
+                  <p class="listing-card__price">16,500 €</p>
+                  <span class="listing-card__rating" aria-label="Vlerësimi 4.7 nga 5"><svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></svg>4.7</span>
+                </div>
+                <p class="listing-card__text">Navigacion, kamerë mbrapa dhe sedilje me ngrohje. 142.000 km, të gjitha servisimet në libër.</p>
+                <p class="listing-card__meta">
+                  <span class="listing-card__city"><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Ferizaj</span>
+                  <span class="listing-card__time">1 ditë</span>
+                </p>
+              </div>
+            </article>
+            <article class="listing-card" data-id="77" data-category="makina">
+              <div class="listing-card__image">
+                <img src="images/vw-golf-7.jpg" alt="Volkswagen Golf 7 ngjyrë blu e errët i parkuar" width="720" height="540" loading="lazy">
+                <button type="button" class="favorite-button" data-id="77" aria-pressed="false" aria-label="Ruaj njoftimin">
+                  <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg>
+                </button>
+              </div>
+              <div class="listing-card__body">
+                <h3 class="listing-card__title">Volkswagen Golf 7 1.6 TDI 2016, Highline</h3>
+                <div class="listing-card__price-row">
+                  <p class="listing-card__price">10,900 €</p>
+                  <span class="listing-card__rating" aria-label="Vlerësimi 4.5 nga 5"><svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></svg>4.5</span>
+                </div>
+                <p class="listing-card__text">Naftë, 110 kuaj, kambio manuale. 168.000 km reale, pa aksidente dhe me regjistrim deri në 2027.</p>
+                <p class="listing-card__meta">
+                  <span class="listing-card__city"><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Ferizaj</span>
+                  <span class="listing-card__time">1 ditë</span>
+                </p>
+              </div>
+            </article>
+            <article class="listing-card" data-id="89" data-category="prona">
+              <div class="listing-card__image">
+                <img src="images/apartament-tirane.jpg" alt="Dhomë ndenjeje e ndriçuar me divan dhe dritare të mëdha" width="720" height="540" loading="lazy">
+                <button type="button" class="favorite-button" data-id="89" aria-pressed="false" aria-label="Ruaj njoftimin">
+                  <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg>
+                </button>
+              </div>
+              <div class="listing-card__body">
+                <h3 class="listing-card__title">Apartament 2+1, 105 m², Tiranë, Komuna e Parisit</h3>
+                <div class="listing-card__price-row">
+                  <p class="listing-card__price">135,000 €</p>
+                  <span class="listing-card__rating" aria-label="Vlerësimi 4.6 nga 5"><svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></svg>4.6</span>
+                </div>
+                <p class="listing-card__text">Kati i pestë me ashensor, dy banjo dhe ballkon i madh me pamje nga parku. Hipotekë e rregullt.</p>
+                <p class="listing-card__meta">
+                  <span class="listing-card__city"><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Tiranë</span>
+                  <span class="listing-card__time">2 ditë</span>
+                </p>
+              </div>
+            </article>
+            <article class="listing-card" data-id="94" data-category="prona">
+              <div class="listing-card__image">
+                <img src="images/garsoniere-qira.jpg" alt="Garsonierë e vogël e mobiluar me krevat dhe kuzhinë" width="720" height="540" loading="lazy">
+                <span class="listing-card__badge badge badge--amber">Si i Ri</span>
+                <button type="button" class="favorite-button" data-id="94" aria-pressed="false" aria-label="Ruaj njoftimin">
+                  <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg>
+                </button>
+              </div>
+              <div class="listing-card__body">
+                <h3 class="listing-card__title">Garsonierë me qira 38 m², Prishtinë Qendër</h3>
+                <div class="listing-card__price-row">
+                  <p class="listing-card__price">280 € <small>/muaj</small></p>
+                  <span class="listing-card__rating" aria-label="Vlerësimi 4.3 nga 5"><svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></svg>4.3</span>
+                </div>
+                <p class="listing-card__text">E mobiluar, për student ose çift. Interneti dhe ngrohja përfshihen në çmimin mujor.</p>
+                <p class="listing-card__meta">
+                  <span class="listing-card__city"><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Prishtinë</span>
+                  <span class="listing-card__time">1 ditë</span>
+                </p>
+              </div>
+            </article>
+            <article class="listing-card" data-id="106" data-category="mobilje">
+              <div class="listing-card__image">
+                <img src="images/karrige-zyre.jpg" alt="Karrige zyre e zezë ergonomike me rrota" width="720" height="540" loading="lazy">
+                <span class="listing-card__badge badge badge--green">I Ri</span>
+                <button type="button" class="favorite-button" data-id="106" aria-pressed="false" aria-label="Ruaj njoftimin">
+                  <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg>
+                </button>
+              </div>
+              <div class="listing-card__body">
+                <h3 class="listing-card__title">Karrige zyre ergonomike me mbështetëse koke</h3>
+                <div class="listing-card__price-row">
+                  <p class="listing-card__price">120 €</p>
+                  <span class="listing-card__rating" aria-label="Vlerësimi 4.6 nga 5"><svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></svg>4.6</span>
+                </div>
+                <p class="listing-card__text">Rrjetë që ajroset, mbështetëse për mesin dhe krahë të rregullueshëm, për punë nga shtëpia.</p>
+                <p class="listing-card__meta">
+                  <span class="listing-card__city"><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Prizren</span>
+                  <span class="listing-card__time">1 ditë</span>
+                </p>
+              </div>
+            </article>
+            <article class="listing-card" data-id="112" data-category="mobilje">
+              <div class="listing-card__image">
+                <img src="images/llambe-dyshemeje.jpg" alt="Llambë dyshemeje dhe llambë tavoline të ndezura" width="720" height="540" loading="lazy">
+                <span class="listing-card__badge badge badge--green">I Ri</span>
+                <button type="button" class="favorite-button" data-id="112" aria-pressed="false" aria-label="Ruaj njoftimin">
+                  <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg>
+                </button>
+              </div>
+              <div class="listing-card__body">
+                <h3 class="listing-card__title">Llambë dyshemeje me dritë të ngrohtë, stil skandinav</h3>
+                <div class="listing-card__price-row">
+                  <p class="listing-card__price">35 €</p>
+                  <span class="listing-card__rating" aria-label="Vlerësimi 4.3 nga 5"><svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></svg>4.3</span>
+                </div>
+                <p class="listing-card__text">Këmbë druri dhe abazhur pëlhure, 150 cm e lartë. Krijon atmosferë të ngrohtë në sallon.</p>
+                <p class="listing-card__meta">
+                  <span class="listing-card__city"><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Prizren</span>
+                  <span class="listing-card__time">6 ditë</span>
+                </p>
+              </div>
+            </article>
+            <article class="listing-card" data-id="99" data-category="veshje">
+              <div class="listing-card__image">
+                <img src="images/nike-air-max-90.jpg" alt="Atlete Nike Air Max 90 të bardha" width="720" height="540" loading="lazy">
+                <span class="listing-card__badge badge badge--amber">Si i Ri</span>
+                <button type="button" class="favorite-button" data-id="99" aria-pressed="false" aria-label="Ruaj njoftimin">
+                  <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg>
+                </button>
+              </div>
+              <div class="listing-card__body">
+                <h3 class="listing-card__title">Nike Air Max 90, të bardha, numri 43</h3>
+                <div class="listing-card__price-row">
+                  <p class="listing-card__price">85 €</p>
+                  <span class="listing-card__rating" aria-label="Vlerësimi 4.7 nga 5"><svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></svg>4.7</span>
+                </div>
+                <p class="listing-card__text">Atlete origjinale, të veshura vetëm dy herë. Shumë komode dhe vijnë me kutinë origjinale.</p>
+                <p class="listing-card__meta">
+                  <span class="listing-card__city"><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Shkup</span>
+                  <span class="listing-card__time">2 ditë</span>
+                </p>
+              </div>
+            </article>
+            <article class="listing-card" data-id="114" data-category="sport">
+              <div class="listing-card__image">
+                <img src="images/giant-talon.jpg" alt="Çiklist me biçikletë mali në një shteg malor" width="720" height="540" loading="lazy">
+                <button type="button" class="favorite-button" data-id="114" aria-pressed="false" aria-label="Ruaj njoftimin">
+                  <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg>
+                </button>
+              </div>
+              <div class="listing-card__body">
+                <h3 class="listing-card__title">Biçikletë mali Giant Talon 3, rrota 29"</h3>
+                <div class="listing-card__price-row">
+                  <p class="listing-card__price">450 €</p>
+                  <span class="listing-card__rating" aria-label="Vlerësimi 4.6 nga 5"><svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></svg>4.6</span>
+                </div>
+                <p class="listing-card__text">Kornizë alumini (M), frena hidraulike me disk dhe amortizator. E servisuar para dy javësh.</p>
+                <p class="listing-card__meta">
+                  <span class="listing-card__city"><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Shkup</span>
+                  <span class="listing-card__time">2 ditë</span>
+                </p>
+              </div>
+            </article>
+            <article class="listing-card" data-id="128" data-category="kafshe">
+              <div class="listing-card__image">
+                <img src="images/mace-britanike.jpg" alt="Mace britanike gri me sy portokalli" width="720" height="540" loading="lazy">
+                <button type="button" class="favorite-button" data-id="128" aria-pressed="false" aria-label="Ruaj njoftimin">
+                  <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg>
+                </button>
+              </div>
+              <div class="listing-card__body">
+                <h3 class="listing-card__title">Mace britanike me qime të shkurtra, 4 muajshe</h3>
+                <div class="listing-card__price-row">
+                  <p class="listing-card__price">200 €</p>
+                  <span class="listing-card__rating" aria-label="Vlerësimi 4.6 nga 5"><svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></svg>4.6</span>
+                </div>
+                <p class="listing-card__text">E qetë dhe e dashur, e vaksinuar dhe e mësuar me tualetin. Çmimi është i diskutueshëm.</p>
+                <p class="listing-card__meta">
+                  <span class="listing-card__city"><svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Mitrovicë</span>
+                  <span class="listing-card__time">3 ditë</span>
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="empty-state" id="no-results" hidden>
+            <span class="empty-state__icon"><svg class="icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+            <h2>Nuk u gjet asnjë njoftim</h2>
+            <p>Asnjë njoftim nuk përputhet me kërkimin ose kategorinë e zgjedhur. Provo një fjalë tjetër.</p>
+            <button type="button" class="btn btn--primary js-show-all">Shfaq të gjitha njoftimet</button>
+          </div>
+        </div>
+
+        <aside class="card favorites" id="te-ruajturat" aria-labelledby="favorites-title">
+          <h2 id="favorites-title">Të ruajturat <span class="favorites__count" id="fav-count">0</span></h2>
+          <p class="favorites__hint">Kliko ♡ te një njoftim për ta shtuar ose hequr nga lista.</p>
+          <p class="favorites__empty" id="fav-empty">Nuk keni ruajtur asnjë njoftim ende.</p>
+          <ul class="favorites__list" id="fav-list"></ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <section class="footer__brand" aria-label="Rreth MerrJep">
+        <a href="index.html" class="logo logo--light">MerrJep</a>
+        <p>Platforma e reklamave të klasifikuara. Shit &amp; blej shpejt, lehtë dhe falas.</p>
+        <div class="footer__apps">
+          <a class="footer__app" href="https://www.apple.com/app-store/" target="_blank" rel="noopener">
+            <svg class="icon" width="26" height="26" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.9-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.2.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6 0 0-2.5-1-2.5-3.8ZM14.2 5.8c.6-.8 1.1-1.8 1-2.8-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.7-1 2.7 1 .1 2-.5 2.7-1.3Z"/></svg>
+            <span><small>Shkarko nga</small>App Store</span>
+          </a>
+          <a class="footer__app" href="https://play.google.com/store" target="_blank" rel="noopener">
+            <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16l13-8Z"/></svg>
+            <span><small>Shkarko nga</small>Google Play</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="footer__column">
+        <h2 class="footer__title">Faqet</h2>
+        <ul>
+          <li><a href="index.html">Kryefaqja</a></li>
+          <li><a href="katalogu.html">Njoftimet</a></li>
+          <li><a href="kontakti.html">Kontakti</a></li>
+          <li><a href="kontakti.html#formulari">Posto njoftim</a></li>
+        </ul>
+      </section>
+
+      <section class="footer__column">
+        <h2 class="footer__title">Kategoritë</h2>
+        <ul>
+          <li><a href="katalogu.html?kategoria=makina">Makina</a></li>
+          <li><a href="katalogu.html?kategoria=prona">Prona</a></li>
+          <li><a href="katalogu.html?kategoria=elektronike">Elektronikë</a></li>
+          <li><a href="katalogu.html?kategoria=veshje">Veshje</a></li>
+        </ul>
+      </section>
+
+      <section class="footer__column">
+        <h2 class="footer__title">Na kontaktoni</h2>
+        <ul>
+          <li><a href="mailto:info@merrjep.example">info@merrjep.example</a></li>
+          <li><a href="tel:+38338000000">+383 38 000 000</a></li>
+          <li>Prishtinë, Kosovë</li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© 2026 MerrJep. Projekt studentor për lëndën “Programimi në WWW” – njoftimet, çmimet dhe statistikat janë demonstruese.</p>
+    </div>
+  </footer>
+</body>
+</html>
