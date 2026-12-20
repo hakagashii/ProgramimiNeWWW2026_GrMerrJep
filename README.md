@@ -36,10 +36,12 @@ ProgramimiNeWWW2026_GrMerrJep/
 ├── index.html       Ballina: hero me kërkim, kategoritë, njoftimet premium dhe të fundit
 ├── katalogu.html    Përmbajtja kryesore: 12 njoftime, kërkimi, filtrat dhe të ruajturat
 ├── kontakti.html    Kontakti: informacionet dhe formulari interaktiv
+├── njoftimi.html    Faqja e një njoftimi (hapet me klikim mbi kartelë, p.sh. njoftimi.html?id=31)
 ├── css/
 │   └── style.css    Të gjitha stilet (Flexbox + Grid, media queries për telefon/tablet/desktop)
 ├── js/
-│   └── script.js    Tri funksionalitetet JavaScript (A, B, C)
+│   ├── script.js    Tri funksionalitetet JavaScript (A, B, C)
+│   └── njoftimi.js  Të dhënat e njoftimeve dhe shfaqja e faqes së një njoftimi
 ├── images/          Fotot e njoftimeve (shih "Burimet dhe licencat") dhe favicon-i
 └── README.md
 ```
@@ -77,6 +79,12 @@ Të gjitha janë te `js/script.js`; çdo funksion niset vetëm në faqen ku gjen
 - **Numëruesi** përditësohet në panel dhe te zemra në header.
 - Kur lista është bosh shfaqet mesazhi "Nuk keni ruajtur asnjë njoftim ende".
 - Lista mbahet vetëm sa është faqja e hapur (pa `localStorage`).
+
+### Faqja e njoftimit – `js/njoftimi.js` (njoftimi.html)
+
+Klikimi mbi një kartelë hap `njoftimi.html?id=...`. Skripti lexon `id`-në me `URLSearchParams`, gjen njoftimin te objekti
+`LISTINGS` dhe plotëson foton, çmimin (me zbritjen në %), detajet, përshkrimin dhe shitësin. Për një `id` të panjohur
+shfaqet mesazhi "Njoftimi nuk u gjet". Kjo faqe është shtesë dhe nuk është pjesë e tri funksionaliteteve të kërkuara.
 
 ## Përshtatja (responsive) dhe aksesueshmëria
 

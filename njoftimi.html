@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Detajet e njoftimit në MerrJep: foto, çmimi, përshkrimi dhe shitësi.">
+  <title>Njoftimi – MerrJep</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+  <script src="js/njoftimi.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="logo" aria-label="MerrJep – Kryefaqja">MerrJep<span class="logo__dot"></span></a>
+
+      <form class="search-bar header__search" action="katalogu.html" method="get" role="search">
+        <label for="header-search" class="visually-hidden">Kërko njoftime</label>
+        <input id="header-search" class="search-bar__input" type="search" name="q" placeholder="Kërko produkte, marka, kategori...">
+        <button type="submit" class="search-bar__button" aria-label="Kërko">
+          <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+      </form>
+
+      <nav class="header__menu" aria-label="Menyja kryesore">
+        <ul>
+        <li><a href="index.html">Kryefaqja</a></li>
+        <li><a href="katalogu.html" aria-current="page">Njoftimet</a></li>
+        <li><a href="kontakti.html">Kontakti</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="katalogu.html#te-ruajturat" class="header__icon-link" aria-label="Njoftimet e ruajtura">
+          <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg>
+          <span class="header__badge" id="fav-badge" hidden>0</span>
+        </a>
+        <a href="kontakti.html#formulari" class="btn btn--primary btn--pill header__post" aria-label="Posto Njoftim">
+          <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          <span>Posto Njoftim</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head page-head--compact">
+      <div class="container">
+        <p class="breadcrumb">
+          <a href="index.html">Kryefaqja</a> <span aria-hidden="true">›</span>
+          <a href="katalogu.html">Njoftimet</a> <span aria-hidden="true">›</span>
+          <a href="katalogu.html" id="listing-category">Kategoria</a>
+        </p>
+      </div>
+    </section>
+
+    <div class="container listing-detail">
+      <!-- Shfaqet kur id-ja në adresë nuk i përket asnjë njoftimi -->
+      <section class="empty-state" id="listing-not-found" hidden>
+        <span class="empty-state__icon"><svg class="icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+        <h1>Njoftimi nuk u gjet</h1>
+        <p>Linku mund të jetë i pasaktë. Zgjidhni një njoftim nga lista.</p>
+        <a href="katalogu.html" class="btn btn--primary">Shiko njoftimet</a>
+      </section>
+
+      <article id="listing-detail">
+        <div class="listing-detail__top">
+          <figure class="listing-detail__image">
+            <img id="listing-image" src="images/samsung-s24-ultra.jpg" alt="" width="720" height="540">
+            <span class="listing-detail__badge badge" id="listing-badge" hidden></span>
+          </figure>
+
+          <div class="listing-detail__side">
+            <section class="card listing-summary" aria-label="Përmbledhja e njoftimit">
+              <h1 class="listing-summary__title" id="listing-title">Njoftimi</h1>
+              <div class="listing-summary__status">
+                <span class="listing-summary__rating"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></svg> <strong id="listing-rating">–</strong></span>
+                <span class="listing-summary__stock">Në stok</span>
+              </div>
+              <ul class="listing-summary__meta">
+                <li><svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg><span id="listing-location">–</span></li>
+                <li><span id="listing-time">–</span></li>
+                <li><span id="listing-views">–</span></li>
+              </ul>
+            </section>
+
+            <section class="card price-card" aria-label="Çmimi">
+              <p class="price-card__prices">
+                <span class="price-card__price" id="listing-price">–</span>
+                <s class="price-card__old" id="listing-old-price" hidden></s>
+                <span class="price-card__discount" id="listing-discount" hidden></span>
+              </p>
+              <p class="price-card__note" id="listing-negotiable">Çmim fiks</p>
+              <div class="price-card__actions">
+                <a href="kontakti.html#formulari" class="btn btn--primary btn--lg"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg> Kontakto Shitësin</a>
+                <a href="katalogu.html" class="btn btn--outline">Kthehu te njoftimet</a>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <div class="listing-detail__bottom">
+          <section class="card details-card" aria-labelledby="details-title">
+            <h2 class="details-card__title" id="details-title">Detajet e Njoftimit</h2>
+            <dl class="details-table" id="listing-details"></dl>
+
+            <h2 class="details-card__subtitle">Përshkrimi</h2>
+            <div class="details-card__description" id="listing-description"></div>
+          </section>
+
+          <section class="card seller-card" aria-labelledby="seller-title">
+            <h2 class="seller-card__title" id="seller-title">Shitësi</h2>
+            <div class="seller-card__person">
+              <span class="seller-card__avatar" id="seller-avatar" aria-hidden="true">M</span>
+              <div>
+                <p class="seller-card__name" id="seller-name">–</p>
+                <p class="seller-card__type" id="seller-type">–</p>
+              </div>
+            </div>
+            <p class="seller-card__location"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg><span id="seller-location">–</span></p>
+          </section>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <section class="footer__brand" aria-label="Rreth MerrJep">
+        <a href="index.html" class="logo logo--light">MerrJep</a>
+        <p>Platforma e reklamave të klasifikuara. Shit &amp; blej shpejt, lehtë dhe falas.</p>
+        <div class="footer__apps">
+          <a class="footer__app" href="https://www.apple.com/app-store/" target="_blank" rel="noopener">
+            <svg class="icon" width="26" height="26" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.9-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.2.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6 0 0-2.5-1-2.5-3.8ZM14.2 5.8c.6-.8 1.1-1.8 1-2.8-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.7-1 2.7 1 .1 2-.5 2.7-1.3Z"/></svg>
+            <span><small>Shkarko nga</small>App Store</span>
+          </a>
+          <a class="footer__app" href="https://play.google.com/store" target="_blank" rel="noopener">
+            <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16l13-8Z"/></svg>
+            <span><small>Shkarko nga</small>Google Play</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="footer__column">
+        <h2 class="footer__title">Faqet</h2>
+        <ul>
+          <li><a href="index.html">Kryefaqja</a></li>
+          <li><a href="katalogu.html">Njoftimet</a></li>
+          <li><a href="kontakti.html">Kontakti</a></li>
+          <li><a href="kontakti.html#formulari">Posto njoftim</a></li>
+        </ul>
+      </section>
+
+      <section class="footer__column">
+        <h2 class="footer__title">Kategoritë</h2>
+        <ul>
+          <li><a href="katalogu.html?kategoria=makina">Makina</a></li>
+          <li><a href="katalogu.html?kategoria=prona">Prona</a></li>
+          <li><a href="katalogu.html?kategoria=elektronike">Elektronikë</a></li>
+          <li><a href="katalogu.html?kategoria=veshje">Veshje</a></li>
+        </ul>
+      </section>
+
+      <section class="footer__column">
+        <h2 class="footer__title">Na kontaktoni</h2>
+        <ul>
+          <li><a href="mailto:info@merrjep.example">info@merrjep.example</a></li>
+          <li><a href="tel:+38338000000">+383 38 000 000</a></li>
+          <li>Prishtinë, Kosovë</li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© 2026 MerrJep. Projekt studentor për lëndën “Programimi në WWW” – njoftimet, çmimet dhe statistikat janë demonstruese.</p>
+    </div>
+  </footer>
+</body>
+</html>
