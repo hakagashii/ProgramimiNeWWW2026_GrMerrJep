@@ -186,8 +186,8 @@ përndryshe nuk janë ndryshuar. Përdoren vetëm për të ilustruar njoftimet d
 - **Mjeti:** Claude Code (Anthropic).
 - **Ku është përdorur:** për asistim në shkrimin e kodit, `css/style.css`,
   `js/script.js` si dhe me kontrollu që projekti përmban të gjitha kërkesat e profesorit. 
-- **Çfarë kemi verifikuar ose ndryshuar:** [e kemi testuar faqen në gjerësi 360 px dhe 1000 px (pa lëvizje horizontale)
+- **Çfarë kemi verifikuar ose ndryshuar:** E kemi testuar faqen në gjerësi 360 px dhe 1000 px (pa lëvizje horizontale)
   dhe kemi provuar: kërkimin dhe filtrat e kategorive (edhe mesazhin kur s'ka rezultate), formularin e kontaktit me
   fusha bosh dhe të plotësuara, të preferuarat me ♡ (shtimin dhe heqjen), hapjen e njoftimeve me klikim,
   regjistrimin dhe hyrjen, si dhe menynë mes faqeve. Gjatë provave vumë re se teksti te kërkimi nuk shihej dhe se
-  njoftimet nuk hapeshin, dhe e bëmë rregullimin e tyre].
+  njoftimet nuk hapeshin, dhe e bëmë rregullimin e tyre.
