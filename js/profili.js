@@ -180,25 +180,6 @@ const SELLERS = {
       }
     ]
   },
-  "drita-leka": {
-    "name": "Drita Leka",
-    "type": "privat",
-    "verified": true,
-    "city": "Tetovë",
-    "area": "Qendër",
-    "memberSince": "2021-11-23",
-    "bio": "Shes gjëra në gjendje shumë të mirë, gjithçka e ruajtur.",
-    "sales": 28,
-    "followers": 35,
-    "ratingBreakdown": {
-      "5": 19,
-      "4": 2,
-      "3": 0,
-      "2": 0,
-      "1": 0
-    },
-    "reviews": []
-  },
   "techstore-tirana": {
     "name": "TechStore Tirana",
     "type": "biznes",
@@ -230,25 +211,6 @@ const SELLERS = {
         "text": "Telefoni ishte siç u përshkrua. Dorëzimi vonoi një ditë, por komunikimi ishte i mirë."
       }
     ]
-  },
-  "valon-berisha": {
-    "name": "Valon Berisha",
-    "type": "privat",
-    "verified": false,
-    "city": "Pejë",
-    "area": "Qendër",
-    "memberSince": "2023-05-19",
-    "bio": "",
-    "sales": 11,
-    "followers": 14,
-    "ratingBreakdown": {
-      "5": 7,
-      "4": 1,
-      "3": 0,
-      "2": 0,
-      "1": 0
-    },
-    "reviews": []
   },
   "klea-dervishi": {
     "name": "Klea Dervishi",
@@ -288,58 +250,6 @@ const SELLERS = {
     },
     "reviews": []
   },
-  "elira-hoxha": {
-    "name": "Elira Hoxha",
-    "type": "privat",
-    "verified": false,
-    "city": "Durrës",
-    "area": "Plazh",
-    "memberSince": "2022-06-20",
-    "bio": "Shes gjërat që nuk i përdor më. Gjithçka e ruajtur me kujdes.",
-    "sales": 23,
-    "followers": 41,
-    "ratingBreakdown": {
-      "5": 14,
-      "4": 3,
-      "3": 1,
-      "2": 0,
-      "1": 0
-    },
-    "reviews": [
-      {
-        "author": "Klajdi Musta",
-        "date": "2026-08-30",
-        "rating": 5,
-        "text": "Telefon në gjendje perfekte, shitëse shumë korrekte."
-      }
-    ]
-  },
-  "dren-morina": {
-    "name": "Dren Morina",
-    "type": "privat",
-    "verified": true,
-    "city": "Prishtinë",
-    "area": "Dardania",
-    "memberSince": "2021-04-05",
-    "bio": "Entuziast i teknologjisë. Shes vetëm produkte origjinale.",
-    "sales": 56,
-    "followers": 120,
-    "ratingBreakdown": {
-      "5": 33,
-      "4": 6,
-      "3": 2,
-      "2": 0,
-      "1": 0
-    },
-    "reviews": [
-      {
-        "author": "Besart Krasniqi",
-        "date": "2026-10-11",
-        "rating": 5,
-        "text": "iPhone-i ishte i ri, i paketuar. U takuam në qendër të Prishtinës, gjithçka në rregull."
-      }
-    ]
-  },
   "arta-berisha": {
     "name": "Arta Berisha",
     "type": "privat",
@@ -365,70 +275,6 @@ const SELLERS = {
         "text": "Biçikleta ishte siç në foto. Shitëse e sjellshme."
       }
     ]
-  },
-  "ana-lika": {
-    "name": "Ana Lika",
-    "type": "privat",
-    "verified": true,
-    "city": "Tiranë",
-    "area": "Astir",
-    "memberSince": "2020-12-01",
-    "bio": "Po zbraz shtëpinë – mobilje dhe veshje në gjendje shumë të mirë.",
-    "sales": 64,
-    "followers": 73,
-    "ratingBreakdown": {
-      "5": 39,
-      "4": 4,
-      "3": 1,
-      "2": 0,
-      "1": 0
-    },
-    "reviews": [
-      {
-        "author": "Gentiana Rama",
-        "date": "2026-11-20",
-        "rating": 5,
-        "text": "Çanta ishte origjinale me faturë, siç u tha. Shumë e kënaqur!"
-      }
-    ]
-  },
-  "gent-marku": {
-    "name": "Gent Marku",
-    "type": "privat",
-    "verified": false,
-    "city": "Fier",
-    "area": "Qendër",
-    "memberSince": "2022-03-15",
-    "bio": "Shes teknologji dhe gjëra personale.",
-    "sales": 17,
-    "followers": 21,
-    "ratingBreakdown": {
-      "5": 10,
-      "4": 3,
-      "3": 1,
-      "2": 0,
-      "1": 0
-    },
-    "reviews": []
-  },
-  "blerim-krasniqi": {
-    "name": "Blerim Krasniqi",
-    "type": "privat",
-    "verified": false,
-    "city": "Elbasan",
-    "area": "Qendër",
-    "memberSince": "2024-01-09",
-    "bio": "",
-    "sales": 6,
-    "followers": 9,
-    "ratingBreakdown": {
-      "5": 4,
-      "4": 1,
-      "3": 1,
-      "2": 0,
-      "1": 0
-    },
-    "reviews": []
   },
   "libraria-shkronja": {
     "name": "Libraria Shkronja",
@@ -479,32 +325,6 @@ const SELLERS = {
         "date": "2026-10-05",
         "rating": 5,
         "text": "Fidanët zunë të gjithë, cilësi shumë e mirë."
-      }
-    ]
-  },
-  "servis-express": {
-    "name": "Servis Express",
-    "type": "biznes",
-    "verified": true,
-    "city": "Prishtinë",
-    "area": "Ulpianë",
-    "memberSince": "2020-01-20",
-    "bio": "Riparime telefonash, transport mobiljesh dhe pastrim profesional.",
-    "sales": 1120,
-    "followers": 1210,
-    "ratingBreakdown": {
-      "5": 260,
-      "4": 38,
-      "3": 9,
-      "2": 3,
-      "1": 4
-    },
-    "reviews": [
-      {
-        "author": "Jeta Hasani",
-        "date": "2026-12-01",
-        "rating": 5,
-        "text": "Ma ndërruan ekranin brenda një ore. Shumë korrektë."
       }
     ]
   }

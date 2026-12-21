@@ -233,8 +233,8 @@ function showUserListings() {
     listings.slice(-5).forEach(function (listing) {
       recentGrid.insertBefore(createListingCard(listing, false), recentGrid.firstChild);
     });
-    // Ballina mbetet me 12 kartela
-    while (recentGrid.children.length > 12) {
+    // Ballina mbetet me 6 kartela
+    while (recentGrid.children.length > 6) {
       recentGrid.lastElementChild.remove();
     }
   }
