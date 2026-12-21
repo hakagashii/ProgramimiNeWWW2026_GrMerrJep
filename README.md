@@ -131,12 +131,13 @@ edhe pas rifreskimit. Funksionet e përbashkëta për këtë janë te `js/llogar
 
 | Pjesa | Kush e punoi | Commit-et përkatëse |
 | --- | --- | --- |
-| index.html (ballina) | [Anduena Zogaj] | `096820f`, `a770c79` |
-| katalogu.html + funksionaliteti A (kërkimi/filtrimi) | [Haka Gashi] | `096820f` |
-| kontakti.html + funksionaliteti B (formulari) | [Punë e përbashkët] | `096820f` |
-| Funksionaliteti C (të preferuarat) | [Blearta Kodraliu] | `096820f` |
+| index.html (ballina) | Anduena Zogaj| `096820f`, `a770c79` |
+| katalogu.html + funksionaliteti A (kërkimi/filtrimi) | Haka Gashi | `096820f` |
+| kontakti.html + funksionaliteti B (formulari) | Punë e përbashkët | `096820f` |
+| Funksionaliteti C (të preferuarat) | Haka Gashi | `096820f` |
 | css/style.css (pamja dhe responsive) | Punë e përbashkët | `096820f`, `b59ae41`, `a770c79` |
-| Faqet shtesë (njoftimi, profili, punë, posto, hyrja) | [Blearta Kodraliu] | `b9627eb`, `a770c79`, `5bec025` |
+| Faqet shtesë (njoftimi, profili, punë, posto, hyrja) | Blearta Kodraliu | `b9627eb`, `a770c79`, `5bec025` |
+| Produktet e reja në katalog dhe ballinë | Blearta Kodraliu | `cd83abc`, `943d63e` |
 | README, testimi në 360/1000 px | Punë e përbashkët | `096820f`, `a770c79`, `5bec025` |
 
 ## Burimet dhe licencat
