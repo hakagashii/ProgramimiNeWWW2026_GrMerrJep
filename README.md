@@ -15,8 +15,8 @@ Njoftimet, çmimet, shitësit dhe statistikat janë demonstruese.
 
 | Studenti | Llogaria GitHub |
 | --- | --- |
-| Blearta Kodraliu | [@llogaria] |
-| Anduena Zogaj | [@llogaria] |
+| Blearta Kodraliu | [@bleartakodraliu-pixel](https://github.com/bleartakodraliu-pixel) |
+| Anduena Zogaj | [@anduenazogaj](https://github.com/anduenazogaj) |
 | Haka Gashi | [@hakagashii](https://github.com/hakagashii) |
 
 ## Hapja e projektit
@@ -131,12 +131,12 @@ edhe pas rifreskimit. Funksionet e përbashkëta për këtë janë te `js/llogar
 
 | Pjesa | Kush e punoi | Commit-et përkatëse |
 | --- | --- | --- |
-| index.html (ballina) | [emri] | `096820f`, `a770c79` |
-| katalogu.html + funksionaliteti A (kërkimi/filtrimi) | [emri] | `096820f` |
-| kontakti.html + funksionaliteti B (formulari) | [emri] | `096820f` |
-| Funksionaliteti C (të preferuarat) | [emri] | `096820f` |
+| index.html (ballina) | [Anduena Zogaj] | `096820f`, `a770c79` |
+| katalogu.html + funksionaliteti A (kërkimi/filtrimi) | [Haka Gashi] | `096820f` |
+| kontakti.html + funksionaliteti B (formulari) | [Punë e përbashkët] | `096820f` |
+| Funksionaliteti C (të preferuarat) | [Blearta Kodraliu] | `096820f` |
 | css/style.css (pamja dhe responsive) | Punë e përbashkët | `096820f`, `b59ae41`, `a770c79` |
-| Faqet shtesë (njoftimi, profili, punë, posto, hyrja) | [emri] | `b9627eb`, `a770c79`, `5bec025` |
+| Faqet shtesë (njoftimi, profili, punë, posto, hyrja) | [Blearta Kodraliu] | `b9627eb`, `a770c79`, `5bec025` |
 | README, testimi në 360/1000 px | Punë e përbashkët | `096820f`, `a770c79`, `5bec025` |
 
 ## Burimet dhe licencat
@@ -184,9 +184,10 @@ përndryshe nuk janë ndryshuar. Përdoren vetëm për të ilustruar njoftimet d
 ## Deklarimi i përdorimit të AI-së
 
 - **Mjeti:** Claude Code (Anthropic).
-- **Ku është përdorur:** për shkrimin e kodit HTML, CSS dhe JavaScript sipas kërkesave të projektit (faqet HTML, `css/style.css`,
-  `js/script.js` dhe skedarët e faqeve shtesë) dhe për draftin e këtij README-je. Është përdorur edhe për kontrollin e projektit
-  kundrejt kërkesave: testim automatik i të gjitha faqeve në 360 px dhe 1000 px dhe i funksionaliteteve A, B dhe C, si dhe rregullimi
-  i hapësirave dhe i ikonave të kategorive në telefon te `css/style.css`.
-- **Çfarë kemi verifikuar ose ndryshuar:** [plotësoni vetë: p.sh. i kemi testuar të tri funksionalitetet, kemi kontrolluar faqet në
-  360 px dhe 1000 px, kemi lexuar dhe kuptuar çdo funksion JavaScript, kemi ndryshuar ... ].
+- **Ku është përdorur:** për asistim në shkrimin e kodit, `css/style.css`,
+  `js/script.js` si dhe me kontrollu që projekti përmban të gjitha kërkesat e profesorit. 
+- **Çfarë kemi verifikuar ose ndryshuar:** [e kemi testuar faqen në gjerësi 360 px dhe 1000 px (pa lëvizje horizontale)
+  dhe kemi provuar: kërkimin dhe filtrat e kategorive (edhe mesazhin kur s'ka rezultate), formularin e kontaktit me
+  fusha bosh dhe të plotësuara, të preferuarat me ♡ (shtimin dhe heqjen), hapjen e njoftimeve me klikim,
+  regjistrimin dhe hyrjen, si dhe menynë mes faqeve. Gjatë provave vumë re se teksti te kërkimi nuk shihej dhe se
+  njoftimet nuk hapeshin, dhe e bëmë rregullimin e tyre].
