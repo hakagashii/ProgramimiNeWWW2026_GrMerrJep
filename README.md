@@ -140,6 +140,8 @@ edhe pas rifreskimit. Funksionet e përbashkëta për këtë janë te `js/llogar
 | Produktet e reja në katalog dhe ballinë | Blearta Kodraliu | `cd83abc`, `943d63e` |
 | css/style.css (pamja dhe responsive) | Punë e përbashkët | `096820f`, `b59ae41`, `a770c79` |
 | README, testimi në 360/1000 px | Punë e përbashkët | `096820f`, `a770c79`, `5bec025` |
+
+
 *Shënim:* Anduena Zogaj nuk ka laptop, prandaj kemi punuar bashkë në një kompjuter. Për këtë arsye commit-et e saj
 shfaqen me llogarinë e Haka Gashit ose me të si bashkautore.
 
