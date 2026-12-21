@@ -35,7 +35,7 @@ Projekti është ndërtuar vetëm me **HTML, CSS dhe JavaScript** – nuk ka nev
 ```text
 ProgramimiNeWWW2026_GrMerrJep/
 ├── index.html       Ballina: hero me kërkim, kategoritë, njoftimet premium dhe të fundit
-├── katalogu.html    Përmbajtja kryesore: 12 njoftime, kërkimi, filtrat dhe të ruajturat
+├── katalogu.html    Përmbajtja kryesore: 42 njoftime, kërkimi, filtrat dhe të ruajturat
 ├── kontakti.html    Kontakti: informacionet dhe formulari interaktiv
 ├── njoftimi.html    Faqja e një njoftimi (hapet me klikim mbi kartelë, p.sh. njoftimi.html?id=31)
 ├── profili.html     Profili i shitësit (p.sh. profili.html?id=auto-dardania)
@@ -62,7 +62,7 @@ Të gjitha janë te `js/script.js`; çdo funksion niset vetëm në faqen ku gjen
 
 ### A. Kërkimi dhe filtrimi – `setupSearch()` (katalogu.html)
 
-- **Kërkim sipas titullit:** gjatë shkrimit (`input`) krahasohet teksti me titullin e secilës prej 12 kartelave.
+- **Kërkim sipas titullit:** gjatë shkrimit (`input`) krahasohet teksti me titullin e secilës prej 42 kartelave.
   Funksioni `normalizeText()` i kthen të dyja në shkronja të vogla dhe heq ë/ç, që "biciklete" të gjejë "Biçikletë".
 - **Filtrim sipas kategorisë:** butonat (Të gjitha, Elektronikë, Makina, ...) krahasojnë atributin `data-category` të kartelës.
   Kartela shfaqet vetëm kur përputhet edhe me tekstin edhe me kategorinë.
@@ -160,6 +160,36 @@ përndryshe nuk janë ndryshuar. Përdoren vetëm për të ilustruar njoftimet d
 | `nike-air-max-90.jpg` | [Air max 90.JPG](https://commons.wikimedia.org/wiki/File:Air_max_90.JPG) | Mr._Carter4 | Domen publik |
 | `giant-talon.jpg` | [Mountain-bike-racing.jpg](https://commons.wikimedia.org/wiki/File:Mountain-bike-racing.jpg) | AndyArmstrong (ngarkuesi në Commons) | CC BY-SA 2.5 |
 | `mace-britanike.jpg` | [Mystica from British Empire Cattery.jpg](https://commons.wikimedia.org/wiki/File:Mystica_from_British_Empire_Cattery.jpg) | BritishEmpire | CC BY-SA 3.0 |
+| `samsung-a35.jpg` | [Samsung Galaxy A35 5G 2024 (1).jpg](https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_A35_5G_2024_(1).jpg) | Captainmorlypogi1959 | CC BY-SA 4.0 |
+| `google-pixel-8.jpg` | [Google Pixel 8 Rose rear.jpg](https://commons.wikimedia.org/wiki/File:Google_Pixel_8_Rose_rear.jpg) | IXTA9839 | CC BY-SA 4.0 |
+| `samsung-tab-s9.jpg` | [20230729 삼성 갤럭시 탭 S9.jpg](https://commons.wikimedia.org/wiki/File:20230729_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_%ED%83%AD_S9.jpg) | Striker9498 | CC BY-SA 3.0 |
+| `lenovo-thinkpad-t14.jpg` | [2019 ThinkPad T590 (15").png](https://commons.wikimedia.org/wiki/File:2019_ThinkPad_T590_(15%22).png) | ChrisRebb | CC BY-SA 4.0 |
+| `airpods-pro-2.jpg` | [AirPods Pro 1 und 2 im Lade-Behälter.jpg](https://commons.wikimedia.org/wiki/File:AirPods_Pro_1_und_2_im_Lade-Beh%C3%A4lter.jpg) | Burkhard Mücke | CC BY-SA 4.0 |
+| `xbox-series-x.jpg` | [Xbox Series XとSeries S.jpg](https://commons.wikimedia.org/wiki/File:Xbox_Series_X%E3%81%A8Series_S.jpg) | Kyu3a | CC BY-SA 4.0 |
+| `canon-eos-250d.jpg` | [Canon EOS 250D 4.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_250D_4.jpg) | Vera de Kok | CC0 |
+| `audi-a4.jpg` | [Audi A4 (B9) (22174183931).jpg](https://commons.wikimedia.org/wiki/File:Audi_A4_(B9)_(22174183931).jpg) | Rutger van der Maar | CC BY 2.0 |
+| `toyota-yaris-hybrid.jpg` | [2013 Toyota Yaris (NCP130R) YR 5-door hatchback (2016-01-04) 01.jpg](https://commons.wikimedia.org/wiki/File:2013_Toyota_Yaris_(NCP130R)_YR_5-door_hatchback_(2016-01-04)_01.jpg) | OSX | Domen publik |
+| `skoda-octavia.jpg` | [2018 Skoda Octavia SE TDi S-A 1.6 Front.jpg](https://commons.wikimedia.org/wiki/File:2018_Skoda_Octavia_SE_TDi_S-A_1.6_Front.jpg) | Vauxford | CC BY-SA 4.0 |
+| `vespa-primavera.jpg` | [Vespa Prima 125b.jpg](https://commons.wikimedia.org/wiki/File:Vespa_Prima_125b.jpg) | Adrian Michael | Domen publik |
+| `apartament-prishtine.jpg` | [1- TANG TRET (2).jpg](https://commons.wikimedia.org/wiki/File:1-_TANG_TRET_(2).jpg) | Moc hoa binh | CC BY-SA 4.0 |
+| `shtepi-prizren.jpg` | [Shtepia - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Shtepia_-_panoramio.jpg) | arti007 | CC BY 3.0 |
+| `kolltuk-ikea-poang.jpg` | [IKEA chair.jpg](https://commons.wikimedia.org/wiki/File:IKEA_chair.jpg) | rrafson | CC BY-SA 3.0 |
+| `tavoline-kompjuteri.jpg` | [Brown and beige, Computer desk, Rostov-on-Don, Russia.jpg](https://commons.wikimedia.org/wiki/File:Brown_and_beige,_Computer_desk,_Rostov-on-Don,_Russia.jpg) | Vyacheslav Argenberg | CC BY 4.0 |
+| `asics-gel.jpg` | [Running shoes.jpg](https://commons.wikimedia.org/wiki/File:Running_shoes.jpg) | Tiia Monto | CC BY-SA 4.0 |
+| `timberland-cizme.jpg` | [Image of a pair of Tmerberland boots.png](https://commons.wikimedia.org/wiki/File:Image_of_a_pair_of_Tmerberland_boots.png) | Timberland | CC BY-SA 4.0 |
+| `rayban-aviator.jpg` | [RayBanAviator.jpg](https://commons.wikimedia.org/wiki/File:RayBanAviator.jpg) | Rich Niewiroski Jr. | CC BY 2.5 |
+| `cante-e-thurur.jpg` | [A handbag.jpg](https://commons.wikimedia.org/wiki/File:A_handbag.jpg) | ALHASSAN MOHAMED NURIDEEN | CC BY-SA 4.0 |
+| `trotinet-xiaomi.jpg` | [Elektrische-tretroller.jpg](https://commons.wikimedia.org/wiki/File:Elektrische-tretroller.jpg) | Ubahnverleih | CC0 |
+| `kitare-yamaha-f310.jpg` | [Acoustic guitars in store 20180625.jpg](https://commons.wikimedia.org/wiki/File:Acoustic_guitars_in_store_20180625.jpg) | Santeri Viinamäki | CC BY-SA 4.0 |
+| `akuarium-100l.jpg` | [Austfishtank1.JPG](https://commons.wikimedia.org/wiki/File:Austfishtank1.JPG) | Casliber | CC BY-SA 4.0 |
+| `kafaz-papagalli.jpg` | [Aratinga canicularis - two pets in small cage-4a.jpg](https://commons.wikimedia.org/wiki/File:Aratinga_canicularis_-_two_pets_in_small_cage-4a.jpg) | Chris Murray | CC BY 2.0 |
+| `libra-klasa-10.jpg` | [20171005 - Déménagement livres bib Canet.jpg](https://commons.wikimedia.org/wiki/File:20171005_-_D%C3%A9m%C3%A9nagement_livres_bib_Canet.jpg) | Médiathèque de Canet-en-Roussillon | CC BY-SA 4.0 |
+| `libra-frengjisht.jpg` | [Alliance francaise de Taiwan - Mediatheque methodes.JPG](https://commons.wikimedia.org/wiki/File:Alliance_francaise_de_Taiwan_-_Mediatheque_methodes.JPG) | Hervé Dematte | CC BY 3.0 |
+| `lego-city-tren.jpg` | [LEGO 7897 City Passenger Train - 2006.jpg](https://commons.wikimedia.org/wiki/File:LEGO_7897_City_Passenger_Train_-_2006.jpg) | Josh Hallett from Winter Haven, FL, USA | CC BY 2.0 |
+| `kale-lekundes.jpg` | [The Childrens Museum of Indianapolis - Rocking Horse.jpg](https://commons.wikimedia.org/wiki/File:The_Childrens_Museum_of_Indianapolis_-_Rocking_Horse.jpg) | The Children's Museum of Indianapolis | CC BY-SA 3.0 |
+| `traktor-imt-539.jpg` | [IMT 539P 1.jpg](https://commons.wikimedia.org/wiki/File:IMT_539P_1.jpg) | Milijar | CC BY-SA 4.0 |
+| `mesime-matematike.jpg` | [Tafel (Lehrmittel).jpg](https://commons.wikimedia.org/wiki/File:Tafel_(Lehrmittel).jpg) | Stefan-Xp | CC BY-SA 3.0 |
+| `transport-mobiljesh.jpg` | [Mercedes-Benz Sprinter (2018) IMG 3503.jpg](https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Sprinter_(2018)_IMG_3503.jpg) | Alexander Migl | CC BY-SA 4.0 |
 | `favicon.svg` | Krijuar nga grupi | – | – |
 
 ### Materiale dhe kod i përshtatur
