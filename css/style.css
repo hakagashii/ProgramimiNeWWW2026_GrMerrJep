@@ -777,7 +777,8 @@ select.form-input {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  height: 118px;
+  height: 100%;
+  min-height: 118px; /* kartela rritet kur emri zë dy rreshta */
   padding: 12px 6px;
   border: 1.5px solid var(--border);
   border-radius: 13px;
@@ -793,6 +794,7 @@ select.form-input {
 
 .category-card__icon {
   display: flex;
+  flex-shrink: 0; /* ikona nuk shtypet kur emri i kategorisë zë dy rreshta */
   align-items: center;
   justify-content: center;
   width: 50px;
@@ -1954,8 +1956,10 @@ select.form-input {
     font-size: 14px;
   }
 
+  /* Vetëm anash: hapësira lart/poshtë e .hero__content, .catalog, .contact etj. duhet të mbetet */
   .container {
-    padding: 0 16px;
+    padding-left: 16px;
+    padding-right: 16px;
   }
 
   .section-title {

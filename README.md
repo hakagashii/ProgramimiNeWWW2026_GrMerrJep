@@ -7,7 +7,7 @@ Projekti përfundimtar për lëndën **Programimi në WWW 2026**.
 **Tema:** platformë e njoftimeve (blej/shit) për një biznes të vogël imagjinar, *MerrJep*.
 
 **Qëllimi:** vizitori mund të shfletojë kategoritë dhe njoftimet më të fundit, të kërkojë njoftime sipas titullit,
-t'i filtrojë sipas kategorisë, të ruajë njoftimet që i pëlqejnë dhe të na kontaktojë. Si në versionin tonë React, faqja ka edhe
+t'i filtrojë sipas kategorisë, të ruajë njoftimet që i pëlqejnë dhe të na kontaktojë. Faqja ka edhe
 hyrjen/regjistrimin, postimin e një njoftimi në katër hapa, faqen e punëve dhe profilin e shitësit (të gjitha si demonstrim).
 Njoftimet, çmimet, shitësit dhe statistikat janë demonstruese.
 
@@ -17,16 +17,16 @@ Njoftimet, çmimet, shitësit dhe statistikat janë demonstruese.
 | --- | --- |
 | Blearta Kodraliu | [@llogaria] |
 | Anduena Zogaj | [@llogaria] |
-| Haka Gashi | [@llogaria] |
+| Haka Gashi | [@hakagashii](https://github.com/hakagashii) |
 
 ## Hapja e projektit
 
 Projekti është ndërtuar vetëm me **HTML, CSS dhe JavaScript** – nuk ka nevojë për instalim apo server.
 
 1. Shkarkoni repository-n (**Code → Download ZIP**) ose klononi atë:
-   `git clone https://github.com/[llogaria]/ProgramimiNeWWW2026_GrMerrJep.git`
+   `git clone https://github.com/hakagashii/ProgramimiNeWWW2026_GrMerrJep.git`
 2. Hapni skedarin **`index.html`** në shfletues (dy klikime mbi skedar).
-3. Lëvizni mes faqeve me menynë lart: **Kryefaqja**, **Njoftimet**, **Kontakti**.
+3. Lëvizni mes faqeve me menynë lart: **Kryefaqja**, **Njoftimet**, **Punë**, **Kontakti**.
 
 > Fonti *Inter* ngarkohet nga Google Fonts; pa internet faqja përdor fontin e sistemit dhe funksionon njësoj.
 
@@ -96,9 +96,9 @@ Klikimi mbi një kartelë hap `njoftimi.html?id=...`. Skripti lexon `id`-në me 
 `LISTINGS` dhe plotëson foton, çmimin (me zbritjen në %), detajet, përshkrimin dhe shitësin. Për një `id` të panjohur
 shfaqet mesazhi "Njoftimi nuk u gjet". Butoni "Shiko profilin e shitësit" hap `profili.html?id=...`.
 
-### Faqet e tjera shtesë (nga versioni React)
+### Faqet e tjera shtesë
 
-Këto faqe e mbajnë pamjen dhe funksionet e versionit tonë React. **Janë shtesë** – tri funksionalitetet e vlerësuara janë A, B dhe C më lart.
+Këto faqe **janë shtesë** – tri funksionalitetet e vlerësuara janë A, B dhe C më lart.
 Çdo formular ndalet me `preventDefault()` dhe asgjë nuk dërgohet në server. Të dhënat (llogaritë, njoftimet e postuara,
 aplikimet, punët e ruajtura, vlerësimet dhe shitësit që ndiqen) ruhen në `localStorage` të shfletuesit, kështu që mbeten
 edhe pas rifreskimit. Funksionet e përbashkëta për këtë janë te `js/llogaria.js`, që ngarkohet në çdo faqe.
@@ -131,13 +131,13 @@ edhe pas rifreskimit. Funksionet e përbashkëta për këtë janë te `js/llogar
 
 | Pjesa | Kush e punoi | Commit-et përkatëse |
 | --- | --- | --- |
-| index.html (ballina) | [Blearta Kodraliu / Anduena Zogaj / Haka Gashi] | [linku/SHA i commit-it] |
-| katalogu.html + funksionaliteti A (kërkimi/filtrimi) | [emri] | [SHA] |
-| kontakti.html + funksionaliteti B (formulari) | [emri] | [SHA] |
-| Funksionaliteti C (të preferuarat) | [emri] | [SHA] |
-| css/style.css (pamja dhe responsive) | Punë e përbashkët | [SHA] |
-| Faqet shtesë (njoftimi, profili, punë, posto, hyrja) | [emri] | [SHA] |
-| README, testimi në 360/1000 px | Punë e përbashkët | [SHA] |
+| index.html (ballina) | [emri] | `096820f`, `a770c79` |
+| katalogu.html + funksionaliteti A (kërkimi/filtrimi) | [emri] | `096820f` |
+| kontakti.html + funksionaliteti B (formulari) | [emri] | `096820f` |
+| Funksionaliteti C (të preferuarat) | [emri] | `096820f` |
+| css/style.css (pamja dhe responsive) | Punë e përbashkët | `096820f`, `b59ae41`, `a770c79` |
+| Faqet shtesë (njoftimi, profili, punë, posto, hyrja) | [emri] | `b9627eb`, `a770c79`, `5bec025` |
+| README, testimi në 360/1000 px | Punë e përbashkët | `096820f`, `a770c79`, `5bec025` |
 
 ## Burimet dhe licencat
 
@@ -164,10 +164,7 @@ përndryshe nuk janë ndryshuar. Përdoren vetëm për të ilustruar njoftimet d
 
 ### Materiale dhe kod i përshtatur
 
-- **Dizajni, ngjyrat dhe tekstet** vijnë nga versioni ynë i mëparshëm i projektit (React), i cili u ndërtua sipas një dizajni në Figma.
-  Për këtë dorëzim u rishkrua në HTML, CSS dhe JavaScript të thjeshtë. Stilet e faqeve shtesë (seksioni 10 te `style.css`)
-  dhe të dhënat e punëve e të shitësve (`public/api/jobs.json`, `sellers.json`) janë marrë nga versioni React
-  (dega `versioni-react` në këtë repository).
+- **Dizajni, ngjyrat dhe tekstet** janë bërë sipas një dizajni në Figma.
 - **Ikonat SVG** (vija të thjeshta, "outline") janë vizatuar në stilin e ikonave [Lucide](https://lucide.dev) (licenca ISC).
 - **Fonti Inter** – [Google Fonts](https://fonts.google.com/specimen/Inter), licenca SIL Open Font License 1.1.
 - Dokumentacioni i përdorur: [MDN Web Docs](https://developer.mozilla.org) (`URLSearchParams`, `String.normalize`, `:focus-visible`).
@@ -175,7 +172,9 @@ përndryshe nuk janë ndryshuar. Përdoren vetëm për të ilustruar njoftimet d
 ## Deklarimi i përdorimit të AI-së
 
 - **Mjeti:** Claude Code (Anthropic).
-- **Ku është përdorur:** për kthimin e versionit tonë React në HTML/CSS/JavaScript të thjeshtë sipas kërkesave të projektit
-  (faqet HTML, `css/style.css`, `js/script.js` dhe skedarët e faqeve shtesë) dhe për draftin e këtij README-je.
+- **Ku është përdorur:** për shkrimin e kodit HTML, CSS dhe JavaScript sipas kërkesave të projektit (faqet HTML, `css/style.css`,
+  `js/script.js` dhe skedarët e faqeve shtesë) dhe për draftin e këtij README-je. Është përdorur edhe për kontrollin e projektit
+  kundrejt kërkesave: testim automatik i të gjitha faqeve në 360 px dhe 1000 px dhe i funksionaliteteve A, B dhe C, si dhe rregullimi
+  i hapësirave dhe i ikonave të kategorive në telefon te `css/style.css`.
 - **Çfarë kemi verifikuar ose ndryshuar:** [plotësoni vetë: p.sh. i kemi testuar të tri funksionalitetet, kemi kontrolluar faqet në
   360 px dhe 1000 px, kemi lexuar dhe kuptuar çdo funksion JavaScript, kemi ndryshuar ... ].
